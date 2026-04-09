@@ -1,0 +1,12 @@
+ 2026-04-09 16:43:10,345 - INFO- version 1.0.26.0
+ 2026-04-09 16:43:10,345 - INFO- 输入的文件为： led.c main.c sys_int.c
+ 2026-04-09 16:43:10,345 - INFO- BIT:16 size: 8192chip:18m584xafsr1bank:1mtp:1series:1interrupt:1cmd: --RUNTIME=init --RUNTIME=clear
+ 2026-04-09 16:43:10,345 - INFO- START COMPILER
+ 2026-04-09 16:43:10,345 - INFO- picc --chip=18m584xa  --asmlist --output=bin --MSGDISABLE=1487:off --RUNTIME=keep  --RUNTIME=osccal -M -Ex.err  --RUNTIME=init --RUNTIME=clear --CODEOFFSET=4  led.c main.c sys_int.c -Omain.hex
+ 2026-04-09 16:43:11,435 - INFO- COMPILER SUCCESS
+ 2026-04-09 16:43:11,435 - INFO- START CONVERT
+ 2026-04-09 16:43:11,435 - INFO- main.hex
+ 2026-04-09 16:43:11,435 - INFO- mcu size8192
+ 2026-04-09 16:43:11,470 - INFO- 转码成功
+ 2026-04-09 16:43:11,472 - INFO- None
+ 2026-04-09 16:43:11,473 - INFO- Success Convert

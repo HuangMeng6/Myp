@@ -1,0 +1,428 @@
+[p PRO_MODE GLOBOPT AUTOSTATIC PIC14 PICREGULAR PICMID SPACEOPT ]
+[d version 1.1 ]
+[d edition pro ]
+[d chip 18m584xa ]
+[d frameptr 6 ]
+"62 E:\Program Files (x86)\HC-IDE\picc_compiler\sources\common\float.c
+[v ___ftpack __ftpack `(f  1 e 3 0 ]
+"86 E:\Program Files (x86)\HC-IDE\picc_compiler\sources\common\ftadd.c
+[v ___ftadd __ftadd `(f  1 e 3 0 ]
+"6 E:\Program Files (x86)\HC-IDE\picc_compiler\sources\common\lwdiv.c
+[v ___lwdiv __lwdiv `(ui  1 e 2 0 ]
+"6 E:\Program Files (x86)\HC-IDE\picc_compiler\sources\common\lwmod.c
+[v ___lwmod __lwmod `(ui  1 e 2 0 ]
+"3 E:\Users\30260\Documents\项目\HM038\HM038_A\led.c
+[v _LEDBufClear LEDBufClear `(v  1 e 1 0 ]
+"14
+[v _LED_Init_Show LED_Init_Show `(v  1 e 1 0 ]
+"32
+[v _LED_Show LED_Show `(v  1 e 1 0 ]
+"147
+[v _LEDSETSWHO LEDSETSWHO `(v  1 e 1 0 ]
+"4 E:\Users\30260\Documents\项目\HM038\HM038_A\main.c
+[v _Time1_Init Time1_Init `(v  1 e 1 0 ]
+"16
+[v _adc_value_gat adc_value_gat `(v  1 e 1 0 ]
+"63
+[v _get_temp get_temp `(v  1 e 1 0 ]
+"99
+[v _delay_up delay_up `(v  1 e 1 0 ]
+"119
+[v _main main `(v  1 e 1 0 ]
+"161
+[v _Timer0_Isr Timer0_Isr `II(v  1 e 1 0 ]
+"3 E:\Users\30260\Documents\项目\HM038\HM038_A\sys_int.c
+[v _System_Int System_Int `(v  1 e 1 0 ]
+"16
+[v _Gpio_Int Gpio_Int `(v  1 e 1 0 ]
+"49
+[v _Adc_Ch_Choose_Int Adc_Ch_Choose_Int `(v  1 e 1 0 ]
+"157
+[v _Get_ADC_Int Get_ADC_Int `(v  1 e 1 0 ]
+"170
+[v _Get_Adc_Value Get_Adc_Value `(us  1 e 2 0 ]
+"213
+[v _Ram_Int Ram_Int `(v  1 e 1 0 ]
+"244
+[v _Delay_Us Delay_Us `(v  1 e 1 0 ]
+"293
+[v _Adc_Offset1 Adc_Offset1 `(v  1 e 1 0 ]
+[s S19 . 1 `uc 1 bit0 1 0 :1:0 
+`uc 1 bit1 1 0 :1:1 
+`uc 1 bit2 1 0 :1:2 
+`uc 1 bit3 1 0 :1:3 
+`uc 1 bit4 1 0 :1:4 
+`uc 1 bit5 1 0 :1:5 
+`uc 1 bit6 1 0 :1:6 
+`uc 1 bit7 1 0 :1:7 
+]
+"72 E:\Users\30260\Documents\项目\HM038\HM038_A\define.h
+[u S28 . 1 `uc 1 byte 1 0 `S19 1 bits 1 0 ]
+[v _flag flag `S28  1 e 1 0 ]
+"79
+[v _flag_led flag_led `S28  1 e 1 0 ]
+"90
+[v _number number `i  1 e 2 0 ]
+"91
+[v _ADC_NEGATIVE_FLAG ADC_NEGATIVE_FLAG `i  1 e 2 0 ]
+"92
+[v _ADC_POSITIVE_FLAG ADC_POSITIVE_FLAG `i  1 e 2 0 ]
+"93
+[v _ADC_TIM_FLAG ADC_TIM_FLAG `i  1 e 2 0 ]
+"94
+[v _Gui_AdcValue Gui_AdcValue `VEus  1 e 2 0 ]
+"97
+[v _LED1_5 LED1_5 `[10]uc  1 e 10 0 ]
+"98
+[v _LED6_10 LED6_10 `[10]uc  1 e 10 0 ]
+"99
+[v _LED_Low LED_Low `uc  1 e 1 0 ]
+"228
+[v _num1 num1 `uc  1 e 1 0 ]
+"229
+[v _num2 num2 `uc  1 e 1 0 ]
+"230
+[v _num3 num3 `uc  1 e 1 0 ]
+"231
+[v _num4 num4 `uc  1 e 1 0 ]
+"232
+[v _num5 num5 `uc  1 e 1 0 ]
+"233
+[v _num6 num6 `uc  1 e 1 0 ]
+"234
+[v _num7 num7 `uc  1 e 1 0 ]
+"235
+[v _num8 num8 `uc  1 e 1 0 ]
+"236
+[v _num9 num9 `uc  1 e 1 0 ]
+"237
+[v _num10 num10 `uc  1 e 1 0 ]
+"238
+[v _num11 num11 `uc  1 e 1 0 ]
+"11 E:\Program Files (x86)\HC-IDE\picc_compiler\include\HC18M584xA.h
+[v _INDF INDF `VEuc  1 e 1 @0 ]
+"14
+[v _FSR FSR `VEuc  1 e 1 @4 ]
+"17
+[v _TRISA TRISA `VEuc  1 e 1 @16 ]
+"18
+[v _TRISB TRISB `VEuc  1 e 1 @17 ]
+"19
+[v _TRISC TRISC `VEuc  1 e 1 @18 ]
+"20
+[v _PORTA PORTA `VEuc  1 e 1 @19 ]
+"21
+[v _PORTB PORTB `VEuc  1 e 1 @20 ]
+"22
+[v _PORTC PORTC `VEuc  1 e 1 @21 ]
+"23
+[v _WPUA WPUA `VEuc  1 e 1 @22 ]
+"24
+[v _WPUB WPUB `VEuc  1 e 1 @23 ]
+"25
+[v _WPUC WPUC `VEuc  1 e 1 @24 ]
+"26
+[v _WPDA WPDA `VEuc  1 e 1 @25 ]
+"27
+[v _WPDB WPDB `VEuc  1 e 1 @26 ]
+"28
+[v _WPDC WPDC `VEuc  1 e 1 @27 ]
+"29
+[v _IOCA IOCA `VEuc  1 e 1 @28 ]
+"30
+[v _IOCB IOCB `VEuc  1 e 1 @29 ]
+"31
+[v _IOCC IOCC `VEuc  1 e 1 @30 ]
+"32
+[v _ANSELA ANSELA `VEuc  1 e 1 @34 ]
+"33
+[v _ANSELB ANSELB `VEuc  1 e 1 @35 ]
+"34
+[v _ANSELC ANSELC `VEuc  1 e 1 @36 ]
+"46
+[v _T1CON T1CON `VEuc  1 e 1 @49 ]
+"47
+[v _T1L T1L `VEuc  1 e 1 @50 ]
+"48
+[v _T1H T1H `VEuc  1 e 1 @51 ]
+"49
+[v _PR1CON PR1CON `VEuc  1 e 1 @52 ]
+"54
+[v _ADRESL ADRESL `VEuc  1 e 1 @57 ]
+"55
+[v _ADRESH ADRESH `VEuc  1 e 1 @58 ]
+"56
+[v _ADCON0 ADCON0 `VEuc  1 e 1 @59 ]
+"57
+[v _ADCON1 ADCON1 `VEuc  1 e 1 @60 ]
+"58
+[v _ADCJMD ADCJMD `VEuc  1 e 1 @61 ]
+"135
+[v _IRP IRP `VEb  1 e 0 @31 ]
+"143
+[v _GIE GIE `VEb  1 e 0 @79 ]
+"145
+[v _TRISA0 TRISA0 `VEb  1 e 0 @128 ]
+"146
+[v _TRISA1 TRISA1 `VEb  1 e 0 @129 ]
+"147
+[v _TRISA2 TRISA2 `VEb  1 e 0 @130 ]
+"148
+[v _TRISA3 TRISA3 `VEb  1 e 0 @131 ]
+"149
+[v _TRISA4 TRISA4 `VEb  1 e 0 @132 ]
+"150
+[v _TRISA5 TRISA5 `VEb  1 e 0 @133 ]
+"151
+[v _TRISA6 TRISA6 `VEb  1 e 0 @134 ]
+"153
+[v _TRISB0 TRISB0 `VEb  1 e 0 @136 ]
+"154
+[v _TRISB1 TRISB1 `VEb  1 e 0 @137 ]
+"155
+[v _TRISB2 TRISB2 `VEb  1 e 0 @138 ]
+"156
+[v _TRISB3 TRISB3 `VEb  1 e 0 @139 ]
+"157
+[v _TRISB4 TRISB4 `VEb  1 e 0 @140 ]
+"158
+[v _TRISB5 TRISB5 `VEb  1 e 0 @141 ]
+"159
+[v _TRISB6 TRISB6 `VEb  1 e 0 @142 ]
+"161
+[v _TRISC0 TRISC0 `VEb  1 e 0 @144 ]
+"162
+[v _TRISC1 TRISC1 `VEb  1 e 0 @145 ]
+"163
+[v _TRISC2 TRISC2 `VEb  1 e 0 @146 ]
+"164
+[v _TRISC3 TRISC3 `VEb  1 e 0 @147 ]
+"165
+[v _TRISC4 TRISC4 `VEb  1 e 0 @148 ]
+"166
+[v _TRISC5 TRISC5 `VEb  1 e 0 @149 ]
+"167
+[v _TRISC6 TRISC6 `VEb  1 e 0 @150 ]
+"168
+[v _TRISC7 TRISC7 `VEb  1 e 0 @151 ]
+"172
+[v _PORTA2 PORTA2 `VEb  1 e 0 @154 ]
+"173
+[v _PORTA3 PORTA3 `VEb  1 e 0 @155 ]
+"180
+[v _PORTB2 PORTB2 `VEb  1 e 0 @162 ]
+"181
+[v _PORTB3 PORTB3 `VEb  1 e 0 @163 ]
+"182
+[v _PORTB4 PORTB4 `VEb  1 e 0 @164 ]
+"188
+[v _PORTC2 PORTC2 `VEb  1 e 0 @170 ]
+"189
+[v _PORTC3 PORTC3 `VEb  1 e 0 @171 ]
+"191
+[v _PORTC5 PORTC5 `VEb  1 e 0 @173 ]
+"192
+[v _PORTC6 PORTC6 `VEb  1 e 0 @174 ]
+"193
+[v _PORTC7 PORTC7 `VEb  1 e 0 @175 ]
+"270
+[v _ANSELA0 ANSELA0 `VEb  1 e 0 @272 ]
+"271
+[v _ANSELA1 ANSELA1 `VEb  1 e 0 @273 ]
+"272
+[v _ANSELA2 ANSELA2 `VEb  1 e 0 @274 ]
+"273
+[v _ANSELA3 ANSELA3 `VEb  1 e 0 @275 ]
+"274
+[v _ANSELA4 ANSELA4 `VEb  1 e 0 @276 ]
+"275
+[v _ANSELA5 ANSELA5 `VEb  1 e 0 @277 ]
+"276
+[v _ANSELA6 ANSELA6 `VEb  1 e 0 @278 ]
+"278
+[v _ANSELB0 ANSELB0 `VEb  1 e 0 @280 ]
+"279
+[v _ANSELB1 ANSELB1 `VEb  1 e 0 @281 ]
+"280
+[v _ANSELB2 ANSELB2 `VEb  1 e 0 @282 ]
+"281
+[v _ANSELB3 ANSELB3 `VEb  1 e 0 @283 ]
+"282
+[v _ANSELB4 ANSELB4 `VEb  1 e 0 @284 ]
+"283
+[v _ANSELB5 ANSELB5 `VEb  1 e 0 @285 ]
+"284
+[v _ANSELB6 ANSELB6 `VEb  1 e 0 @286 ]
+"286
+[v _ANSELC0 ANSELC0 `VEb  1 e 0 @288 ]
+"287
+[v _ANSELC1 ANSELC1 `VEb  1 e 0 @289 ]
+"288
+[v _ANSELC2 ANSELC2 `VEb  1 e 0 @290 ]
+"289
+[v _ANSELC3 ANSELC3 `VEb  1 e 0 @291 ]
+"290
+[v _ANSELC4 ANSELC4 `VEb  1 e 0 @292 ]
+"291
+[v _ANSELC5 ANSELC5 `VEb  1 e 0 @293 ]
+"292
+[v _ANSELC6 ANSELC6 `VEb  1 e 0 @294 ]
+"293
+[v _ANSELC7 ANSELC7 `VEb  1 e 0 @295 ]
+"332
+[v _T1IF T1IF `VEb  1 e 0 @350 ]
+"333
+[v _T1IE T1IE `VEb  1 e 0 @351 ]
+"390
+[v _ADEN ADEN `VEb  1 e 0 @472 ]
+"391
+[v _ADON ADON `VEb  1 e 0 @473 ]
+"14 E:\Users\30260\Documents\项目\HM038\HM038_A\main.c
+[v _adc_value_buf adc_value_buf `[4]us  1 e 8 0 ]
+"15
+[v _adc_ch_num adc_ch_num `uc  1 e 1 0 ]
+"57
+[v _TemValue TemValue `DC[86]us  1 e 172 0 ]
+"92
+[v _value_cunt value_cunt `uc  1 e 1 0 ]
+"93
+[v _vin vin `us  1 e 2 0 ]
+"94
+[v _vin_buf vin_buf `us  1 e 2 0 ]
+"95
+[v _timcunt timcunt `uc  1 e 1 0 ]
+"96
+[v _SysCunt SysCunt `uc  1 e 1 0 ]
+"119
+[v _main main `(v  1 e 1 0 ]
+{
+"156
+} 0
+"63
+[v _get_temp get_temp `(v  1 e 1 0 ]
+{
+"65
+[v get_temp@i i `uc  1 a 1 0 ]
+"89
+} 0
+"99
+[v _delay_up delay_up `(v  1 e 1 0 ]
+{
+"117
+} 0
+"16
+[v _adc_value_gat adc_value_gat `(v  1 e 1 0 ]
+{
+"54
+} 0
+"157 E:\Users\30260\Documents\项目\HM038\HM038_A\sys_int.c
+[v _Get_ADC_Int Get_ADC_Int `(v  1 e 1 0 ]
+{
+[v Get_ADC_Int@Adc_Ch Adc_Ch `uc  1 a 1 wreg ]
+[v Get_ADC_Int@Adc_Ch Adc_Ch `uc  1 a 1 wreg ]
+[v Get_ADC_Int@Adc_Vref Adc_Vref `uc  1 p 1 0 ]
+[v Get_ADC_Int@Adc_Fre Adc_Fre `ui  1 p 2 1 ]
+"160
+[v Get_ADC_Int@Adc_Ch Adc_Ch `uc  1 a 1 3 ]
+"169
+} 0
+"49
+[v _Adc_Ch_Choose_Int Adc_Ch_Choose_Int `(v  1 e 1 0 ]
+{
+[v Adc_Ch_Choose_Int@Adc_Ch Adc_Ch `uc  1 a 1 wreg ]
+[v Adc_Ch_Choose_Int@Adc_Ch Adc_Ch `uc  1 a 1 wreg ]
+[v Adc_Ch_Choose_Int@Adc_Ch Adc_Ch `uc  1 a 1 4 ]
+"156
+} 0
+"6 E:\Program Files (x86)\HC-IDE\picc_compiler\sources\common\lwmod.c
+[v ___lwmod __lwmod `(ui  1 e 2 0 ]
+{
+"11
+[v ___lwmod@counter counter `uc  1 a 1 4 ]
+"6
+[v ___lwmod@divisor divisor `ui  1 p 2 0 ]
+[v ___lwmod@dividend dividend `ui  1 p 2 2 ]
+"26
+} 0
+"6 E:\Program Files (x86)\HC-IDE\picc_compiler\sources\common\lwdiv.c
+[v ___lwdiv __lwdiv `(ui  1 e 2 0 ]
+{
+"11
+[v ___lwdiv@quotient quotient `ui  1 a 2 1 ]
+"12
+[v ___lwdiv@counter counter `uc  1 a 1 0 ]
+"6
+[v ___lwdiv@divisor divisor `ui  1 p 2 4 ]
+[v ___lwdiv@dividend dividend `ui  1 p 2 6 ]
+"31
+} 0
+"4 E:\Users\30260\Documents\项目\HM038\HM038_A\main.c
+[v _Time1_Init Time1_Init `(v  1 e 1 0 ]
+{
+"11
+} 0
+"3 E:\Users\30260\Documents\项目\HM038\HM038_A\sys_int.c
+[v _System_Int System_Int `(v  1 e 1 0 ]
+{
+"14
+} 0
+"213
+[v _Ram_Int Ram_Int `(v  1 e 1 0 ]
+{
+"242
+} 0
+"16
+[v _Gpio_Int Gpio_Int `(v  1 e 1 0 ]
+{
+"47
+} 0
+"293
+[v _Adc_Offset1 Adc_Offset1 `(v  1 e 1 0 ]
+{
+"353
+} 0
+"170
+[v _Get_Adc_Value Get_Adc_Value `(us  1 e 2 0 ]
+{
+"173
+[v Get_Adc_Value@result result `us  1 a 2 7 ]
+[v Get_Adc_Value@Data_Min Data_Min `us  1 a 2 4 ]
+[v Get_Adc_Value@Data_Max Data_Max `us  1 a 2 2 ]
+[v Get_Adc_Value@Data_Sum Data_Sum `us  1 a 2 0 ]
+"172
+[v Get_Adc_Value@i i `uc  1 a 1 6 ]
+"211
+} 0
+"244
+[v _Delay_Us Delay_Us `(v  1 e 1 0 ]
+{
+[v Delay_Us@t t `ui  1 p 2 4 ]
+"247
+} 0
+"14 E:\Users\30260\Documents\项目\HM038\HM038_A\led.c
+[v _LED_Init_Show LED_Init_Show `(v  1 e 1 0 ]
+{
+"28
+} 0
+"161 E:\Users\30260\Documents\项目\HM038\HM038_A\main.c
+[v _Timer0_Isr Timer0_Isr `II(v  1 e 1 0 ]
+{
+"179
+} 0
+"32 E:\Users\30260\Documents\项目\HM038\HM038_A\led.c
+[v _LED_Show LED_Show `(v  1 e 1 0 ]
+{
+"141
+} 0
+"147
+[v _LEDSETSWHO LEDSETSWHO `(v  1 e 1 0 ]
+{
+"720
+} 0
+"3
+[v _LEDBufClear LEDBufClear `(v  1 e 1 0 ]
+{
+"5
+[v LEDBufClear@i i `uc  1 a 1 0 ]
+"11
+} 0

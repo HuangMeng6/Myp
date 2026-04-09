@@ -1,0 +1,2897 @@
+Version 3.2 HI-TECH Software Intermediate Code
+"59 define.h
+[s S2 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 ]
+[n S2 . bit0 bit1 bit2 bit3 bit4 bit5 bit6 bit7 ]
+"57
+[u S1 `uc 1 `S2 1 ]
+[n S1 . byte bits ]
+"6 Sys_Int.h
+[v _Ram_Int `(v ~T0 @X0 0 ef ]
+"8
+[v _Gpio_Int `(v ~T0 @X0 0 ef ]
+"22
+[v _Adc_Offset1 `(v ~T0 @X0 0 ef ]
+"11 E:\Program Files (x86)\HC-IDE\picc_compiler\include\HC18M584xA.h
+[v _INDF `Vuc ~T0 @X0 1 e@0 ]
+[; ;HC18M584xA.h: 11: volatile unsigned char INDF @ 0x000;
+"12
+[v _PCL `Vuc ~T0 @X0 1 e@2 ]
+[; ;HC18M584xA.h: 12: volatile unsigned char PCL @ 0x002;
+"13
+[v _STATUS `Vuc ~T0 @X0 1 e@3 ]
+[; ;HC18M584xA.h: 13: volatile unsigned char STATUS @ 0x003;
+"14
+[v _FSR `Vuc ~T0 @X0 1 e@4 ]
+[; ;HC18M584xA.h: 14: volatile unsigned char FSR @ 0x004;
+"15
+[v _PCLATH `Vuc ~T0 @X0 1 e@8 ]
+[; ;HC18M584xA.h: 15: volatile unsigned char PCLATH @ 0x008;
+"16
+[v _INTCON `Vuc ~T0 @X0 1 e@9 ]
+[; ;HC18M584xA.h: 16: volatile unsigned char INTCON @ 0x009;
+"17
+[v _TRISA `Vuc ~T0 @X0 1 e@16 ]
+[; ;HC18M584xA.h: 17: volatile unsigned char TRISA @ 0x010;
+"18
+[v _TRISB `Vuc ~T0 @X0 1 e@17 ]
+[; ;HC18M584xA.h: 18: volatile unsigned char TRISB @ 0x011;
+"19
+[v _TRISC `Vuc ~T0 @X0 1 e@18 ]
+[; ;HC18M584xA.h: 19: volatile unsigned char TRISC @ 0x012;
+"20
+[v _PORTA `Vuc ~T0 @X0 1 e@19 ]
+[; ;HC18M584xA.h: 20: volatile unsigned char PORTA @ 0x013;
+"21
+[v _PORTB `Vuc ~T0 @X0 1 e@20 ]
+[; ;HC18M584xA.h: 21: volatile unsigned char PORTB @ 0x014;
+"22
+[v _PORTC `Vuc ~T0 @X0 1 e@21 ]
+[; ;HC18M584xA.h: 22: volatile unsigned char PORTC @ 0x015;
+"23
+[v _WPUA `Vuc ~T0 @X0 1 e@22 ]
+[; ;HC18M584xA.h: 23: volatile unsigned char WPUA @ 0x016;
+"24
+[v _WPUB `Vuc ~T0 @X0 1 e@23 ]
+[; ;HC18M584xA.h: 24: volatile unsigned char WPUB @ 0x017;
+"25
+[v _WPUC `Vuc ~T0 @X0 1 e@24 ]
+[; ;HC18M584xA.h: 25: volatile unsigned char WPUC @ 0x018;
+"26
+[v _WPDA `Vuc ~T0 @X0 1 e@25 ]
+[; ;HC18M584xA.h: 26: volatile unsigned char WPDA @ 0x019;
+"27
+[v _WPDB `Vuc ~T0 @X0 1 e@26 ]
+[; ;HC18M584xA.h: 27: volatile unsigned char WPDB @ 0x01A;
+"28
+[v _WPDC `Vuc ~T0 @X0 1 e@27 ]
+[; ;HC18M584xA.h: 28: volatile unsigned char WPDC @ 0x01B;
+"29
+[v _IOCA `Vuc ~T0 @X0 1 e@28 ]
+[; ;HC18M584xA.h: 29: volatile unsigned char IOCA @ 0x01C;
+"30
+[v _IOCB `Vuc ~T0 @X0 1 e@29 ]
+[; ;HC18M584xA.h: 30: volatile unsigned char IOCB @ 0x01D;
+"31
+[v _IOCC `Vuc ~T0 @X0 1 e@30 ]
+[; ;HC18M584xA.h: 31: volatile unsigned char IOCC @ 0x01E;
+"32
+[v _ANSELA `Vuc ~T0 @X0 1 e@34 ]
+[; ;HC18M584xA.h: 32: volatile unsigned char ANSELA @ 0x022;
+"33
+[v _ANSELB `Vuc ~T0 @X0 1 e@35 ]
+[; ;HC18M584xA.h: 33: volatile unsigned char ANSELB @ 0x023;
+"34
+[v _ANSELC `Vuc ~T0 @X0 1 e@36 ]
+[; ;HC18M584xA.h: 34: volatile unsigned char ANSELC @ 0x024;
+"35
+[v _PWM_MAP `Vuc ~T0 @X0 1 e@38 ]
+[; ;HC18M584xA.h: 35: volatile unsigned char PWM_MAP @ 0x026;
+"36
+[v _PWM4_MAP `Vuc ~T0 @X0 1 e@39 ]
+[; ;HC18M584xA.h: 36: volatile unsigned char PWM4_MAP @ 0x027;
+"37
+[v _UART_MAP `Vuc ~T0 @X0 1 e@40 ]
+[; ;HC18M584xA.h: 37: volatile unsigned char UART_MAP @ 0x028;
+"38
+[v _SPI_MAP `Vuc ~T0 @X0 1 e@41 ]
+[; ;HC18M584xA.h: 38: volatile unsigned char SPI_MAP @ 0x029;
+"39
+[v _IIC_MAP `Vuc ~T0 @X0 1 e@42 ]
+[; ;HC18M584xA.h: 39: volatile unsigned char IIC_MAP @ 0x02A;
+"40
+[v _PIR `Vuc ~T0 @X0 1 e@43 ]
+[; ;HC18M584xA.h: 40: volatile unsigned char PIR @ 0x02B;
+"41
+[v _PIR1 `Vuc ~T0 @X0 1 e@44 ]
+[; ;HC18M584xA.h: 41: volatile unsigned char PIR1 @ 0x02C;
+"42
+[v _PIR2 `Vuc ~T0 @X0 1 e@45 ]
+[; ;HC18M584xA.h: 42: volatile unsigned char PIR2 @ 0x02D;
+"43
+[v _PIR3 `Vuc ~T0 @X0 1 e@46 ]
+[; ;HC18M584xA.h: 43: volatile unsigned char PIR3 @ 0x02E;
+"44
+[v _T0 `Vuc ~T0 @X0 1 e@47 ]
+[; ;HC18M584xA.h: 44: volatile unsigned char T0 @ 0x02F;
+"45
+[v _T0CON `Vuc ~T0 @X0 1 e@48 ]
+[; ;HC18M584xA.h: 45: volatile unsigned char T0CON @ 0x030;
+"46
+[v _T1CON `Vuc ~T0 @X0 1 e@49 ]
+[; ;HC18M584xA.h: 46: volatile unsigned char T1CON @ 0x031;
+"47
+[v _T1L `Vuc ~T0 @X0 1 e@50 ]
+[; ;HC18M584xA.h: 47: volatile unsigned char T1L @ 0x032;
+"48
+[v _T1H `Vuc ~T0 @X0 1 e@51 ]
+[; ;HC18M584xA.h: 48: volatile unsigned char T1H @ 0x033;
+"49
+[v _PR1CON `Vuc ~T0 @X0 1 e@52 ]
+[; ;HC18M584xA.h: 49: volatile unsigned char PR1CON @ 0x034;
+"50
+[v _T2CON `Vuc ~T0 @X0 1 e@53 ]
+[; ;HC18M584xA.h: 50: volatile unsigned char T2CON @ 0x035;
+"51
+[v _T2 `Vuc ~T0 @X0 1 e@54 ]
+[; ;HC18M584xA.h: 51: volatile unsigned char T2 @ 0x036;
+"52
+[v _PR2 `Vuc ~T0 @X0 1 e@55 ]
+[; ;HC18M584xA.h: 52: volatile unsigned char PR2 @ 0x037;
+"53
+[v _OPTION `Vuc ~T0 @X0 1 e@56 ]
+[; ;HC18M584xA.h: 53: volatile unsigned char OPTION @ 0x038;
+"54
+[v _ADRESL `Vuc ~T0 @X0 1 e@57 ]
+[; ;HC18M584xA.h: 54: volatile unsigned char ADRESL @ 0x039;
+"55
+[v _ADRESH `Vuc ~T0 @X0 1 e@58 ]
+[; ;HC18M584xA.h: 55: volatile unsigned char ADRESH @ 0x03A;
+"56
+[v _ADCON0 `Vuc ~T0 @X0 1 e@59 ]
+[; ;HC18M584xA.h: 56: volatile unsigned char ADCON0 @ 0x03B;
+"57
+[v _ADCON1 `Vuc ~T0 @X0 1 e@60 ]
+[; ;HC18M584xA.h: 57: volatile unsigned char ADCON1 @ 0x03C;
+"58
+[v _ADCJMD `Vuc ~T0 @X0 1 e@61 ]
+[; ;HC18M584xA.h: 58: volatile unsigned char ADCJMD @ 0x03D;
+"59
+[v _CMP1CON0 `Vuc ~T0 @X0 1 e@62 ]
+[; ;HC18M584xA.h: 59: volatile unsigned char CMP1CON0 @ 0x03E;
+"60
+[v _CMP1CON1 `Vuc ~T0 @X0 1 e@63 ]
+[; ;HC18M584xA.h: 60: volatile unsigned char CMP1CON1 @ 0x03F;
+"61
+[v _CMP2CON0 `Vuc ~T0 @X0 1 e@64 ]
+[; ;HC18M584xA.h: 61: volatile unsigned char CMP2CON0 @ 0x040;
+"62
+[v _CMP1DBC `Vuc ~T0 @X0 1 e@66 ]
+[; ;HC18M584xA.h: 62: volatile unsigned char CMP1DBC @ 0x042;
+"63
+[v _CMP2DBC `Vuc ~T0 @X0 1 e@67 ]
+[; ;HC18M584xA.h: 63: volatile unsigned char CMP2DBC @ 0x043;
+"64
+[v _CMPHYC `Vuc ~T0 @X0 1 e@68 ]
+[; ;HC18M584xA.h: 64: volatile unsigned char CMPHYC @ 0x044;
+"65
+[v _OPA0C `Vuc ~T0 @X0 1 e@69 ]
+[; ;HC18M584xA.h: 65: volatile unsigned char OPA0C @ 0x045;
+"66
+[v _OPAVOS `Vuc ~T0 @X0 1 e@70 ]
+[; ;HC18M584xA.h: 66: volatile unsigned char OPAVOS @ 0x046;
+"67
+[v _PWM01CON0 `Vuc ~T0 @X0 1 e@71 ]
+[; ;HC18M584xA.h: 67: volatile unsigned char PWM01CON0 @ 0x047;
+"68
+[v _PWM01CON1 `Vuc ~T0 @X0 1 e@72 ]
+[; ;HC18M584xA.h: 68: volatile unsigned char PWM01CON1 @ 0x048;
+"69
+[v _PWM01TH `Vuc ~T0 @X0 1 e@73 ]
+[; ;HC18M584xA.h: 69: volatile unsigned char PWM01TH @ 0x049;
+"70
+[v _PWM01TL `Vuc ~T0 @X0 1 e@74 ]
+[; ;HC18M584xA.h: 70: volatile unsigned char PWM01TL @ 0x04A;
+"71
+[v _PWM0DH `Vuc ~T0 @X0 1 e@75 ]
+[; ;HC18M584xA.h: 71: volatile unsigned char PWM0DH @ 0x04B;
+"72
+[v _PWM0DL `Vuc ~T0 @X0 1 e@76 ]
+[; ;HC18M584xA.h: 72: volatile unsigned char PWM0DL @ 0x04C;
+"73
+[v _PWM1DH `Vuc ~T0 @X0 1 e@77 ]
+[; ;HC18M584xA.h: 73: volatile unsigned char PWM1DH @ 0x04D;
+"74
+[v _PWM1DL `Vuc ~T0 @X0 1 e@78 ]
+[; ;HC18M584xA.h: 74: volatile unsigned char PWM1DL @ 0x04E;
+"75
+[v _LED0DATA `Vuc ~T0 @X0 1 e@79 ]
+[; ;HC18M584xA.h: 75: volatile unsigned char LED0DATA @ 0x04F;
+"76
+[v _PWM23CON0 `Vuc ~T0 @X0 1 e@80 ]
+[; ;HC18M584xA.h: 76: volatile unsigned char PWM23CON0 @ 0x050;
+"77
+[v _PWM23CON1 `Vuc ~T0 @X0 1 e@81 ]
+[; ;HC18M584xA.h: 77: volatile unsigned char PWM23CON1 @ 0x051;
+"78
+[v _PWM23TH `Vuc ~T0 @X0 1 e@82 ]
+[; ;HC18M584xA.h: 78: volatile unsigned char PWM23TH @ 0x052;
+"79
+[v _PWM23TL `Vuc ~T0 @X0 1 e@83 ]
+[; ;HC18M584xA.h: 79: volatile unsigned char PWM23TL @ 0x053;
+"80
+[v _PWM2DH `Vuc ~T0 @X0 1 e@84 ]
+[; ;HC18M584xA.h: 80: volatile unsigned char PWM2DH @ 0x054;
+"81
+[v _PWM2DL `Vuc ~T0 @X0 1 e@85 ]
+[; ;HC18M584xA.h: 81: volatile unsigned char PWM2DL @ 0x055;
+"82
+[v _PWM3DH `Vuc ~T0 @X0 1 e@86 ]
+[; ;HC18M584xA.h: 82: volatile unsigned char PWM3DH @ 0x056;
+"83
+[v _PWM3DL `Vuc ~T0 @X0 1 e@87 ]
+[; ;HC18M584xA.h: 83: volatile unsigned char PWM3DL @ 0x057;
+"84
+[v _LED1DATA `Vuc ~T0 @X0 1 e@88 ]
+[; ;HC18M584xA.h: 84: volatile unsigned char LED1DATA @ 0x058;
+"85
+[v _PWM4CON `Vuc ~T0 @X0 1 e@89 ]
+[; ;HC18M584xA.h: 85: volatile unsigned char PWM4CON @ 0x059;
+"86
+[v _PWM4TH `Vuc ~T0 @X0 1 e@90 ]
+[; ;HC18M584xA.h: 86: volatile unsigned char PWM4TH @ 0x05A;
+"87
+[v _PWM4TL `Vuc ~T0 @X0 1 e@91 ]
+[; ;HC18M584xA.h: 87: volatile unsigned char PWM4TL @ 0x05B;
+"88
+[v _PWM4DH `Vuc ~T0 @X0 1 e@92 ]
+[; ;HC18M584xA.h: 88: volatile unsigned char PWM4DH @ 0x05C;
+"89
+[v _PWM4DL `Vuc ~T0 @X0 1 e@93 ]
+[; ;HC18M584xA.h: 89: volatile unsigned char PWM4DL @ 0x05D;
+"92
+[v _LCDCON `Vuc ~T0 @X0 1 e@144 ]
+[; ;HC18M584xA.h: 92: volatile unsigned char LCDCON @ 0x090;
+"93
+[v _SEGPAEN `Vuc ~T0 @X0 1 e@145 ]
+[; ;HC18M584xA.h: 93: volatile unsigned char SEGPAEN @ 0x091;
+"94
+[v _SEGPBEN `Vuc ~T0 @X0 1 e@146 ]
+[; ;HC18M584xA.h: 94: volatile unsigned char SEGPBEN @ 0x092;
+"95
+[v _SEGPCEN `Vuc ~T0 @X0 1 e@147 ]
+[; ;HC18M584xA.h: 95: volatile unsigned char SEGPCEN @ 0x093;
+"96
+[v _COMPAEN `Vuc ~T0 @X0 1 e@148 ]
+[; ;HC18M584xA.h: 96: volatile unsigned char COMPAEN @ 0x094;
+"97
+[v _COMPBEN `Vuc ~T0 @X0 1 e@149 ]
+[; ;HC18M584xA.h: 97: volatile unsigned char COMPBEN @ 0x095;
+"98
+[v _COMPCEN `Vuc ~T0 @X0 1 e@150 ]
+[; ;HC18M584xA.h: 98: volatile unsigned char COMPCEN @ 0x096;
+"99
+[v _EEPERAT `Vuc ~T0 @X0 1 e@151 ]
+[; ;HC18M584xA.h: 99: volatile unsigned char EEPERAT @ 0x097;
+"100
+[v _EEPPROT `Vuc ~T0 @X0 1 e@152 ]
+[; ;HC18M584xA.h: 100: volatile unsigned char EEPPROT @ 0x098;
+"101
+[v _EEPCON `Vuc ~T0 @X0 1 e@160 ]
+[; ;HC18M584xA.h: 101: volatile unsigned char EEPCON @ 0x0A0;
+"102
+[v _EEPDATH `Vuc ~T0 @X0 1 e@161 ]
+[; ;HC18M584xA.h: 102: volatile unsigned char EEPDATH @ 0x0A1;
+"103
+[v _EEPDATL `Vuc ~T0 @X0 1 e@162 ]
+[; ;HC18M584xA.h: 103: volatile unsigned char EEPDATL @ 0x0A2;
+"104
+[v _EEPAGADR `Vuc ~T0 @X0 1 e@163 ]
+[; ;HC18M584xA.h: 104: volatile unsigned char EEPAGADR @ 0x0A3;
+"105
+[v _EEONPADR `Vuc ~T0 @X0 1 e@164 ]
+[; ;HC18M584xA.h: 105: volatile unsigned char EEONPADR @ 0x0A4;
+"106
+[v _S1CON `Vuc ~T0 @X0 1 e@165 ]
+[; ;HC18M584xA.h: 106: volatile unsigned char S1CON @ 0x0A5;
+"107
+[v _S1CON2 `Vuc ~T0 @X0 1 e@166 ]
+[; ;HC18M584xA.h: 107: volatile unsigned char S1CON2 @ 0x0A6;
+"108
+[v _SBUF `Vuc ~T0 @X0 1 e@167 ]
+[; ;HC18M584xA.h: 108: volatile unsigned char SBUF @ 0x0A7;
+"109
+[v _BRTL `Vuc ~T0 @X0 1 e@168 ]
+[; ;HC18M584xA.h: 109: volatile unsigned char BRTL @ 0x0A8;
+"110
+[v _BRTH `Vuc ~T0 @X0 1 e@169 ]
+[; ;HC18M584xA.h: 110: volatile unsigned char BRTH @ 0x0A9;
+"111
+[v _SPCTL `Vuc ~T0 @X0 1 e@170 ]
+[; ;HC18M584xA.h: 111: volatile unsigned char SPCTL @ 0x0AA;
+"112
+[v _SPSTAT `Vuc ~T0 @X0 1 e@171 ]
+[; ;HC18M584xA.h: 112: volatile unsigned char SPSTAT @ 0x0AB;
+"113
+[v _SPDAT `Vuc ~T0 @X0 1 e@172 ]
+[; ;HC18M584xA.h: 113: volatile unsigned char SPDAT @ 0x0AC;
+"114
+[v _IICCON `Vuc ~T0 @X0 1 e@173 ]
+[; ;HC18M584xA.h: 114: volatile unsigned char IICCON @ 0x0AD;
+"115
+[v _IICSTA `Vuc ~T0 @X0 1 e@174 ]
+[; ;HC18M584xA.h: 115: volatile unsigned char IICSTA @ 0x0AE;
+"116
+[v _IICDAT `Vuc ~T0 @X0 1 e@175 ]
+[; ;HC18M584xA.h: 116: volatile unsigned char IICDAT @ 0x0AF;
+"117
+[v _IICADR `Vuc ~T0 @X0 1 e@176 ]
+[; ;HC18M584xA.h: 117: volatile unsigned char IICADR @ 0x0B0;
+"118
+[v _DBGCR `Vuc ~T0 @X0 1 e@177 ]
+[; ;HC18M584xA.h: 118: volatile unsigned char DBGCR @ 0x0B1;
+"119
+[v _RSTFR `Vuc ~T0 @X0 1 e@178 ]
+[; ;HC18M584xA.h: 119: volatile unsigned char RSTFR @ 0x0B2;
+"120
+[v _PMADRL `Vuc ~T0 @X0 1 e@180 ]
+[; ;HC18M584xA.h: 120: volatile unsigned char PMADRL @ 0x0B4;
+"121
+[v _PMADRH `Vuc ~T0 @X0 1 e@181 ]
+[; ;HC18M584xA.h: 121: volatile unsigned char PMADRH @ 0x0B5;
+"122
+[v _PMDATL `Vuc ~T0 @X0 1 e@182 ]
+[; ;HC18M584xA.h: 122: volatile unsigned char PMDATL @ 0x0B6;
+"123
+[v _PMDATH `Vuc ~T0 @X0 1 e@183 ]
+[; ;HC18M584xA.h: 123: volatile unsigned char PMDATH @ 0x0B7;
+"124
+[v _PMCON `Vuc ~T0 @X0 1 e@184 ]
+[; ;HC18M584xA.h: 124: volatile unsigned char PMCON @ 0x0B8;
+"125
+[v _INTEDG `Vuc ~T0 @X0 1 e@185 ]
+[; ;HC18M584xA.h: 125: volatile unsigned char INTEDG @ 0x0B9;
+"128
+[v _C `Vb ~T0 @X0 1 e@24 ]
+[; ;HC18M584xA.h: 128: volatile bit C @ ((unsigned)&STATUS*8)+0;
+"129
+[v _DC `Vb ~T0 @X0 1 e@25 ]
+[; ;HC18M584xA.h: 129: volatile bit DC @ ((unsigned)&STATUS*8)+1;
+"130
+[v _Z `Vb ~T0 @X0 1 e@26 ]
+[; ;HC18M584xA.h: 130: volatile bit Z @ ((unsigned)&STATUS*8)+2;
+"131
+[v _PD `Vb ~T0 @X0 1 e@27 ]
+[; ;HC18M584xA.h: 131: volatile bit PD @ ((unsigned)&STATUS*8)+3;
+"132
+[v _TO `Vb ~T0 @X0 1 e@28 ]
+[; ;HC18M584xA.h: 132: volatile bit TO @ ((unsigned)&STATUS*8)+4;
+"133
+[v _RP0 `Vb ~T0 @X0 1 e@29 ]
+[; ;HC18M584xA.h: 133: volatile bit RP0 @ ((unsigned)&STATUS*8)+5;
+"134
+[v _RP1 `Vb ~T0 @X0 1 e@30 ]
+[; ;HC18M584xA.h: 134: volatile bit RP1 @ ((unsigned)&STATUS*8)+6;
+"135
+[v _IRP `Vb ~T0 @X0 1 e@31 ]
+[; ;HC18M584xA.h: 135: volatile bit IRP @ ((unsigned)&STATUS*8)+7;
+"137
+[v _T0IE `Vb ~T0 @X0 1 e@72 ]
+[; ;HC18M584xA.h: 137: volatile bit T0IE @ ((unsigned)&INTCON*8)+0;
+"138
+[v _PBIE `Vb ~T0 @X0 1 e@73 ]
+[; ;HC18M584xA.h: 138: volatile bit PBIE @ ((unsigned)&INTCON*8)+1;
+"139
+[v _INT0E `Vb ~T0 @X0 1 e@74 ]
+[; ;HC18M584xA.h: 139: volatile bit INT0E @ ((unsigned)&INTCON*8)+2;
+"140
+[v _T0IF `Vb ~T0 @X0 1 e@75 ]
+[; ;HC18M584xA.h: 140: volatile bit T0IF @ ((unsigned)&INTCON*8)+3;
+"141
+[v _PBIF `Vb ~T0 @X0 1 e@76 ]
+[; ;HC18M584xA.h: 141: volatile bit PBIF @ ((unsigned)&INTCON*8)+4;
+"142
+[v _INT0F `Vb ~T0 @X0 1 e@77 ]
+[; ;HC18M584xA.h: 142: volatile bit INT0F @ ((unsigned)&INTCON*8)+5;
+"143
+[v _GIE `Vb ~T0 @X0 1 e@79 ]
+[; ;HC18M584xA.h: 143: volatile bit GIE @ ((unsigned)&INTCON*8)+7;
+"145
+[v _TRISA0 `Vb ~T0 @X0 1 e@128 ]
+[; ;HC18M584xA.h: 145: volatile bit TRISA0 @ ((unsigned)&TRISA*8)+0;
+"146
+[v _TRISA1 `Vb ~T0 @X0 1 e@129 ]
+[; ;HC18M584xA.h: 146: volatile bit TRISA1 @ ((unsigned)&TRISA*8)+1;
+"147
+[v _TRISA2 `Vb ~T0 @X0 1 e@130 ]
+[; ;HC18M584xA.h: 147: volatile bit TRISA2 @ ((unsigned)&TRISA*8)+2;
+"148
+[v _TRISA3 `Vb ~T0 @X0 1 e@131 ]
+[; ;HC18M584xA.h: 148: volatile bit TRISA3 @ ((unsigned)&TRISA*8)+3;
+"149
+[v _TRISA4 `Vb ~T0 @X0 1 e@132 ]
+[; ;HC18M584xA.h: 149: volatile bit TRISA4 @ ((unsigned)&TRISA*8)+4;
+"150
+[v _TRISA5 `Vb ~T0 @X0 1 e@133 ]
+[; ;HC18M584xA.h: 150: volatile bit TRISA5 @ ((unsigned)&TRISA*8)+5;
+"151
+[v _TRISA6 `Vb ~T0 @X0 1 e@134 ]
+[; ;HC18M584xA.h: 151: volatile bit TRISA6 @ ((unsigned)&TRISA*8)+6;
+"153
+[v _TRISB0 `Vb ~T0 @X0 1 e@136 ]
+[; ;HC18M584xA.h: 153: volatile bit TRISB0 @ ((unsigned)&TRISB*8)+0;
+"154
+[v _TRISB1 `Vb ~T0 @X0 1 e@137 ]
+[; ;HC18M584xA.h: 154: volatile bit TRISB1 @ ((unsigned)&TRISB*8)+1;
+"155
+[v _TRISB2 `Vb ~T0 @X0 1 e@138 ]
+[; ;HC18M584xA.h: 155: volatile bit TRISB2 @ ((unsigned)&TRISB*8)+2;
+"156
+[v _TRISB3 `Vb ~T0 @X0 1 e@139 ]
+[; ;HC18M584xA.h: 156: volatile bit TRISB3 @ ((unsigned)&TRISB*8)+3;
+"157
+[v _TRISB4 `Vb ~T0 @X0 1 e@140 ]
+[; ;HC18M584xA.h: 157: volatile bit TRISB4 @ ((unsigned)&TRISB*8)+4;
+"158
+[v _TRISB5 `Vb ~T0 @X0 1 e@141 ]
+[; ;HC18M584xA.h: 158: volatile bit TRISB5 @ ((unsigned)&TRISB*8)+5;
+"159
+[v _TRISB6 `Vb ~T0 @X0 1 e@142 ]
+[; ;HC18M584xA.h: 159: volatile bit TRISB6 @ ((unsigned)&TRISB*8)+6;
+"161
+[v _TRISC0 `Vb ~T0 @X0 1 e@144 ]
+[; ;HC18M584xA.h: 161: volatile bit TRISC0 @ ((unsigned)&TRISC*8)+0;
+"162
+[v _TRISC1 `Vb ~T0 @X0 1 e@145 ]
+[; ;HC18M584xA.h: 162: volatile bit TRISC1 @ ((unsigned)&TRISC*8)+1;
+"163
+[v _TRISC2 `Vb ~T0 @X0 1 e@146 ]
+[; ;HC18M584xA.h: 163: volatile bit TRISC2 @ ((unsigned)&TRISC*8)+2;
+"164
+[v _TRISC3 `Vb ~T0 @X0 1 e@147 ]
+[; ;HC18M584xA.h: 164: volatile bit TRISC3 @ ((unsigned)&TRISC*8)+3;
+"165
+[v _TRISC4 `Vb ~T0 @X0 1 e@148 ]
+[; ;HC18M584xA.h: 165: volatile bit TRISC4 @ ((unsigned)&TRISC*8)+4;
+"166
+[v _TRISC5 `Vb ~T0 @X0 1 e@149 ]
+[; ;HC18M584xA.h: 166: volatile bit TRISC5 @ ((unsigned)&TRISC*8)+5;
+"167
+[v _TRISC6 `Vb ~T0 @X0 1 e@150 ]
+[; ;HC18M584xA.h: 167: volatile bit TRISC6 @ ((unsigned)&TRISC*8)+6;
+"168
+[v _TRISC7 `Vb ~T0 @X0 1 e@151 ]
+[; ;HC18M584xA.h: 168: volatile bit TRISC7 @ ((unsigned)&TRISC*8)+7;
+"170
+[v _PORTA0 `Vb ~T0 @X0 1 e@152 ]
+[; ;HC18M584xA.h: 170: volatile bit PORTA0 @ ((unsigned)&PORTA*8)+0;
+"171
+[v _PORTA1 `Vb ~T0 @X0 1 e@153 ]
+[; ;HC18M584xA.h: 171: volatile bit PORTA1 @ ((unsigned)&PORTA*8)+1;
+"172
+[v _PORTA2 `Vb ~T0 @X0 1 e@154 ]
+[; ;HC18M584xA.h: 172: volatile bit PORTA2 @ ((unsigned)&PORTA*8)+2;
+"173
+[v _PORTA3 `Vb ~T0 @X0 1 e@155 ]
+[; ;HC18M584xA.h: 173: volatile bit PORTA3 @ ((unsigned)&PORTA*8)+3;
+"174
+[v _PORTA4 `Vb ~T0 @X0 1 e@156 ]
+[; ;HC18M584xA.h: 174: volatile bit PORTA4 @ ((unsigned)&PORTA*8)+4;
+"175
+[v _PORTA5 `Vb ~T0 @X0 1 e@157 ]
+[; ;HC18M584xA.h: 175: volatile bit PORTA5 @ ((unsigned)&PORTA*8)+5;
+"176
+[v _PORTA6 `Vb ~T0 @X0 1 e@158 ]
+[; ;HC18M584xA.h: 176: volatile bit PORTA6 @ ((unsigned)&PORTA*8)+6;
+"178
+[v _PORTB0 `Vb ~T0 @X0 1 e@160 ]
+[; ;HC18M584xA.h: 178: volatile bit PORTB0 @ ((unsigned)&PORTB*8)+0;
+"179
+[v _PORTB1 `Vb ~T0 @X0 1 e@161 ]
+[; ;HC18M584xA.h: 179: volatile bit PORTB1 @ ((unsigned)&PORTB*8)+1;
+"180
+[v _PORTB2 `Vb ~T0 @X0 1 e@162 ]
+[; ;HC18M584xA.h: 180: volatile bit PORTB2 @ ((unsigned)&PORTB*8)+2;
+"181
+[v _PORTB3 `Vb ~T0 @X0 1 e@163 ]
+[; ;HC18M584xA.h: 181: volatile bit PORTB3 @ ((unsigned)&PORTB*8)+3;
+"182
+[v _PORTB4 `Vb ~T0 @X0 1 e@164 ]
+[; ;HC18M584xA.h: 182: volatile bit PORTB4 @ ((unsigned)&PORTB*8)+4;
+"183
+[v _PORTB5 `Vb ~T0 @X0 1 e@165 ]
+[; ;HC18M584xA.h: 183: volatile bit PORTB5 @ ((unsigned)&PORTB*8)+5;
+"184
+[v _PORTB6 `Vb ~T0 @X0 1 e@166 ]
+[; ;HC18M584xA.h: 184: volatile bit PORTB6 @ ((unsigned)&PORTB*8)+6;
+"186
+[v _PORTC0 `Vb ~T0 @X0 1 e@168 ]
+[; ;HC18M584xA.h: 186: volatile bit PORTC0 @ ((unsigned)&PORTC*8)+0;
+"187
+[v _PORTC1 `Vb ~T0 @X0 1 e@169 ]
+[; ;HC18M584xA.h: 187: volatile bit PORTC1 @ ((unsigned)&PORTC*8)+1;
+"188
+[v _PORTC2 `Vb ~T0 @X0 1 e@170 ]
+[; ;HC18M584xA.h: 188: volatile bit PORTC2 @ ((unsigned)&PORTC*8)+2;
+"189
+[v _PORTC3 `Vb ~T0 @X0 1 e@171 ]
+[; ;HC18M584xA.h: 189: volatile bit PORTC3 @ ((unsigned)&PORTC*8)+3;
+"190
+[v _PORTC4 `Vb ~T0 @X0 1 e@172 ]
+[; ;HC18M584xA.h: 190: volatile bit PORTC4 @ ((unsigned)&PORTC*8)+4;
+"191
+[v _PORTC5 `Vb ~T0 @X0 1 e@173 ]
+[; ;HC18M584xA.h: 191: volatile bit PORTC5 @ ((unsigned)&PORTC*8)+5;
+"192
+[v _PORTC6 `Vb ~T0 @X0 1 e@174 ]
+[; ;HC18M584xA.h: 192: volatile bit PORTC6 @ ((unsigned)&PORTC*8)+6;
+"193
+[v _PORTC7 `Vb ~T0 @X0 1 e@175 ]
+[; ;HC18M584xA.h: 193: volatile bit PORTC7 @ ((unsigned)&PORTC*8)+7;
+"195
+[v _WPUA0 `Vb ~T0 @X0 1 e@176 ]
+[; ;HC18M584xA.h: 195: volatile bit WPUA0 @ ((unsigned)&WPUA*8)+0;
+"196
+[v _WPUA1 `Vb ~T0 @X0 1 e@177 ]
+[; ;HC18M584xA.h: 196: volatile bit WPUA1 @ ((unsigned)&WPUA*8)+1;
+"197
+[v _WPUA2 `Vb ~T0 @X0 1 e@178 ]
+[; ;HC18M584xA.h: 197: volatile bit WPUA2 @ ((unsigned)&WPUA*8)+2;
+"198
+[v _WPUA3 `Vb ~T0 @X0 1 e@179 ]
+[; ;HC18M584xA.h: 198: volatile bit WPUA3 @ ((unsigned)&WPUA*8)+3;
+"199
+[v _WPUA4 `Vb ~T0 @X0 1 e@180 ]
+[; ;HC18M584xA.h: 199: volatile bit WPUA4 @ ((unsigned)&WPUA*8)+4;
+"200
+[v _WPUA5 `Vb ~T0 @X0 1 e@181 ]
+[; ;HC18M584xA.h: 200: volatile bit WPUA5 @ ((unsigned)&WPUA*8)+5;
+"201
+[v _WPUA6 `Vb ~T0 @X0 1 e@182 ]
+[; ;HC18M584xA.h: 201: volatile bit WPUA6 @ ((unsigned)&WPUA*8)+6;
+"203
+[v _WPUB0 `Vb ~T0 @X0 1 e@184 ]
+[; ;HC18M584xA.h: 203: volatile bit WPUB0 @ ((unsigned)&WPUB*8)+0;
+"204
+[v _WPUB1 `Vb ~T0 @X0 1 e@185 ]
+[; ;HC18M584xA.h: 204: volatile bit WPUB1 @ ((unsigned)&WPUB*8)+1;
+"205
+[v _WPUB2 `Vb ~T0 @X0 1 e@186 ]
+[; ;HC18M584xA.h: 205: volatile bit WPUB2 @ ((unsigned)&WPUB*8)+2;
+"206
+[v _WPUB3 `Vb ~T0 @X0 1 e@187 ]
+[; ;HC18M584xA.h: 206: volatile bit WPUB3 @ ((unsigned)&WPUB*8)+3;
+"207
+[v _WPUB4 `Vb ~T0 @X0 1 e@188 ]
+[; ;HC18M584xA.h: 207: volatile bit WPUB4 @ ((unsigned)&WPUB*8)+4;
+"208
+[v _WPUB5 `Vb ~T0 @X0 1 e@189 ]
+[; ;HC18M584xA.h: 208: volatile bit WPUB5 @ ((unsigned)&WPUB*8)+5;
+"209
+[v _WPUB6 `Vb ~T0 @X0 1 e@190 ]
+[; ;HC18M584xA.h: 209: volatile bit WPUB6 @ ((unsigned)&WPUB*8)+6;
+"211
+[v _WPUC0 `Vb ~T0 @X0 1 e@192 ]
+[; ;HC18M584xA.h: 211: volatile bit WPUC0 @ ((unsigned)&WPUC*8)+0;
+"212
+[v _WPUC1 `Vb ~T0 @X0 1 e@193 ]
+[; ;HC18M584xA.h: 212: volatile bit WPUC1 @ ((unsigned)&WPUC*8)+1;
+"213
+[v _WPUC2 `Vb ~T0 @X0 1 e@194 ]
+[; ;HC18M584xA.h: 213: volatile bit WPUC2 @ ((unsigned)&WPUC*8)+2;
+"214
+[v _WPUC3 `Vb ~T0 @X0 1 e@195 ]
+[; ;HC18M584xA.h: 214: volatile bit WPUC3 @ ((unsigned)&WPUC*8)+3;
+"215
+[v _WPUC4 `Vb ~T0 @X0 1 e@196 ]
+[; ;HC18M584xA.h: 215: volatile bit WPUC4 @ ((unsigned)&WPUC*8)+4;
+"216
+[v _WPUC5 `Vb ~T0 @X0 1 e@197 ]
+[; ;HC18M584xA.h: 216: volatile bit WPUC5 @ ((unsigned)&WPUC*8)+5;
+"217
+[v _WPUC6 `Vb ~T0 @X0 1 e@198 ]
+[; ;HC18M584xA.h: 217: volatile bit WPUC6 @ ((unsigned)&WPUC*8)+6;
+"218
+[v _WPUC7 `Vb ~T0 @X0 1 e@199 ]
+[; ;HC18M584xA.h: 218: volatile bit WPUC7 @ ((unsigned)&WPUC*8)+7;
+"220
+[v _WPDA0 `Vb ~T0 @X0 1 e@200 ]
+[; ;HC18M584xA.h: 220: volatile bit WPDA0 @ ((unsigned)&WPDA*8)+0;
+"221
+[v _WPDA1 `Vb ~T0 @X0 1 e@201 ]
+[; ;HC18M584xA.h: 221: volatile bit WPDA1 @ ((unsigned)&WPDA*8)+1;
+"222
+[v _WPDA2 `Vb ~T0 @X0 1 e@202 ]
+[; ;HC18M584xA.h: 222: volatile bit WPDA2 @ ((unsigned)&WPDA*8)+2;
+"223
+[v _WPDA3 `Vb ~T0 @X0 1 e@203 ]
+[; ;HC18M584xA.h: 223: volatile bit WPDA3 @ ((unsigned)&WPDA*8)+3;
+"224
+[v _WPDA4 `Vb ~T0 @X0 1 e@204 ]
+[; ;HC18M584xA.h: 224: volatile bit WPDA4 @ ((unsigned)&WPDA*8)+4;
+"225
+[v _WPDA5 `Vb ~T0 @X0 1 e@205 ]
+[; ;HC18M584xA.h: 225: volatile bit WPDA5 @ ((unsigned)&WPDA*8)+5;
+"226
+[v _WPDA6 `Vb ~T0 @X0 1 e@206 ]
+[; ;HC18M584xA.h: 226: volatile bit WPDA6 @ ((unsigned)&WPDA*8)+6;
+"228
+[v _WPDB0 `Vb ~T0 @X0 1 e@208 ]
+[; ;HC18M584xA.h: 228: volatile bit WPDB0 @ ((unsigned)&WPDB*8)+0;
+"229
+[v _WPDB1 `Vb ~T0 @X0 1 e@209 ]
+[; ;HC18M584xA.h: 229: volatile bit WPDB1 @ ((unsigned)&WPDB*8)+1;
+"230
+[v _WPDB2 `Vb ~T0 @X0 1 e@210 ]
+[; ;HC18M584xA.h: 230: volatile bit WPDB2 @ ((unsigned)&WPDB*8)+2;
+"231
+[v _WPDB3 `Vb ~T0 @X0 1 e@211 ]
+[; ;HC18M584xA.h: 231: volatile bit WPDB3 @ ((unsigned)&WPDB*8)+3;
+"232
+[v _WPDB4 `Vb ~T0 @X0 1 e@212 ]
+[; ;HC18M584xA.h: 232: volatile bit WPDB4 @ ((unsigned)&WPDB*8)+4;
+"233
+[v _WPDB5 `Vb ~T0 @X0 1 e@213 ]
+[; ;HC18M584xA.h: 233: volatile bit WPDB5 @ ((unsigned)&WPDB*8)+5;
+"234
+[v _WPDB6 `Vb ~T0 @X0 1 e@214 ]
+[; ;HC18M584xA.h: 234: volatile bit WPDB6 @ ((unsigned)&WPDB*8)+6;
+"236
+[v _WPDC0 `Vb ~T0 @X0 1 e@216 ]
+[; ;HC18M584xA.h: 236: volatile bit WPDC0 @ ((unsigned)&WPDC*8)+0;
+"237
+[v _WPDC1 `Vb ~T0 @X0 1 e@217 ]
+[; ;HC18M584xA.h: 237: volatile bit WPDC1 @ ((unsigned)&WPDC*8)+1;
+"238
+[v _WPDC2 `Vb ~T0 @X0 1 e@218 ]
+[; ;HC18M584xA.h: 238: volatile bit WPDC2 @ ((unsigned)&WPDC*8)+2;
+"239
+[v _WPDC3 `Vb ~T0 @X0 1 e@219 ]
+[; ;HC18M584xA.h: 239: volatile bit WPDC3 @ ((unsigned)&WPDC*8)+3;
+"240
+[v _WPDC4 `Vb ~T0 @X0 1 e@220 ]
+[; ;HC18M584xA.h: 240: volatile bit WPDC4 @ ((unsigned)&WPDC*8)+4;
+"241
+[v _WPDC5 `Vb ~T0 @X0 1 e@221 ]
+[; ;HC18M584xA.h: 241: volatile bit WPDC5 @ ((unsigned)&WPDC*8)+5;
+"242
+[v _WPDC6 `Vb ~T0 @X0 1 e@222 ]
+[; ;HC18M584xA.h: 242: volatile bit WPDC6 @ ((unsigned)&WPDC*8)+6;
+"243
+[v _WPDC7 `Vb ~T0 @X0 1 e@223 ]
+[; ;HC18M584xA.h: 243: volatile bit WPDC7 @ ((unsigned)&WPDC*8)+7;
+"245
+[v _IOCA0 `Vb ~T0 @X0 1 e@224 ]
+[; ;HC18M584xA.h: 245: volatile bit IOCA0 @ ((unsigned)&IOCA*8)+0;
+"246
+[v _IOCA1 `Vb ~T0 @X0 1 e@225 ]
+[; ;HC18M584xA.h: 246: volatile bit IOCA1 @ ((unsigned)&IOCA*8)+1;
+"247
+[v _IOCA2 `Vb ~T0 @X0 1 e@226 ]
+[; ;HC18M584xA.h: 247: volatile bit IOCA2 @ ((unsigned)&IOCA*8)+2;
+"248
+[v _IOCA3 `Vb ~T0 @X0 1 e@227 ]
+[; ;HC18M584xA.h: 248: volatile bit IOCA3 @ ((unsigned)&IOCA*8)+3;
+"249
+[v _IOCA4 `Vb ~T0 @X0 1 e@228 ]
+[; ;HC18M584xA.h: 249: volatile bit IOCA4 @ ((unsigned)&IOCA*8)+4;
+"250
+[v _IOCA5 `Vb ~T0 @X0 1 e@229 ]
+[; ;HC18M584xA.h: 250: volatile bit IOCA5 @ ((unsigned)&IOCA*8)+5;
+"251
+[v _IOCA6 `Vb ~T0 @X0 1 e@230 ]
+[; ;HC18M584xA.h: 251: volatile bit IOCA6 @ ((unsigned)&IOCA*8)+6;
+"253
+[v _IOCB0 `Vb ~T0 @X0 1 e@232 ]
+[; ;HC18M584xA.h: 253: volatile bit IOCB0 @ ((unsigned)&IOCB*8)+0;
+"254
+[v _IOCB1 `Vb ~T0 @X0 1 e@233 ]
+[; ;HC18M584xA.h: 254: volatile bit IOCB1 @ ((unsigned)&IOCB*8)+1;
+"255
+[v _IOCB2 `Vb ~T0 @X0 1 e@234 ]
+[; ;HC18M584xA.h: 255: volatile bit IOCB2 @ ((unsigned)&IOCB*8)+2;
+"256
+[v _IOCB3 `Vb ~T0 @X0 1 e@235 ]
+[; ;HC18M584xA.h: 256: volatile bit IOCB3 @ ((unsigned)&IOCB*8)+3;
+"257
+[v _IOCB4 `Vb ~T0 @X0 1 e@236 ]
+[; ;HC18M584xA.h: 257: volatile bit IOCB4 @ ((unsigned)&IOCB*8)+4;
+"258
+[v _IOCB5 `Vb ~T0 @X0 1 e@237 ]
+[; ;HC18M584xA.h: 258: volatile bit IOCB5 @ ((unsigned)&IOCB*8)+5;
+"259
+[v _IOCB6 `Vb ~T0 @X0 1 e@238 ]
+[; ;HC18M584xA.h: 259: volatile bit IOCB6 @ ((unsigned)&IOCB*8)+6;
+"261
+[v _IOCC0 `Vb ~T0 @X0 1 e@240 ]
+[; ;HC18M584xA.h: 261: volatile bit IOCC0 @ ((unsigned)&IOCC*8)+0;
+"262
+[v _IOCC1 `Vb ~T0 @X0 1 e@241 ]
+[; ;HC18M584xA.h: 262: volatile bit IOCC1 @ ((unsigned)&IOCC*8)+1;
+"263
+[v _IOCC2 `Vb ~T0 @X0 1 e@242 ]
+[; ;HC18M584xA.h: 263: volatile bit IOCC2 @ ((unsigned)&IOCC*8)+2;
+"264
+[v _IOCC3 `Vb ~T0 @X0 1 e@243 ]
+[; ;HC18M584xA.h: 264: volatile bit IOCC3 @ ((unsigned)&IOCC*8)+3;
+"265
+[v _IOCC4 `Vb ~T0 @X0 1 e@244 ]
+[; ;HC18M584xA.h: 265: volatile bit IOCC4 @ ((unsigned)&IOCC*8)+4;
+"266
+[v _IOCC5 `Vb ~T0 @X0 1 e@245 ]
+[; ;HC18M584xA.h: 266: volatile bit IOCC5 @ ((unsigned)&IOCC*8)+5;
+"267
+[v _IOCC6 `Vb ~T0 @X0 1 e@246 ]
+[; ;HC18M584xA.h: 267: volatile bit IOCC6 @ ((unsigned)&IOCC*8)+6;
+"268
+[v _IOCC7 `Vb ~T0 @X0 1 e@247 ]
+[; ;HC18M584xA.h: 268: volatile bit IOCC7 @ ((unsigned)&IOCC*8)+7;
+"270
+[v _ANSELA0 `Vb ~T0 @X0 1 e@272 ]
+[; ;HC18M584xA.h: 270: volatile bit ANSELA0 @ ((unsigned)&ANSELA*8)+0;
+"271
+[v _ANSELA1 `Vb ~T0 @X0 1 e@273 ]
+[; ;HC18M584xA.h: 271: volatile bit ANSELA1 @ ((unsigned)&ANSELA*8)+1;
+"272
+[v _ANSELA2 `Vb ~T0 @X0 1 e@274 ]
+[; ;HC18M584xA.h: 272: volatile bit ANSELA2 @ ((unsigned)&ANSELA*8)+2;
+"273
+[v _ANSELA3 `Vb ~T0 @X0 1 e@275 ]
+[; ;HC18M584xA.h: 273: volatile bit ANSELA3 @ ((unsigned)&ANSELA*8)+3;
+"274
+[v _ANSELA4 `Vb ~T0 @X0 1 e@276 ]
+[; ;HC18M584xA.h: 274: volatile bit ANSELA4 @ ((unsigned)&ANSELA*8)+4;
+"275
+[v _ANSELA5 `Vb ~T0 @X0 1 e@277 ]
+[; ;HC18M584xA.h: 275: volatile bit ANSELA5 @ ((unsigned)&ANSELA*8)+5;
+"276
+[v _ANSELA6 `Vb ~T0 @X0 1 e@278 ]
+[; ;HC18M584xA.h: 276: volatile bit ANSELA6 @ ((unsigned)&ANSELA*8)+6;
+"278
+[v _ANSELB0 `Vb ~T0 @X0 1 e@280 ]
+[; ;HC18M584xA.h: 278: volatile bit ANSELB0 @ ((unsigned)&ANSELB*8)+0;
+"279
+[v _ANSELB1 `Vb ~T0 @X0 1 e@281 ]
+[; ;HC18M584xA.h: 279: volatile bit ANSELB1 @ ((unsigned)&ANSELB*8)+1;
+"280
+[v _ANSELB2 `Vb ~T0 @X0 1 e@282 ]
+[; ;HC18M584xA.h: 280: volatile bit ANSELB2 @ ((unsigned)&ANSELB*8)+2;
+"281
+[v _ANSELB3 `Vb ~T0 @X0 1 e@283 ]
+[; ;HC18M584xA.h: 281: volatile bit ANSELB3 @ ((unsigned)&ANSELB*8)+3;
+"282
+[v _ANSELB4 `Vb ~T0 @X0 1 e@284 ]
+[; ;HC18M584xA.h: 282: volatile bit ANSELB4 @ ((unsigned)&ANSELB*8)+4;
+"283
+[v _ANSELB5 `Vb ~T0 @X0 1 e@285 ]
+[; ;HC18M584xA.h: 283: volatile bit ANSELB5 @ ((unsigned)&ANSELB*8)+5;
+"284
+[v _ANSELB6 `Vb ~T0 @X0 1 e@286 ]
+[; ;HC18M584xA.h: 284: volatile bit ANSELB6 @ ((unsigned)&ANSELB*8)+6;
+"286
+[v _ANSELC0 `Vb ~T0 @X0 1 e@288 ]
+[; ;HC18M584xA.h: 286: volatile bit ANSELC0 @ ((unsigned)&ANSELC*8)+0;
+"287
+[v _ANSELC1 `Vb ~T0 @X0 1 e@289 ]
+[; ;HC18M584xA.h: 287: volatile bit ANSELC1 @ ((unsigned)&ANSELC*8)+1;
+"288
+[v _ANSELC2 `Vb ~T0 @X0 1 e@290 ]
+[; ;HC18M584xA.h: 288: volatile bit ANSELC2 @ ((unsigned)&ANSELC*8)+2;
+"289
+[v _ANSELC3 `Vb ~T0 @X0 1 e@291 ]
+[; ;HC18M584xA.h: 289: volatile bit ANSELC3 @ ((unsigned)&ANSELC*8)+3;
+"290
+[v _ANSELC4 `Vb ~T0 @X0 1 e@292 ]
+[; ;HC18M584xA.h: 290: volatile bit ANSELC4 @ ((unsigned)&ANSELC*8)+4;
+"291
+[v _ANSELC5 `Vb ~T0 @X0 1 e@293 ]
+[; ;HC18M584xA.h: 291: volatile bit ANSELC5 @ ((unsigned)&ANSELC*8)+5;
+"292
+[v _ANSELC6 `Vb ~T0 @X0 1 e@294 ]
+[; ;HC18M584xA.h: 292: volatile bit ANSELC6 @ ((unsigned)&ANSELC*8)+6;
+"293
+[v _ANSELC7 `Vb ~T0 @X0 1 e@295 ]
+[; ;HC18M584xA.h: 293: volatile bit ANSELC7 @ ((unsigned)&ANSELC*8)+7;
+"295
+[v _PWM0_MAP0 `Vb ~T0 @X0 1 e@304 ]
+[; ;HC18M584xA.h: 295: volatile bit PWM0_MAP0 @ ((unsigned)&PWM_MAP*8)+0;
+"296
+[v _PWM0_MAP1 `Vb ~T0 @X0 1 e@305 ]
+[; ;HC18M584xA.h: 296: volatile bit PWM0_MAP1 @ ((unsigned)&PWM_MAP*8)+1;
+"297
+[v _PWM1_MAP0 `Vb ~T0 @X0 1 e@306 ]
+[; ;HC18M584xA.h: 297: volatile bit PWM1_MAP0 @ ((unsigned)&PWM_MAP*8)+2;
+"298
+[v _PWM1_MAP1 `Vb ~T0 @X0 1 e@307 ]
+[; ;HC18M584xA.h: 298: volatile bit PWM1_MAP1 @ ((unsigned)&PWM_MAP*8)+3;
+"299
+[v _PWM2_MAP0 `Vb ~T0 @X0 1 e@308 ]
+[; ;HC18M584xA.h: 299: volatile bit PWM2_MAP0 @ ((unsigned)&PWM_MAP*8)+4;
+"300
+[v _PWM2_MAP1 `Vb ~T0 @X0 1 e@309 ]
+[; ;HC18M584xA.h: 300: volatile bit PWM2_MAP1 @ ((unsigned)&PWM_MAP*8)+5;
+"301
+[v _PWM3_MAP0 `Vb ~T0 @X0 1 e@310 ]
+[; ;HC18M584xA.h: 301: volatile bit PWM3_MAP0 @ ((unsigned)&PWM_MAP*8)+6;
+"302
+[v _PWM3_MAP1 `Vb ~T0 @X0 1 e@311 ]
+[; ;HC18M584xA.h: 302: volatile bit PWM3_MAP1 @ ((unsigned)&PWM_MAP*8)+7;
+"304
+[v _PWM4_MAP0 `Vb ~T0 @X0 1 e@312 ]
+[; ;HC18M584xA.h: 304: volatile bit PWM4_MAP0 @ ((unsigned)&PWM4_MAP*8)+0;
+"305
+[v _PWM4_MAP1 `Vb ~T0 @X0 1 e@313 ]
+[; ;HC18M584xA.h: 305: volatile bit PWM4_MAP1 @ ((unsigned)&PWM4_MAP*8)+1;
+"307
+[v _TX_MAP0 `Vb ~T0 @X0 1 e@320 ]
+[; ;HC18M584xA.h: 307: volatile bit TX_MAP0 @ ((unsigned)&UART_MAP*8)+0;
+"308
+[v _TX_MAP1 `Vb ~T0 @X0 1 e@321 ]
+[; ;HC18M584xA.h: 308: volatile bit TX_MAP1 @ ((unsigned)&UART_MAP*8)+1;
+"309
+[v _RX_MAP4 `Vb ~T0 @X0 1 e@324 ]
+[; ;HC18M584xA.h: 309: volatile bit RX_MAP4 @ ((unsigned)&UART_MAP*8)+4;
+"310
+[v _RX_MAP5 `Vb ~T0 @X0 1 e@325 ]
+[; ;HC18M584xA.h: 310: volatile bit RX_MAP5 @ ((unsigned)&UART_MAP*8)+5;
+"312
+[v _MOSI_MAP0 `Vb ~T0 @X0 1 e@328 ]
+[; ;HC18M584xA.h: 312: volatile bit MOSI_MAP0 @ ((unsigned)&SPI_MAP*8)+0;
+"313
+[v _MOSI_MAP1 `Vb ~T0 @X0 1 e@329 ]
+[; ;HC18M584xA.h: 313: volatile bit MOSI_MAP1 @ ((unsigned)&SPI_MAP*8)+1;
+"314
+[v _MISO_MAP0 `Vb ~T0 @X0 1 e@330 ]
+[; ;HC18M584xA.h: 314: volatile bit MISO_MAP0 @ ((unsigned)&SPI_MAP*8)+2;
+"315
+[v _MISO_MAP1 `Vb ~T0 @X0 1 e@331 ]
+[; ;HC18M584xA.h: 315: volatile bit MISO_MAP1 @ ((unsigned)&SPI_MAP*8)+3;
+"316
+[v _SCK_MAP0 `Vb ~T0 @X0 1 e@332 ]
+[; ;HC18M584xA.h: 316: volatile bit SCK_MAP0 @ ((unsigned)&SPI_MAP*8)+4;
+"317
+[v _SCK_MAP1 `Vb ~T0 @X0 1 e@333 ]
+[; ;HC18M584xA.h: 317: volatile bit SCK_MAP1 @ ((unsigned)&SPI_MAP*8)+5;
+"318
+[v _SS_MAP0 `Vb ~T0 @X0 1 e@334 ]
+[; ;HC18M584xA.h: 318: volatile bit SS_MAP0 @ ((unsigned)&SPI_MAP*8)+6;
+"319
+[v _SS_MAP1 `Vb ~T0 @X0 1 e@335 ]
+[; ;HC18M584xA.h: 319: volatile bit SS_MAP1 @ ((unsigned)&SPI_MAP*8)+7;
+"321
+[v _SDA_MAP0 `Vb ~T0 @X0 1 e@336 ]
+[; ;HC18M584xA.h: 321: volatile bit SDA_MAP0 @ ((unsigned)&IIC_MAP*8)+0;
+"322
+[v _SDA_MAP1 `Vb ~T0 @X0 1 e@337 ]
+[; ;HC18M584xA.h: 322: volatile bit SDA_MAP1 @ ((unsigned)&IIC_MAP*8)+1;
+"323
+[v _SCL_MAP4 `Vb ~T0 @X0 1 e@340 ]
+[; ;HC18M584xA.h: 323: volatile bit SCL_MAP4 @ ((unsigned)&IIC_MAP*8)+4;
+"324
+[v _SCL_MAP5 `Vb ~T0 @X0 1 e@341 ]
+[; ;HC18M584xA.h: 324: volatile bit SCL_MAP5 @ ((unsigned)&IIC_MAP*8)+5;
+"326
+[v _PAIF `Vb ~T0 @X0 1 e@344 ]
+[; ;HC18M584xA.h: 326: volatile bit PAIF @ ((unsigned)&PIR*8)+0;
+"327
+[v _PAIE `Vb ~T0 @X0 1 e@345 ]
+[; ;HC18M584xA.h: 327: volatile bit PAIE @ ((unsigned)&PIR*8)+1;
+"328
+[v _ADIF `Vb ~T0 @X0 1 e@346 ]
+[; ;HC18M584xA.h: 328: volatile bit ADIF @ ((unsigned)&PIR*8)+2;
+"329
+[v _ADIE `Vb ~T0 @X0 1 e@347 ]
+[; ;HC18M584xA.h: 329: volatile bit ADIE @ ((unsigned)&PIR*8)+3;
+"330
+[v _INT1F `Vb ~T0 @X0 1 e@348 ]
+[; ;HC18M584xA.h: 330: volatile bit INT1F @ ((unsigned)&PIR*8)+4;
+"331
+[v _INT1E `Vb ~T0 @X0 1 e@349 ]
+[; ;HC18M584xA.h: 331: volatile bit INT1E @ ((unsigned)&PIR*8)+5;
+"332
+[v _T1IF `Vb ~T0 @X0 1 e@350 ]
+[; ;HC18M584xA.h: 332: volatile bit T1IF @ ((unsigned)&PIR*8)+6;
+"333
+[v _T1IE `Vb ~T0 @X0 1 e@351 ]
+[; ;HC18M584xA.h: 333: volatile bit T1IE @ ((unsigned)&PIR*8)+7;
+"335
+[v _PCIF `Vb ~T0 @X0 1 e@352 ]
+[; ;HC18M584xA.h: 335: volatile bit PCIF @ ((unsigned)&PIR1*8)+0;
+"336
+[v _PCIE `Vb ~T0 @X0 1 e@353 ]
+[; ;HC18M584xA.h: 336: volatile bit PCIE @ ((unsigned)&PIR1*8)+1;
+"337
+[v _PWM01IF `Vb ~T0 @X0 1 e@354 ]
+[; ;HC18M584xA.h: 337: volatile bit PWM01IF @ ((unsigned)&PIR1*8)+2;
+"338
+[v _PWM01IE `Vb ~T0 @X0 1 e@355 ]
+[; ;HC18M584xA.h: 338: volatile bit PWM01IE @ ((unsigned)&PIR1*8)+3;
+"339
+[v _CMP1IF `Vb ~T0 @X0 1 e@356 ]
+[; ;HC18M584xA.h: 339: volatile bit CMP1IF @ ((unsigned)&PIR1*8)+4;
+"340
+[v _CMP1IE `Vb ~T0 @X0 1 e@357 ]
+[; ;HC18M584xA.h: 340: volatile bit CMP1IE @ ((unsigned)&PIR1*8)+5;
+"341
+[v _CMP2IF `Vb ~T0 @X0 1 e@358 ]
+[; ;HC18M584xA.h: 341: volatile bit CMP2IF @ ((unsigned)&PIR1*8)+6;
+"342
+[v _CMP2IE `Vb ~T0 @X0 1 e@359 ]
+[; ;HC18M584xA.h: 342: volatile bit CMP2IE @ ((unsigned)&PIR1*8)+7;
+"344
+[v _PWM23IF `Vb ~T0 @X0 1 e@360 ]
+[; ;HC18M584xA.h: 344: volatile bit PWM23IF @ ((unsigned)&PIR2*8)+0;
+"345
+[v _PWM23IE `Vb ~T0 @X0 1 e@361 ]
+[; ;HC18M584xA.h: 345: volatile bit PWM23IE @ ((unsigned)&PIR2*8)+1;
+"346
+[v _PWM4IF `Vb ~T0 @X0 1 e@362 ]
+[; ;HC18M584xA.h: 346: volatile bit PWM4IF @ ((unsigned)&PIR2*8)+2;
+"347
+[v _PWM4IE `Vb ~T0 @X0 1 e@363 ]
+[; ;HC18M584xA.h: 347: volatile bit PWM4IE @ ((unsigned)&PIR2*8)+3;
+"348
+[v _TXIF `Vb ~T0 @X0 1 e@364 ]
+[; ;HC18M584xA.h: 348: volatile bit TXIF @ ((unsigned)&PIR2*8)+4;
+"349
+[v _TXIE `Vb ~T0 @X0 1 e@365 ]
+[; ;HC18M584xA.h: 349: volatile bit TXIE @ ((unsigned)&PIR2*8)+5;
+"350
+[v _RXIF `Vb ~T0 @X0 1 e@366 ]
+[; ;HC18M584xA.h: 350: volatile bit RXIF @ ((unsigned)&PIR2*8)+6;
+"351
+[v _RXIE `Vb ~T0 @X0 1 e@367 ]
+[; ;HC18M584xA.h: 351: volatile bit RXIE @ ((unsigned)&PIR2*8)+7;
+"353
+[v _IICIF `Vb ~T0 @X0 1 e@368 ]
+[; ;HC18M584xA.h: 353: volatile bit IICIF @ ((unsigned)&PIR3*8)+0;
+"354
+[v _IICIE `Vb ~T0 @X0 1 e@369 ]
+[; ;HC18M584xA.h: 354: volatile bit IICIE @ ((unsigned)&PIR3*8)+1;
+"355
+[v _T2IF `Vb ~T0 @X0 1 e@370 ]
+[; ;HC18M584xA.h: 355: volatile bit T2IF @ ((unsigned)&PIR3*8)+2;
+"356
+[v _T2IE `Vb ~T0 @X0 1 e@371 ]
+[; ;HC18M584xA.h: 356: volatile bit T2IE @ ((unsigned)&PIR3*8)+3;
+"357
+[v _MODF `Vb ~T0 @X0 1 e@372 ]
+[; ;HC18M584xA.h: 357: volatile bit MODF @ ((unsigned)&PIR3*8)+4;
+"358
+[v _SPIF `Vb ~T0 @X0 1 e@373 ]
+[; ;HC18M584xA.h: 358: volatile bit SPIF @ ((unsigned)&PIR3*8)+5;
+"359
+[v _SPIE `Vb ~T0 @X0 1 e@374 ]
+[; ;HC18M584xA.h: 359: volatile bit SPIE @ ((unsigned)&PIR3*8)+6;
+"361
+[v _T0OSCEN `Vb ~T0 @X0 1 e@384 ]
+[; ;HC18M584xA.h: 361: volatile bit T0OSCEN @ ((unsigned)&T0CON*8)+0;
+"362
+[v _T0SE `Vb ~T0 @X0 1 e@385 ]
+[; ;HC18M584xA.h: 362: volatile bit T0SE @ ((unsigned)&T0CON*8)+1;
+"363
+[v _T0CS `Vb ~T0 @X0 1 e@386 ]
+[; ;HC18M584xA.h: 363: volatile bit T0CS @ ((unsigned)&T0CON*8)+2;
+"365
+[v _T1ON `Vb ~T0 @X0 1 e@392 ]
+[; ;HC18M584xA.h: 365: volatile bit T1ON @ ((unsigned)&T1CON*8)+0;
+"366
+[v _T1SYNC `Vb ~T0 @X0 1 e@396 ]
+[; ;HC18M584xA.h: 366: volatile bit T1SYNC @ ((unsigned)&T1CON*8)+4;
+"367
+[v _T1OSCEN `Vb ~T0 @X0 1 e@397 ]
+[; ;HC18M584xA.h: 367: volatile bit T1OSCEN @ ((unsigned)&T1CON*8)+5;
+"368
+[v _T1CS0 `Vb ~T0 @X0 1 e@398 ]
+[; ;HC18M584xA.h: 368: volatile bit T1CS0 @ ((unsigned)&T1CON*8)+6;
+"369
+[v _T1CS1 `Vb ~T0 @X0 1 e@399 ]
+[; ;HC18M584xA.h: 369: volatile bit T1CS1 @ ((unsigned)&T1CON*8)+7;
+"371
+[v _T1CKPS0 `Vb ~T0 @X0 1 e@416 ]
+[; ;HC18M584xA.h: 371: volatile bit T1CKPS0 @ ((unsigned)&PR1CON*8)+0;
+"372
+[v _T1CKPS1 `Vb ~T0 @X0 1 e@417 ]
+[; ;HC18M584xA.h: 372: volatile bit T1CKPS1 @ ((unsigned)&PR1CON*8)+1;
+"373
+[v _T1CKPS2 `Vb ~T0 @X0 1 e@418 ]
+[; ;HC18M584xA.h: 373: volatile bit T1CKPS2 @ ((unsigned)&PR1CON*8)+2;
+"374
+[v _T1CKPS3 `Vb ~T0 @X0 1 e@419 ]
+[; ;HC18M584xA.h: 374: volatile bit T1CKPS3 @ ((unsigned)&PR1CON*8)+3;
+"376
+[v _T2ON `Vb ~T0 @X0 1 e@424 ]
+[; ;HC18M584xA.h: 376: volatile bit T2ON @ ((unsigned)&T2CON*8)+0;
+"377
+[v _T2CKPS0 `Vb ~T0 @X0 1 e@425 ]
+[; ;HC18M584xA.h: 377: volatile bit T2CKPS0 @ ((unsigned)&T2CON*8)+1;
+"378
+[v _T2CKPS1 `Vb ~T0 @X0 1 e@426 ]
+[; ;HC18M584xA.h: 378: volatile bit T2CKPS1 @ ((unsigned)&T2CON*8)+2;
+"379
+[v _T2CKPS2 `Vb ~T0 @X0 1 e@427 ]
+[; ;HC18M584xA.h: 379: volatile bit T2CKPS2 @ ((unsigned)&T2CON*8)+3;
+"380
+[v _T2CKPS3 `Vb ~T0 @X0 1 e@428 ]
+[; ;HC18M584xA.h: 380: volatile bit T2CKPS3 @ ((unsigned)&T2CON*8)+4;
+"381
+[v _SCS `Vb ~T0 @X0 1 e@431 ]
+[; ;HC18M584xA.h: 381: volatile bit SCS @ ((unsigned)&T2CON*8)+7;
+"383
+[v _PS0 `Vb ~T0 @X0 1 e@448 ]
+[; ;HC18M584xA.h: 383: volatile bit PS0 @ ((unsigned)&OPTION*8)+0;
+"384
+[v _PS1 `Vb ~T0 @X0 1 e@449 ]
+[; ;HC18M584xA.h: 384: volatile bit PS1 @ ((unsigned)&OPTION*8)+1;
+"385
+[v _PS2 `Vb ~T0 @X0 1 e@450 ]
+[; ;HC18M584xA.h: 385: volatile bit PS2 @ ((unsigned)&OPTION*8)+2;
+"386
+[v _PSA `Vb ~T0 @X0 1 e@451 ]
+[; ;HC18M584xA.h: 386: volatile bit PSA @ ((unsigned)&OPTION*8)+3;
+"387
+[v _VBGEN `Vb ~T0 @X0 1 e@454 ]
+[; ;HC18M584xA.h: 387: volatile bit VBGEN @ ((unsigned)&OPTION*8)+6;
+"388
+[v _WDTEN `Vb ~T0 @X0 1 e@455 ]
+[; ;HC18M584xA.h: 388: volatile bit WDTEN @ ((unsigned)&OPTION*8)+7;
+"390
+[v _ADEN `Vb ~T0 @X0 1 e@472 ]
+[; ;HC18M584xA.h: 390: volatile bit ADEN @ ((unsigned)&ADCON0*8)+0;
+"391
+[v _ADON `Vb ~T0 @X0 1 e@473 ]
+[; ;HC18M584xA.h: 391: volatile bit ADON @ ((unsigned)&ADCON0*8)+1;
+"392
+[v _CHS0 `Vb ~T0 @X0 1 e@474 ]
+[; ;HC18M584xA.h: 392: volatile bit CHS0 @ ((unsigned)&ADCON0*8)+2;
+"393
+[v _CHS1 `Vb ~T0 @X0 1 e@475 ]
+[; ;HC18M584xA.h: 393: volatile bit CHS1 @ ((unsigned)&ADCON0*8)+3;
+"394
+[v _CHS2 `Vb ~T0 @X0 1 e@476 ]
+[; ;HC18M584xA.h: 394: volatile bit CHS2 @ ((unsigned)&ADCON0*8)+4;
+"395
+[v _CHS3 `Vb ~T0 @X0 1 e@477 ]
+[; ;HC18M584xA.h: 395: volatile bit CHS3 @ ((unsigned)&ADCON0*8)+5;
+"396
+[v _CHS4 `Vb ~T0 @X0 1 e@478 ]
+[; ;HC18M584xA.h: 396: volatile bit CHS4 @ ((unsigned)&ADCON0*8)+6;
+"398
+[v _VHS0 `Vb ~T0 @X0 1 e@481 ]
+[; ;HC18M584xA.h: 398: volatile bit VHS0 @ ((unsigned)&ADCON1*8)+1;
+"399
+[v _VHS1 `Vb ~T0 @X0 1 e@482 ]
+[; ;HC18M584xA.h: 399: volatile bit VHS1 @ ((unsigned)&ADCON1*8)+2;
+"400
+[v _ADCS0 `Vb ~T0 @X0 1 e@484 ]
+[; ;HC18M584xA.h: 400: volatile bit ADCS0 @ ((unsigned)&ADCON1*8)+4;
+"401
+[v _ADCS1 `Vb ~T0 @X0 1 e@485 ]
+[; ;HC18M584xA.h: 401: volatile bit ADCS1 @ ((unsigned)&ADCON1*8)+5;
+"402
+[v _ADCS2 `Vb ~T0 @X0 1 e@486 ]
+[; ;HC18M584xA.h: 402: volatile bit ADCS2 @ ((unsigned)&ADCON1*8)+6;
+"404
+[v _ADJTRIM0 `Vb ~T0 @X0 1 e@488 ]
+[; ;HC18M584xA.h: 404: volatile bit ADJTRIM0 @ ((unsigned)&ADCJMD*8)+0;
+"405
+[v _ADJTRIM1 `Vb ~T0 @X0 1 e@489 ]
+[; ;HC18M584xA.h: 405: volatile bit ADJTRIM1 @ ((unsigned)&ADCJMD*8)+1;
+"406
+[v _ADJTRIM2 `Vb ~T0 @X0 1 e@490 ]
+[; ;HC18M584xA.h: 406: volatile bit ADJTRIM2 @ ((unsigned)&ADCJMD*8)+2;
+"407
+[v _ADJTRIM3 `Vb ~T0 @X0 1 e@491 ]
+[; ;HC18M584xA.h: 407: volatile bit ADJTRIM3 @ ((unsigned)&ADCJMD*8)+3;
+"408
+[v _ADJTRIM4 `Vb ~T0 @X0 1 e@492 ]
+[; ;HC18M584xA.h: 408: volatile bit ADJTRIM4 @ ((unsigned)&ADCJMD*8)+4;
+"409
+[v _ADJTRIM5 `Vb ~T0 @X0 1 e@493 ]
+[; ;HC18M584xA.h: 409: volatile bit ADJTRIM5 @ ((unsigned)&ADCJMD*8)+5;
+"411
+[v _CMP1OEN `Vb ~T0 @X0 1 e@496 ]
+[; ;HC18M584xA.h: 411: volatile bit CMP1OEN @ ((unsigned)&CMP1CON0*8)+0;
+"412
+[v _CMP1OUT `Vb ~T0 @X0 1 e@497 ]
+[; ;HC18M584xA.h: 412: volatile bit CMP1OUT @ ((unsigned)&CMP1CON0*8)+1;
+"413
+[v _CMP1NV `Vb ~T0 @X0 1 e@498 ]
+[; ;HC18M584xA.h: 413: volatile bit CMP1NV @ ((unsigned)&CMP1CON0*8)+2;
+"414
+[v _CMP1NS0 `Vb ~T0 @X0 1 e@499 ]
+[; ;HC18M584xA.h: 414: volatile bit CMP1NS0 @ ((unsigned)&CMP1CON0*8)+3;
+"415
+[v _CMP1NS1 `Vb ~T0 @X0 1 e@500 ]
+[; ;HC18M584xA.h: 415: volatile bit CMP1NS1 @ ((unsigned)&CMP1CON0*8)+4;
+"416
+[v _CMP1NS2 `Vb ~T0 @X0 1 e@501 ]
+[; ;HC18M584xA.h: 416: volatile bit CMP1NS2 @ ((unsigned)&CMP1CON0*8)+5;
+"417
+[v _CMP1PS `Vb ~T0 @X0 1 e@502 ]
+[; ;HC18M584xA.h: 417: volatile bit CMP1PS @ ((unsigned)&CMP1CON0*8)+6;
+"418
+[v _CMP1EN `Vb ~T0 @X0 1 e@503 ]
+[; ;HC18M584xA.h: 418: volatile bit CMP1EN @ ((unsigned)&CMP1CON0*8)+7;
+"420
+[v _LVDS10 `Vb ~T0 @X0 1 e@504 ]
+[; ;HC18M584xA.h: 420: volatile bit LVDS10 @ ((unsigned)&CMP1CON1*8)+0;
+"421
+[v _LVDS11 `Vb ~T0 @X0 1 e@505 ]
+[; ;HC18M584xA.h: 421: volatile bit LVDS11 @ ((unsigned)&CMP1CON1*8)+1;
+"422
+[v _LVDS12 `Vb ~T0 @X0 1 e@506 ]
+[; ;HC18M584xA.h: 422: volatile bit LVDS12 @ ((unsigned)&CMP1CON1*8)+2;
+"423
+[v _LVDS13 `Vb ~T0 @X0 1 e@507 ]
+[; ;HC18M584xA.h: 423: volatile bit LVDS13 @ ((unsigned)&CMP1CON1*8)+3;
+"424
+[v _RBIAS1_L `Vb ~T0 @X0 1 e@508 ]
+[; ;HC18M584xA.h: 424: volatile bit RBIAS1_L @ ((unsigned)&CMP1CON1*8)+4;
+"425
+[v _RBIAS1_H `Vb ~T0 @X0 1 e@509 ]
+[; ;HC18M584xA.h: 425: volatile bit RBIAS1_H @ ((unsigned)&CMP1CON1*8)+5;
+"426
+[v _OPAPS `Vb ~T0 @X0 1 e@510 ]
+[; ;HC18M584xA.h: 426: volatile bit OPAPS @ ((unsigned)&CMP1CON1*8)+6;
+"427
+[v _CMP1IM `Vb ~T0 @X0 1 e@511 ]
+[; ;HC18M584xA.h: 427: volatile bit CMP1IM @ ((unsigned)&CMP1CON1*8)+7;
+"429
+[v _CMP2OEN `Vb ~T0 @X0 1 e@512 ]
+[; ;HC18M584xA.h: 429: volatile bit CMP2OEN @ ((unsigned)&CMP2CON0*8)+0;
+"430
+[v _CMP2OUT `Vb ~T0 @X0 1 e@513 ]
+[; ;HC18M584xA.h: 430: volatile bit CMP2OUT @ ((unsigned)&CMP2CON0*8)+1;
+"431
+[v _CMP2NV `Vb ~T0 @X0 1 e@514 ]
+[; ;HC18M584xA.h: 431: volatile bit CMP2NV @ ((unsigned)&CMP2CON0*8)+2;
+"432
+[v _CMP2NS0 `Vb ~T0 @X0 1 e@515 ]
+[; ;HC18M584xA.h: 432: volatile bit CMP2NS0 @ ((unsigned)&CMP2CON0*8)+3;
+"433
+[v _CMP2NS1 `Vb ~T0 @X0 1 e@516 ]
+[; ;HC18M584xA.h: 433: volatile bit CMP2NS1 @ ((unsigned)&CMP2CON0*8)+4;
+"434
+[v _CMP2IM `Vb ~T0 @X0 1 e@518 ]
+[; ;HC18M584xA.h: 434: volatile bit CMP2IM @ ((unsigned)&CMP2CON0*8)+6;
+"435
+[v _OPCMP2EN `Vb ~T0 @X0 1 e@519 ]
+[; ;HC18M584xA.h: 435: volatile bit OPCMP2EN @ ((unsigned)&CMP2CON0*8)+7;
+"437
+[v _CMP1DBC0 `Vb ~T0 @X0 1 e@528 ]
+[; ;HC18M584xA.h: 437: volatile bit CMP1DBC0 @ ((unsigned)&CMP1DBC*8)+0;
+"438
+[v _CMP1DBC1 `Vb ~T0 @X0 1 e@529 ]
+[; ;HC18M584xA.h: 438: volatile bit CMP1DBC1 @ ((unsigned)&CMP1DBC*8)+1;
+"439
+[v _CMP1DBC2 `Vb ~T0 @X0 1 e@530 ]
+[; ;HC18M584xA.h: 439: volatile bit CMP1DBC2 @ ((unsigned)&CMP1DBC*8)+2;
+"440
+[v _CMP1DBC3 `Vb ~T0 @X0 1 e@531 ]
+[; ;HC18M584xA.h: 440: volatile bit CMP1DBC3 @ ((unsigned)&CMP1DBC*8)+3;
+"441
+[v _CMP1DBCEN `Vb ~T0 @X0 1 e@535 ]
+[; ;HC18M584xA.h: 441: volatile bit CMP1DBCEN @ ((unsigned)&CMP1DBC*8)+7;
+"443
+[v _CMP2DBC0 `Vb ~T0 @X0 1 e@536 ]
+[; ;HC18M584xA.h: 443: volatile bit CMP2DBC0 @ ((unsigned)&CMP2DBC*8)+0;
+"444
+[v _CMP2DBC1 `Vb ~T0 @X0 1 e@537 ]
+[; ;HC18M584xA.h: 444: volatile bit CMP2DBC1 @ ((unsigned)&CMP2DBC*8)+1;
+"445
+[v _CMP2DBC2 `Vb ~T0 @X0 1 e@538 ]
+[; ;HC18M584xA.h: 445: volatile bit CMP2DBC2 @ ((unsigned)&CMP2DBC*8)+2;
+"446
+[v _CMP2DBC3 `Vb ~T0 @X0 1 e@539 ]
+[; ;HC18M584xA.h: 446: volatile bit CMP2DBC3 @ ((unsigned)&CMP2DBC*8)+3;
+"447
+[v _CMP2DBCEN `Vb ~T0 @X0 1 e@543 ]
+[; ;HC18M584xA.h: 447: volatile bit CMP2DBCEN @ ((unsigned)&CMP2DBC*8)+7;
+"449
+[v _CMP1HYS `Vb ~T0 @X0 1 e@544 ]
+[; ;HC18M584xA.h: 449: volatile bit CMP1HYS @ ((unsigned)&CMPHYC*8)+0;
+"451
+[v _OPAG0 `Vb ~T0 @X0 1 e@552 ]
+[; ;HC18M584xA.h: 451: volatile bit OPAG0 @ ((unsigned)&OPA0C*8)+0;
+"452
+[v _OPAG1 `Vb ~T0 @X0 1 e@553 ]
+[; ;HC18M584xA.h: 452: volatile bit OPAG1 @ ((unsigned)&OPA0C*8)+1;
+"453
+[v _OPASW1 `Vb ~T0 @X0 1 e@554 ]
+[; ;HC18M584xA.h: 453: volatile bit OPASW1 @ ((unsigned)&OPA0C*8)+2;
+"454
+[v _OPOUTEN `Vb ~T0 @X0 1 e@556 ]
+[; ;HC18M584xA.h: 454: volatile bit OPOUTEN @ ((unsigned)&OPA0C*8)+4;
+"455
+[v _OPCMPSW `Vb ~T0 @X0 1 e@557 ]
+[; ;HC18M584xA.h: 455: volatile bit OPCMPSW @ ((unsigned)&OPA0C*8)+5;
+"456
+[v _OPASW2 `Vb ~T0 @X0 1 e@558 ]
+[; ;HC18M584xA.h: 456: volatile bit OPASW2 @ ((unsigned)&OPA0C*8)+6;
+"458
+[v _OPAOF0 `Vb ~T0 @X0 1 e@560 ]
+[; ;HC18M584xA.h: 458: volatile bit OPAOF0 @ ((unsigned)&OPAVOS*8)+0;
+"459
+[v _OPAOF1 `Vb ~T0 @X0 1 e@561 ]
+[; ;HC18M584xA.h: 459: volatile bit OPAOF1 @ ((unsigned)&OPAVOS*8)+1;
+"460
+[v _OPAOF2 `Vb ~T0 @X0 1 e@562 ]
+[; ;HC18M584xA.h: 460: volatile bit OPAOF2 @ ((unsigned)&OPAVOS*8)+2;
+"461
+[v _OPAOF3 `Vb ~T0 @X0 1 e@563 ]
+[; ;HC18M584xA.h: 461: volatile bit OPAOF3 @ ((unsigned)&OPAVOS*8)+3;
+"462
+[v _OPAOF4 `Vb ~T0 @X0 1 e@564 ]
+[; ;HC18M584xA.h: 462: volatile bit OPAOF4 @ ((unsigned)&OPAVOS*8)+4;
+"463
+[v _OPFMOUT `Vb ~T0 @X0 1 e@565 ]
+[; ;HC18M584xA.h: 463: volatile bit OPFMOUT @ ((unsigned)&OPAVOS*8)+5;
+"464
+[v _OPARSP `Vb ~T0 @X0 1 e@566 ]
+[; ;HC18M584xA.h: 464: volatile bit OPARSP @ ((unsigned)&OPAVOS*8)+6;
+"465
+[v _OPAOFM `Vb ~T0 @X0 1 e@567 ]
+[; ;HC18M584xA.h: 465: volatile bit OPAOFM @ ((unsigned)&OPAVOS*8)+7;
+"467
+[v _PWM01EN `Vb ~T0 @X0 1 e@568 ]
+[; ;HC18M584xA.h: 467: volatile bit PWM01EN @ ((unsigned)&PWM01CON0*8)+0;
+"468
+[v _PWM0OEN `Vb ~T0 @X0 1 e@569 ]
+[; ;HC18M584xA.h: 468: volatile bit PWM0OEN @ ((unsigned)&PWM01CON0*8)+1;
+"469
+[v _PWM1OEN `Vb ~T0 @X0 1 e@570 ]
+[; ;HC18M584xA.h: 469: volatile bit PWM1OEN @ ((unsigned)&PWM01CON0*8)+2;
+"470
+[v _TY01 `Vb ~T0 @X0 1 e@571 ]
+[; ;HC18M584xA.h: 470: volatile bit TY01 @ ((unsigned)&PWM01CON0*8)+3;
+"471
+[v _CK010 `Vb ~T0 @X0 1 e@572 ]
+[; ;HC18M584xA.h: 471: volatile bit CK010 @ ((unsigned)&PWM01CON0*8)+4;
+"472
+[v _CK011 `Vb ~T0 @X0 1 e@573 ]
+[; ;HC18M584xA.h: 472: volatile bit CK011 @ ((unsigned)&PWM01CON0*8)+5;
+"473
+[v _CK012 `Vb ~T0 @X0 1 e@574 ]
+[; ;HC18M584xA.h: 473: volatile bit CK012 @ ((unsigned)&PWM01CON0*8)+6;
+"475
+[v _LED0EN `Vb ~T0 @X0 1 e@576 ]
+[; ;HC18M584xA.h: 475: volatile bit LED0EN @ ((unsigned)&PWM01CON1*8)+0;
+"476
+[v _LED0CEN `Vb ~T0 @X0 1 e@577 ]
+[; ;HC18M584xA.h: 476: volatile bit LED0CEN @ ((unsigned)&PWM01CON1*8)+1;
+"477
+[v _PWM0DIR `Vb ~T0 @X0 1 e@578 ]
+[; ;HC18M584xA.h: 477: volatile bit PWM0DIR @ ((unsigned)&PWM01CON1*8)+2;
+"478
+[v _PWM1DIR `Vb ~T0 @X0 1 e@579 ]
+[; ;HC18M584xA.h: 478: volatile bit PWM1DIR @ ((unsigned)&PWM01CON1*8)+3;
+"480
+[v _PWM23EN `Vb ~T0 @X0 1 e@640 ]
+[; ;HC18M584xA.h: 480: volatile bit PWM23EN @ ((unsigned)&PWM23CON0*8)+0;
+"481
+[v _PWM2OEN `Vb ~T0 @X0 1 e@641 ]
+[; ;HC18M584xA.h: 481: volatile bit PWM2OEN @ ((unsigned)&PWM23CON0*8)+1;
+"482
+[v _PWM3OEN `Vb ~T0 @X0 1 e@642 ]
+[; ;HC18M584xA.h: 482: volatile bit PWM3OEN @ ((unsigned)&PWM23CON0*8)+2;
+"483
+[v _TY23 `Vb ~T0 @X0 1 e@643 ]
+[; ;HC18M584xA.h: 483: volatile bit TY23 @ ((unsigned)&PWM23CON0*8)+3;
+"484
+[v _CK230 `Vb ~T0 @X0 1 e@644 ]
+[; ;HC18M584xA.h: 484: volatile bit CK230 @ ((unsigned)&PWM23CON0*8)+4;
+"485
+[v _CK231 `Vb ~T0 @X0 1 e@645 ]
+[; ;HC18M584xA.h: 485: volatile bit CK231 @ ((unsigned)&PWM23CON0*8)+5;
+"486
+[v _CK232 `Vb ~T0 @X0 1 e@646 ]
+[; ;HC18M584xA.h: 486: volatile bit CK232 @ ((unsigned)&PWM23CON0*8)+6;
+"488
+[v _LED1EN `Vb ~T0 @X0 1 e@648 ]
+[; ;HC18M584xA.h: 488: volatile bit LED1EN @ ((unsigned)&PWM23CON1*8)+0;
+"489
+[v _LED1CEN `Vb ~T0 @X0 1 e@649 ]
+[; ;HC18M584xA.h: 489: volatile bit LED1CEN @ ((unsigned)&PWM23CON1*8)+1;
+"490
+[v _PWM2DIR `Vb ~T0 @X0 1 e@650 ]
+[; ;HC18M584xA.h: 490: volatile bit PWM2DIR @ ((unsigned)&PWM23CON1*8)+2;
+"491
+[v _PWM3DIR `Vb ~T0 @X0 1 e@651 ]
+[; ;HC18M584xA.h: 491: volatile bit PWM3DIR @ ((unsigned)&PWM23CON1*8)+3;
+"493
+[v _PWM4EN `Vb ~T0 @X0 1 e@712 ]
+[; ;HC18M584xA.h: 493: volatile bit PWM4EN @ ((unsigned)&PWM4CON*8)+0;
+"494
+[v _PWM4OEN `Vb ~T0 @X0 1 e@713 ]
+[; ;HC18M584xA.h: 494: volatile bit PWM4OEN @ ((unsigned)&PWM4CON*8)+1;
+"495
+[v _PWM4DIR `Vb ~T0 @X0 1 e@714 ]
+[; ;HC18M584xA.h: 495: volatile bit PWM4DIR @ ((unsigned)&PWM4CON*8)+2;
+"496
+[v _CK40 `Vb ~T0 @X0 1 e@716 ]
+[; ;HC18M584xA.h: 496: volatile bit CK40 @ ((unsigned)&PWM4CON*8)+4;
+"497
+[v _CK41 `Vb ~T0 @X0 1 e@717 ]
+[; ;HC18M584xA.h: 497: volatile bit CK41 @ ((unsigned)&PWM4CON*8)+5;
+"498
+[v _CK42 `Vb ~T0 @X0 1 e@718 ]
+[; ;HC18M584xA.h: 498: volatile bit CK42 @ ((unsigned)&PWM4CON*8)+6;
+"502
+[v _LCDEN `Vb ~T0 @X0 1 e@1152 ]
+[; ;HC18M584xA.h: 502: volatile bit LCDEN @ ((unsigned)&LCDCON*8)+0;
+"503
+[v _FRAME `Vb ~T0 @X0 1 e@1156 ]
+[; ;HC18M584xA.h: 503: volatile bit FRAME @ ((unsigned)&LCDCON*8)+4;
+"504
+[v _BIAS `Vb ~T0 @X0 1 e@1157 ]
+[; ;HC18M584xA.h: 504: volatile bit BIAS @ ((unsigned)&LCDCON*8)+5;
+"505
+[v _RLCD0 `Vb ~T0 @X0 1 e@1158 ]
+[; ;HC18M584xA.h: 505: volatile bit RLCD0 @ ((unsigned)&LCDCON*8)+6;
+"506
+[v _RLCD1 `Vb ~T0 @X0 1 e@1159 ]
+[; ;HC18M584xA.h: 506: volatile bit RLCD1 @ ((unsigned)&LCDCON*8)+7;
+"508
+[v _SEGPA0EN `Vb ~T0 @X0 1 e@1160 ]
+[; ;HC18M584xA.h: 508: volatile bit SEGPA0EN @ ((unsigned)&SEGPAEN*8)+0;
+"509
+[v _SEGPA1EN `Vb ~T0 @X0 1 e@1161 ]
+[; ;HC18M584xA.h: 509: volatile bit SEGPA1EN @ ((unsigned)&SEGPAEN*8)+1;
+"510
+[v _SEGPA2EN `Vb ~T0 @X0 1 e@1162 ]
+[; ;HC18M584xA.h: 510: volatile bit SEGPA2EN @ ((unsigned)&SEGPAEN*8)+2;
+"511
+[v _SEGPA3EN `Vb ~T0 @X0 1 e@1163 ]
+[; ;HC18M584xA.h: 511: volatile bit SEGPA3EN @ ((unsigned)&SEGPAEN*8)+3;
+"512
+[v _SEGPA4EN `Vb ~T0 @X0 1 e@1164 ]
+[; ;HC18M584xA.h: 512: volatile bit SEGPA4EN @ ((unsigned)&SEGPAEN*8)+4;
+"513
+[v _SEGPA5EN `Vb ~T0 @X0 1 e@1165 ]
+[; ;HC18M584xA.h: 513: volatile bit SEGPA5EN @ ((unsigned)&SEGPAEN*8)+5;
+"514
+[v _SEGPA6EN `Vb ~T0 @X0 1 e@1166 ]
+[; ;HC18M584xA.h: 514: volatile bit SEGPA6EN @ ((unsigned)&SEGPAEN*8)+6;
+"516
+[v _SEGPB0EN `Vb ~T0 @X0 1 e@1168 ]
+[; ;HC18M584xA.h: 516: volatile bit SEGPB0EN @ ((unsigned)&SEGPBEN*8)+0;
+"517
+[v _SEGPB1EN `Vb ~T0 @X0 1 e@1169 ]
+[; ;HC18M584xA.h: 517: volatile bit SEGPB1EN @ ((unsigned)&SEGPBEN*8)+1;
+"518
+[v _SEGPB2EN `Vb ~T0 @X0 1 e@1170 ]
+[; ;HC18M584xA.h: 518: volatile bit SEGPB2EN @ ((unsigned)&SEGPBEN*8)+2;
+"519
+[v _SEGPB3EN `Vb ~T0 @X0 1 e@1171 ]
+[; ;HC18M584xA.h: 519: volatile bit SEGPB3EN @ ((unsigned)&SEGPBEN*8)+3;
+"520
+[v _SEGPB4EN `Vb ~T0 @X0 1 e@1172 ]
+[; ;HC18M584xA.h: 520: volatile bit SEGPB4EN @ ((unsigned)&SEGPBEN*8)+4;
+"521
+[v _SEGPB5EN `Vb ~T0 @X0 1 e@1173 ]
+[; ;HC18M584xA.h: 521: volatile bit SEGPB5EN @ ((unsigned)&SEGPBEN*8)+5;
+"522
+[v _SEGPB6EN `Vb ~T0 @X0 1 e@1174 ]
+[; ;HC18M584xA.h: 522: volatile bit SEGPB6EN @ ((unsigned)&SEGPBEN*8)+6;
+"524
+[v _SEGPC0EN `Vb ~T0 @X0 1 e@1176 ]
+[; ;HC18M584xA.h: 524: volatile bit SEGPC0EN @ ((unsigned)&SEGPCEN*8)+0;
+"525
+[v _SEGPC1EN `Vb ~T0 @X0 1 e@1177 ]
+[; ;HC18M584xA.h: 525: volatile bit SEGPC1EN @ ((unsigned)&SEGPCEN*8)+1;
+"526
+[v _SEGPC2EN `Vb ~T0 @X0 1 e@1178 ]
+[; ;HC18M584xA.h: 526: volatile bit SEGPC2EN @ ((unsigned)&SEGPCEN*8)+2;
+"527
+[v _SEGPC3EN `Vb ~T0 @X0 1 e@1179 ]
+[; ;HC18M584xA.h: 527: volatile bit SEGPC3EN @ ((unsigned)&SEGPCEN*8)+3;
+"528
+[v _SEGPC4EN `Vb ~T0 @X0 1 e@1180 ]
+[; ;HC18M584xA.h: 528: volatile bit SEGPC4EN @ ((unsigned)&SEGPCEN*8)+4;
+"529
+[v _SEGPC5EN `Vb ~T0 @X0 1 e@1181 ]
+[; ;HC18M584xA.h: 529: volatile bit SEGPC5EN @ ((unsigned)&SEGPCEN*8)+5;
+"530
+[v _SEGPC6EN `Vb ~T0 @X0 1 e@1182 ]
+[; ;HC18M584xA.h: 530: volatile bit SEGPC6EN @ ((unsigned)&SEGPCEN*8)+6;
+"531
+[v _SEGPC7EN `Vb ~T0 @X0 1 e@1183 ]
+[; ;HC18M584xA.h: 531: volatile bit SEGPC7EN @ ((unsigned)&SEGPCEN*8)+7;
+"533
+[v _COMPA0EN `Vb ~T0 @X0 1 e@1184 ]
+[; ;HC18M584xA.h: 533: volatile bit COMPA0EN @ ((unsigned)&COMPAEN*8)+0;
+"534
+[v _COMPA1EN `Vb ~T0 @X0 1 e@1185 ]
+[; ;HC18M584xA.h: 534: volatile bit COMPA1EN @ ((unsigned)&COMPAEN*8)+1;
+"535
+[v _COMPA2EN `Vb ~T0 @X0 1 e@1186 ]
+[; ;HC18M584xA.h: 535: volatile bit COMPA2EN @ ((unsigned)&COMPAEN*8)+2;
+"536
+[v _COMPA3EN `Vb ~T0 @X0 1 e@1187 ]
+[; ;HC18M584xA.h: 536: volatile bit COMPA3EN @ ((unsigned)&COMPAEN*8)+3;
+"537
+[v _COMPA4EN `Vb ~T0 @X0 1 e@1188 ]
+[; ;HC18M584xA.h: 537: volatile bit COMPA4EN @ ((unsigned)&COMPAEN*8)+4;
+"538
+[v _COMPA5EN `Vb ~T0 @X0 1 e@1189 ]
+[; ;HC18M584xA.h: 538: volatile bit COMPA5EN @ ((unsigned)&COMPAEN*8)+5;
+"539
+[v _COMPA6EN `Vb ~T0 @X0 1 e@1190 ]
+[; ;HC18M584xA.h: 539: volatile bit COMPA6EN @ ((unsigned)&COMPAEN*8)+6;
+"541
+[v _COMPB0EN `Vb ~T0 @X0 1 e@1192 ]
+[; ;HC18M584xA.h: 541: volatile bit COMPB0EN @ ((unsigned)&COMPBEN*8)+0;
+"542
+[v _COMPB1EN `Vb ~T0 @X0 1 e@1193 ]
+[; ;HC18M584xA.h: 542: volatile bit COMPB1EN @ ((unsigned)&COMPBEN*8)+1;
+"543
+[v _COMPB2EN `Vb ~T0 @X0 1 e@1194 ]
+[; ;HC18M584xA.h: 543: volatile bit COMPB2EN @ ((unsigned)&COMPBEN*8)+2;
+"544
+[v _COMPB3EN `Vb ~T0 @X0 1 e@1195 ]
+[; ;HC18M584xA.h: 544: volatile bit COMPB3EN @ ((unsigned)&COMPBEN*8)+3;
+"545
+[v _COMPB4EN `Vb ~T0 @X0 1 e@1196 ]
+[; ;HC18M584xA.h: 545: volatile bit COMPB4EN @ ((unsigned)&COMPBEN*8)+4;
+"546
+[v _COMPB5EN `Vb ~T0 @X0 1 e@1197 ]
+[; ;HC18M584xA.h: 546: volatile bit COMPB5EN @ ((unsigned)&COMPBEN*8)+5;
+"547
+[v _COMPB6EN `Vb ~T0 @X0 1 e@1198 ]
+[; ;HC18M584xA.h: 547: volatile bit COMPB6EN @ ((unsigned)&COMPBEN*8)+6;
+"549
+[v _COMPC0EN `Vb ~T0 @X0 1 e@1200 ]
+[; ;HC18M584xA.h: 549: volatile bit COMPC0EN @ ((unsigned)&COMPCEN*8)+0;
+"550
+[v _COMPC1EN `Vb ~T0 @X0 1 e@1201 ]
+[; ;HC18M584xA.h: 550: volatile bit COMPC1EN @ ((unsigned)&COMPCEN*8)+1;
+"551
+[v _COMPC2EN `Vb ~T0 @X0 1 e@1202 ]
+[; ;HC18M584xA.h: 551: volatile bit COMPC2EN @ ((unsigned)&COMPCEN*8)+2;
+"552
+[v _COMPC3EN `Vb ~T0 @X0 1 e@1203 ]
+[; ;HC18M584xA.h: 552: volatile bit COMPC3EN @ ((unsigned)&COMPCEN*8)+3;
+"553
+[v _COMPC4EN `Vb ~T0 @X0 1 e@1204 ]
+[; ;HC18M584xA.h: 553: volatile bit COMPC4EN @ ((unsigned)&COMPCEN*8)+4;
+"554
+[v _COMPC5EN `Vb ~T0 @X0 1 e@1205 ]
+[; ;HC18M584xA.h: 554: volatile bit COMPC5EN @ ((unsigned)&COMPCEN*8)+5;
+"555
+[v _COMPC6EN `Vb ~T0 @X0 1 e@1206 ]
+[; ;HC18M584xA.h: 555: volatile bit COMPC6EN @ ((unsigned)&COMPCEN*8)+6;
+"556
+[v _COMPC7EN `Vb ~T0 @X0 1 e@1207 ]
+[; ;HC18M584xA.h: 556: volatile bit COMPC7EN @ ((unsigned)&COMPCEN*8)+7;
+"558
+[v _RD `Vb ~T0 @X0 1 e@1280 ]
+[; ;HC18M584xA.h: 558: volatile bit RD @ ((unsigned)&EEPCON*8)+0;
+"559
+[v _WR `Vb ~T0 @X0 1 e@1281 ]
+[; ;HC18M584xA.h: 559: volatile bit WR @ ((unsigned)&EEPCON*8)+1;
+"561
+[v _EEPAGADR0 `Vb ~T0 @X0 1 e@1304 ]
+[; ;HC18M584xA.h: 561: volatile bit EEPAGADR0 @ ((unsigned)&EEPAGADR*8)+0;
+"562
+[v _EEPAGADR1 `Vb ~T0 @X0 1 e@1305 ]
+[; ;HC18M584xA.h: 562: volatile bit EEPAGADR1 @ ((unsigned)&EEPAGADR*8)+1;
+"563
+[v _EEPAGADR2 `Vb ~T0 @X0 1 e@1306 ]
+[; ;HC18M584xA.h: 563: volatile bit EEPAGADR2 @ ((unsigned)&EEPAGADR*8)+2;
+"565
+[v _EEONPADR0 `Vb ~T0 @X0 1 e@1312 ]
+[; ;HC18M584xA.h: 565: volatile bit EEONPADR0 @ ((unsigned)&EEONPADR*8)+0;
+"566
+[v _EEONPADR1 `Vb ~T0 @X0 1 e@1313 ]
+[; ;HC18M584xA.h: 566: volatile bit EEONPADR1 @ ((unsigned)&EEONPADR*8)+1;
+"567
+[v _EEONPADR2 `Vb ~T0 @X0 1 e@1314 ]
+[; ;HC18M584xA.h: 567: volatile bit EEONPADR2 @ ((unsigned)&EEONPADR*8)+2;
+"569
+[v _RB8 `Vb ~T0 @X0 1 e@1322 ]
+[; ;HC18M584xA.h: 569: volatile bit RB8 @ ((unsigned)&S1CON*8)+2;
+"570
+[v _TB8 `Vb ~T0 @X0 1 e@1323 ]
+[; ;HC18M584xA.h: 570: volatile bit TB8 @ ((unsigned)&S1CON*8)+3;
+"571
+[v _REN `Vb ~T0 @X0 1 e@1324 ]
+[; ;HC18M584xA.h: 571: volatile bit REN @ ((unsigned)&S1CON*8)+4;
+"572
+[v _TXCOL `Vb ~T0 @X0 1 e@1325 ]
+[; ;HC18M584xA.h: 572: volatile bit TXCOL @ ((unsigned)&S1CON*8)+5;
+"573
+[v _RXROV `Vb ~T0 @X0 1 e@1326 ]
+[; ;HC18M584xA.h: 573: volatile bit RXROV @ ((unsigned)&S1CON*8)+6;
+"574
+[v _FE `Vb ~T0 @X0 1 e@1327 ]
+[; ;HC18M584xA.h: 574: volatile bit FE @ ((unsigned)&S1CON*8)+7;
+"576
+[v _SM2 `Vb ~T0 @X0 1 e@1328 ]
+[; ;HC18M584xA.h: 576: volatile bit SM2 @ ((unsigned)&S1CON2*8)+0;
+"577
+[v _SM1 `Vb ~T0 @X0 1 e@1329 ]
+[; ;HC18M584xA.h: 577: volatile bit SM1 @ ((unsigned)&S1CON2*8)+1;
+"578
+[v _UARTEN `Vb ~T0 @X0 1 e@1330 ]
+[; ;HC18M584xA.h: 578: volatile bit UARTEN @ ((unsigned)&S1CON2*8)+2;
+"579
+[v _BRTR `Vb ~T0 @X0 1 e@1333 ]
+[; ;HC18M584xA.h: 579: volatile bit BRTR @ ((unsigned)&S1CON2*8)+5;
+"581
+[v _SPR0 `Vb ~T0 @X0 1 e@1360 ]
+[; ;HC18M584xA.h: 581: volatile bit SPR0 @ ((unsigned)&SPCTL*8)+0;
+"582
+[v _SPR1 `Vb ~T0 @X0 1 e@1361 ]
+[; ;HC18M584xA.h: 582: volatile bit SPR1 @ ((unsigned)&SPCTL*8)+1;
+"583
+[v _CPHA `Vb ~T0 @X0 1 e@1362 ]
+[; ;HC18M584xA.h: 583: volatile bit CPHA @ ((unsigned)&SPCTL*8)+2;
+"584
+[v _CPOL `Vb ~T0 @X0 1 e@1363 ]
+[; ;HC18M584xA.h: 584: volatile bit CPOL @ ((unsigned)&SPCTL*8)+3;
+"585
+[v _MSTR `Vb ~T0 @X0 1 e@1364 ]
+[; ;HC18M584xA.h: 585: volatile bit MSTR @ ((unsigned)&SPCTL*8)+4;
+"586
+[v _DORD `Vb ~T0 @X0 1 e@1365 ]
+[; ;HC18M584xA.h: 586: volatile bit DORD @ ((unsigned)&SPCTL*8)+5;
+"587
+[v _SPEN `Vb ~T0 @X0 1 e@1366 ]
+[; ;HC18M584xA.h: 587: volatile bit SPEN @ ((unsigned)&SPCTL*8)+6;
+"588
+[v _SSIG `Vb ~T0 @X0 1 e@1367 ]
+[; ;HC18M584xA.h: 588: volatile bit SSIG @ ((unsigned)&SPCTL*8)+7;
+"590
+[v _RXOV `Vb ~T0 @X0 1 e@1373 ]
+[; ;HC18M584xA.h: 590: volatile bit RXOV @ ((unsigned)&SPSTAT*8)+5;
+"591
+[v _WCOL `Vb ~T0 @X0 1 e@1374 ]
+[; ;HC18M584xA.h: 591: volatile bit WCOL @ ((unsigned)&SPSTAT*8)+6;
+"593
+[v _CR0 `Vb ~T0 @X0 1 e@1384 ]
+[; ;HC18M584xA.h: 593: volatile bit CR0 @ ((unsigned)&IICCON*8)+0;
+"594
+[v _CR1 `Vb ~T0 @X0 1 e@1385 ]
+[; ;HC18M584xA.h: 594: volatile bit CR1 @ ((unsigned)&IICCON*8)+1;
+"595
+[v _AA `Vb ~T0 @X0 1 e@1386 ]
+[; ;HC18M584xA.h: 595: volatile bit AA @ ((unsigned)&IICCON*8)+2;
+"596
+[v _STO `Vb ~T0 @X0 1 e@1388 ]
+[; ;HC18M584xA.h: 596: volatile bit STO @ ((unsigned)&IICCON*8)+4;
+"597
+[v _STA `Vb ~T0 @X0 1 e@1389 ]
+[; ;HC18M584xA.h: 597: volatile bit STA @ ((unsigned)&IICCON*8)+5;
+"598
+[v _IICEN `Vb ~T0 @X0 1 e@1390 ]
+[; ;HC18M584xA.h: 598: volatile bit IICEN @ ((unsigned)&IICCON*8)+6;
+"599
+[v _CR2 `Vb ~T0 @X0 1 e@1391 ]
+[; ;HC18M584xA.h: 599: volatile bit CR2 @ ((unsigned)&IICCON*8)+7;
+"601
+[v _GC `Vb ~T0 @X0 1 e@1408 ]
+[; ;HC18M584xA.h: 601: volatile bit GC @ ((unsigned)&IICADR*8)+0;
+"602
+[v _IICADR1 `Vb ~T0 @X0 1 e@1409 ]
+[; ;HC18M584xA.h: 602: volatile bit IICADR1 @ ((unsigned)&IICADR*8)+1;
+"603
+[v _IICADR2 `Vb ~T0 @X0 1 e@1410 ]
+[; ;HC18M584xA.h: 603: volatile bit IICADR2 @ ((unsigned)&IICADR*8)+2;
+"604
+[v _IICADR3 `Vb ~T0 @X0 1 e@1411 ]
+[; ;HC18M584xA.h: 604: volatile bit IICADR3 @ ((unsigned)&IICADR*8)+3;
+"605
+[v _IICADR4 `Vb ~T0 @X0 1 e@1412 ]
+[; ;HC18M584xA.h: 605: volatile bit IICADR4 @ ((unsigned)&IICADR*8)+4;
+"606
+[v _IICADR5 `Vb ~T0 @X0 1 e@1413 ]
+[; ;HC18M584xA.h: 606: volatile bit IICADR5 @ ((unsigned)&IICADR*8)+5;
+"607
+[v _IICADR6 `Vb ~T0 @X0 1 e@1414 ]
+[; ;HC18M584xA.h: 607: volatile bit IICADR6 @ ((unsigned)&IICADR*8)+6;
+"608
+[v _IICADR7 `Vb ~T0 @X0 1 e@1415 ]
+[; ;HC18M584xA.h: 608: volatile bit IICADR7 @ ((unsigned)&IICADR*8)+7;
+"610
+[v _DBG0EN `Vb ~T0 @X0 1 e@1416 ]
+[; ;HC18M584xA.h: 610: volatile bit DBG0EN @ ((unsigned)&DBGCR*8)+0;
+"612
+[v _BOREN `Vb ~T0 @X0 1 e@1424 ]
+[; ;HC18M584xA.h: 612: volatile bit BOREN @ ((unsigned)&RSTFR*8)+0;
+"613
+[v _BOR `Vb ~T0 @X0 1 e@1425 ]
+[; ;HC18M584xA.h: 613: volatile bit BOR @ ((unsigned)&RSTFR*8)+1;
+"614
+[v _POR `Vb ~T0 @X0 1 e@1426 ]
+[; ;HC18M584xA.h: 614: volatile bit POR @ ((unsigned)&RSTFR*8)+2;
+"616
+[v _RDON `Vb ~T0 @X0 1 e@1472 ]
+[; ;HC18M584xA.h: 616: volatile bit RDON @ ((unsigned)&PMCON*8)+0;
+"618
+[v _INT0EDG `Vb ~T0 @X0 1 e@1480 ]
+[; ;HC18M584xA.h: 618: volatile bit INT0EDG @ ((unsigned)&INTEDG*8)+0;
+"619
+[v _INT1EDG `Vb ~T0 @X0 1 e@1484 ]
+[; ;HC18M584xA.h: 619: volatile bit INT1EDG @ ((unsigned)&INTEDG*8)+4;
+[; ;Sys_Int.h: 4: void System_Int(void);
+[; ;Sys_Int.h: 6: void Ram_Int(void);
+[; ;Sys_Int.h: 8: void Gpio_Int(void);
+[; ;Sys_Int.h: 10: void Adc_Ch_Choose_Int(unsigned char Adc_Ch);
+[; ;Sys_Int.h: 12: unsigned short Get_Adc_Value();
+[; ;Sys_Int.h: 14: void Get_ADC_Int(unsigned char Adc_Ch,unsigned char Adc_Vref,unsigned Adc_Fre);
+[; ;Sys_Int.h: 16: void Delay_Us(unsigned int t);
+[; ;Sys_Int.h: 18: void Uart_Int(void);
+[; ;Sys_Int.h: 20: void OP_Int(void);
+[; ;Sys_Int.h: 22: void Adc_Offset1(void);
+[; ;Sys_Int.h: 24: void Adc_Offset2(void);
+[; ;define.h: 49: typedef unsigned char u8;
+[; ;define.h: 50: typedef unsigned short u16;
+[; ;define.h: 51: typedef unsigned long u32;
+[; ;define.h: 53: typedef signed char i8;
+[; ;define.h: 54: typedef signed short int i16;
+[; ;define.h: 55: typedef signed long i32;
+[; ;define.h: 57: typedef union {
+[; ;define.h: 58: u8 byte;
+[; ;define.h: 59: struct {
+[; ;define.h: 60: u8 bit0 : 1;
+[; ;define.h: 61: u8 bit1 : 1;
+[; ;define.h: 62: u8 bit2 : 1;
+[; ;define.h: 63: u8 bit3 : 1;
+[; ;define.h: 64: u8 bit4 : 1;
+[; ;define.h: 65: u8 bit5 : 1;
+[; ;define.h: 66: u8 bit6 : 1;
+[; ;define.h: 67: u8 bit7 : 1;
+[; ;define.h: 68: } bits;
+[; ;define.h: 69: } bits8_t;
+"72 define.h
+[v _flag `S1 ~T0 @X0 1 e ]
+[; ;define.h: 72: bits8_t flag;
+"79
+[v _flag_led `S1 ~T0 @X0 1 e ]
+[; ;define.h: 79: bits8_t flag_led;
+"90
+[v _number `i ~T0 @X0 1 e ]
+[i _number
+-> 0 `i
+]
+[; ;define.h: 90: int number = 0;
+"91
+[v _ADC_NEGATIVE_FLAG `i ~T0 @X0 1 e ]
+[i _ADC_NEGATIVE_FLAG
+-> 0 `i
+]
+[; ;define.h: 91: int ADC_NEGATIVE_FLAG = 0;
+"92
+[v _ADC_POSITIVE_FLAG `i ~T0 @X0 1 e ]
+[i _ADC_POSITIVE_FLAG
+-> 0 `i
+]
+[; ;define.h: 92: int ADC_POSITIVE_FLAG = 0;
+"93
+[v _ADC_TIM_FLAG `i ~T0 @X0 1 e ]
+[i _ADC_TIM_FLAG
+-> 0 `i
+]
+[; ;define.h: 93: int ADC_TIM_FLAG = 0;
+"94
+[v _Gui_AdcValue `Vus ~T0 @X0 1 e ]
+[; ;define.h: 94: volatile u16 Gui_AdcValue;
+"97
+[v _LED1_5 `uc ~T0 @X0 -> 10 `i e ]
+[; ;define.h: 97: u8 LED1_5[10];
+"98
+[v _LED6_10 `uc ~T0 @X0 -> 10 `i e ]
+[; ;define.h: 98: u8 LED6_10[10];
+"99
+[v _LED_Low `uc ~T0 @X0 1 e ]
+[; ;define.h: 99: u8 LED_Low;
+"228
+[v _num1 `uc ~T0 @X0 1 e ]
+[; ;define.h: 228: u8 num1;
+"229
+[v _num2 `uc ~T0 @X0 1 e ]
+[; ;define.h: 229: u8 num2;
+"230
+[v _num3 `uc ~T0 @X0 1 e ]
+[; ;define.h: 230: u8 num3;
+"231
+[v _num4 `uc ~T0 @X0 1 e ]
+[; ;define.h: 231: u8 num4;
+"232
+[v _num5 `uc ~T0 @X0 1 e ]
+[; ;define.h: 232: u8 num5;
+"233
+[v _num6 `uc ~T0 @X0 1 e ]
+[; ;define.h: 233: u8 num6;
+"234
+[v _num7 `uc ~T0 @X0 1 e ]
+[; ;define.h: 234: u8 num7;
+"235
+[v _num8 `uc ~T0 @X0 1 e ]
+[; ;define.h: 235: u8 num8;
+"236
+[v _num9 `uc ~T0 @X0 1 e ]
+[; ;define.h: 236: u8 num9;
+"237
+[v _num10 `uc ~T0 @X0 1 e ]
+[; ;define.h: 237: u8 num10;
+"238
+[v _num11 `uc ~T0 @X0 1 e ]
+[; ;define.h: 238: u8 num11;
+[; ;define.h: 241: void LED_Show(void);
+[; ;define.h: 242: void LEDSETSWHO(void);
+[; ;define.h: 243: void LED_Init_Show(void);
+"3 sys_int.c
+[v _System_Int `(v ~T0 @X0 1 ef ]
+"4
+{
+[; ;sys_int.c: 3: void System_Int(void)
+[; ;sys_int.c: 4: {
+[e :U _System_Int ]
+[f ]
+[; ;sys_int.c: 5: Ram_Int();
+"5
+[e ( _Ram_Int ..  ]
+[; ;sys_int.c: 7: Gpio_Int();
+"7
+[e ( _Gpio_Int ..  ]
+[; ;sys_int.c: 9: Adc_Offset1();
+"9
+[e ( _Adc_Offset1 ..  ]
+[; ;sys_int.c: 14: }
+"14
+[e :UE 3 ]
+}
+"16
+[v _Gpio_Int `(v ~T0 @X0 1 ef ]
+"17
+{
+[; ;sys_int.c: 16: void Gpio_Int(void)
+[; ;sys_int.c: 17: {
+[e :U _Gpio_Int ]
+[f ]
+[; ;sys_int.c: 19: ANSELA = 0xff;
+"19
+[e = _ANSELA -> -> 255 `i `uc ]
+[; ;sys_int.c: 20: ANSELB = 0xff;
+"20
+[e = _ANSELB -> -> 255 `i `uc ]
+[; ;sys_int.c: 21: ANSELC = 0xff;
+"21
+[e = _ANSELC -> -> 255 `i `uc ]
+[; ;sys_int.c: 24: TRISA = 0x00;
+"24
+[e = _TRISA -> -> 0 `i `uc ]
+[; ;sys_int.c: 25: TRISB = 0x00;
+"25
+[e = _TRISB -> -> 0 `i `uc ]
+[; ;sys_int.c: 26: TRISC = 0x00;
+"26
+[e = _TRISC -> -> 0 `i `uc ]
+[; ;sys_int.c: 29: PORTA = 0x00;
+"29
+[e = _PORTA -> -> 0 `i `uc ]
+[; ;sys_int.c: 30: PORTB = 0x00;
+"30
+[e = _PORTB -> -> 0 `i `uc ]
+[; ;sys_int.c: 31: PORTC = 0x00;
+"31
+[e = _PORTC -> -> 0 `i `uc ]
+[; ;sys_int.c: 34: WPUA = 0x00;
+"34
+[e = _WPUA -> -> 0 `i `uc ]
+[; ;sys_int.c: 35: WPUB = 0x00;
+"35
+[e = _WPUB -> -> 0 `i `uc ]
+[; ;sys_int.c: 36: WPUC = 0x00;
+"36
+[e = _WPUC -> -> 0 `i `uc ]
+[; ;sys_int.c: 39: WPDA = 0x00;
+"39
+[e = _WPDA -> -> 0 `i `uc ]
+[; ;sys_int.c: 40: WPDB = 0x00;
+"40
+[e = _WPDB -> -> 0 `i `uc ]
+[; ;sys_int.c: 41: WPDC = 0x00;
+"41
+[e = _WPDC -> -> 0 `i `uc ]
+[; ;sys_int.c: 44: IOCA = 0x00;
+"44
+[e = _IOCA -> -> 0 `i `uc ]
+[; ;sys_int.c: 45: IOCB = 0x00;
+"45
+[e = _IOCB -> -> 0 `i `uc ]
+[; ;sys_int.c: 46: IOCC = 0x00;
+"46
+[e = _IOCC -> -> 0 `i `uc ]
+[; ;sys_int.c: 47: }
+"47
+[e :UE 4 ]
+}
+"49
+[v _Adc_Ch_Choose_Int `(v ~T0 @X0 1 ef1`uc ]
+"50
+{
+[; ;sys_int.c: 49: void Adc_Ch_Choose_Int(unsigned char Adc_Ch)
+[; ;sys_int.c: 50: {
+[e :U _Adc_Ch_Choose_Int ]
+"49
+[v _Adc_Ch `uc ~T0 @X0 1 r1 ]
+"50
+[f ]
+[; ;sys_int.c: 51: switch(Adc_Ch)
+"51
+[e $U 7  ]
+[; ;sys_int.c: 52: {
+"52
+{
+[; ;sys_int.c: 53: case 0:
+"53
+[e :U 8 ]
+[; ;sys_int.c: 54: ANSELA0 = 0;
+"54
+[e = _ANSELA0 -> -> 0 `i `b ]
+[; ;sys_int.c: 55: TRISA0 = 0;
+"55
+[e = _TRISA0 -> -> 0 `i `b ]
+[; ;sys_int.c: 56: break;
+"56
+[e $U 6  ]
+[; ;sys_int.c: 57: case 1:
+"57
+[e :U 9 ]
+[; ;sys_int.c: 58: ANSELA1 = 0;
+"58
+[e = _ANSELA1 -> -> 0 `i `b ]
+[; ;sys_int.c: 59: TRISA1 = 0;
+"59
+[e = _TRISA1 -> -> 0 `i `b ]
+[; ;sys_int.c: 60: break;
+"60
+[e $U 6  ]
+[; ;sys_int.c: 61: case 2:
+"61
+[e :U 10 ]
+[; ;sys_int.c: 62: ANSELA2 = 0;
+"62
+[e = _ANSELA2 -> -> 0 `i `b ]
+[; ;sys_int.c: 63: TRISA2 = 0;
+"63
+[e = _TRISA2 -> -> 0 `i `b ]
+[; ;sys_int.c: 64: break;
+"64
+[e $U 6  ]
+[; ;sys_int.c: 65: case 3:
+"65
+[e :U 11 ]
+[; ;sys_int.c: 66: ANSELA3 = 0;
+"66
+[e = _ANSELA3 -> -> 0 `i `b ]
+[; ;sys_int.c: 67: TRISA3 = 0;
+"67
+[e = _TRISA3 -> -> 0 `i `b ]
+[; ;sys_int.c: 68: break;
+"68
+[e $U 6  ]
+[; ;sys_int.c: 69: case 4:
+"69
+[e :U 12 ]
+[; ;sys_int.c: 70: ANSELA4 = 0;
+"70
+[e = _ANSELA4 -> -> 0 `i `b ]
+[; ;sys_int.c: 71: TRISA4 = 0;
+"71
+[e = _TRISA4 -> -> 0 `i `b ]
+[; ;sys_int.c: 72: break;
+"72
+[e $U 6  ]
+[; ;sys_int.c: 73: case 5:
+"73
+[e :U 13 ]
+[; ;sys_int.c: 74: ANSELA5 = 0;
+"74
+[e = _ANSELA5 -> -> 0 `i `b ]
+[; ;sys_int.c: 75: TRISA5 = 0;
+"75
+[e = _TRISA5 -> -> 0 `i `b ]
+[; ;sys_int.c: 76: break;
+"76
+[e $U 6  ]
+[; ;sys_int.c: 77: case 6:
+"77
+[e :U 14 ]
+[; ;sys_int.c: 78: ANSELA6 = 0;
+"78
+[e = _ANSELA6 -> -> 0 `i `b ]
+[; ;sys_int.c: 79: TRISA6 = 0;
+"79
+[e = _TRISA6 -> -> 0 `i `b ]
+[; ;sys_int.c: 80: break;
+"80
+[e $U 6  ]
+[; ;sys_int.c: 81: case 7:
+"81
+[e :U 15 ]
+[; ;sys_int.c: 82: asm("nop");
+"82
+[; <" nop ;# ">
+[; ;sys_int.c: 83: asm("nop");
+"83
+[; <" nop ;# ">
+[; ;sys_int.c: 84: break;
+"84
+[e $U 6  ]
+[; ;sys_int.c: 85: case 8:
+"85
+[e :U 16 ]
+[; ;sys_int.c: 86: ANSELB0 = 0;
+"86
+[e = _ANSELB0 -> -> 0 `i `b ]
+[; ;sys_int.c: 87: TRISB0 = 0;
+"87
+[e = _TRISB0 -> -> 0 `i `b ]
+[; ;sys_int.c: 88: break;
+"88
+[e $U 6  ]
+[; ;sys_int.c: 89: case 9:
+"89
+[e :U 17 ]
+[; ;sys_int.c: 90: ANSELB1 = 0;
+"90
+[e = _ANSELB1 -> -> 0 `i `b ]
+[; ;sys_int.c: 91: TRISB1 = 0;
+"91
+[e = _TRISB1 -> -> 0 `i `b ]
+[; ;sys_int.c: 92: break;
+"92
+[e $U 6  ]
+[; ;sys_int.c: 93: case 10:
+"93
+[e :U 18 ]
+[; ;sys_int.c: 94: ANSELB2 = 0;
+"94
+[e = _ANSELB2 -> -> 0 `i `b ]
+[; ;sys_int.c: 95: TRISB2 = 0;
+"95
+[e = _TRISB2 -> -> 0 `i `b ]
+[; ;sys_int.c: 96: break;
+"96
+[e $U 6  ]
+[; ;sys_int.c: 97: case 11:
+"97
+[e :U 19 ]
+[; ;sys_int.c: 98: ANSELB3 = 0;
+"98
+[e = _ANSELB3 -> -> 0 `i `b ]
+[; ;sys_int.c: 99: TRISB3 = 0;
+"99
+[e = _TRISB3 -> -> 0 `i `b ]
+[; ;sys_int.c: 100: break;
+"100
+[e $U 6  ]
+[; ;sys_int.c: 101: case 12:
+"101
+[e :U 20 ]
+[; ;sys_int.c: 102: ANSELB4 = 0;
+"102
+[e = _ANSELB4 -> -> 0 `i `b ]
+[; ;sys_int.c: 103: TRISB4 = 0;
+"103
+[e = _TRISB4 -> -> 0 `i `b ]
+[; ;sys_int.c: 104: break;
+"104
+[e $U 6  ]
+[; ;sys_int.c: 105: case 13:
+"105
+[e :U 21 ]
+[; ;sys_int.c: 106: ANSELB5 = 0;
+"106
+[e = _ANSELB5 -> -> 0 `i `b ]
+[; ;sys_int.c: 107: TRISB5 = 0;
+"107
+[e = _TRISB5 -> -> 0 `i `b ]
+[; ;sys_int.c: 108: break;
+"108
+[e $U 6  ]
+[; ;sys_int.c: 109: case 14:
+"109
+[e :U 22 ]
+[; ;sys_int.c: 110: ANSELB6 = 0;
+"110
+[e = _ANSELB6 -> -> 0 `i `b ]
+[; ;sys_int.c: 111: TRISB6 = 0;
+"111
+[e = _TRISB6 -> -> 0 `i `b ]
+[; ;sys_int.c: 112: break;
+"112
+[e $U 6  ]
+[; ;sys_int.c: 113: case 15:
+"113
+[e :U 23 ]
+[; ;sys_int.c: 114: ANSELC0 = 0;
+"114
+[e = _ANSELC0 -> -> 0 `i `b ]
+[; ;sys_int.c: 115: TRISC0 = 0;
+"115
+[e = _TRISC0 -> -> 0 `i `b ]
+[; ;sys_int.c: 116: break;
+"116
+[e $U 6  ]
+[; ;sys_int.c: 117: case 16:
+"117
+[e :U 24 ]
+[; ;sys_int.c: 118: ANSELC1 = 0;
+"118
+[e = _ANSELC1 -> -> 0 `i `b ]
+[; ;sys_int.c: 119: TRISC1 = 0;
+"119
+[e = _TRISC1 -> -> 0 `i `b ]
+[; ;sys_int.c: 120: break;
+"120
+[e $U 6  ]
+[; ;sys_int.c: 121: case 17:
+"121
+[e :U 25 ]
+[; ;sys_int.c: 122: ANSELC2 = 0;
+"122
+[e = _ANSELC2 -> -> 0 `i `b ]
+[; ;sys_int.c: 123: TRISC2 = 0;
+"123
+[e = _TRISC2 -> -> 0 `i `b ]
+[; ;sys_int.c: 124: break;
+"124
+[e $U 6  ]
+[; ;sys_int.c: 125: case 18:
+"125
+[e :U 26 ]
+[; ;sys_int.c: 126: ANSELC3 = 0;
+"126
+[e = _ANSELC3 -> -> 0 `i `b ]
+[; ;sys_int.c: 127: TRISC3 = 0;
+"127
+[e = _TRISC3 -> -> 0 `i `b ]
+[; ;sys_int.c: 128: break;
+"128
+[e $U 6  ]
+[; ;sys_int.c: 129: case 19:
+"129
+[e :U 27 ]
+[; ;sys_int.c: 130: ANSELC4 = 0;
+"130
+[e = _ANSELC4 -> -> 0 `i `b ]
+[; ;sys_int.c: 131: TRISC4 = 0;
+"131
+[e = _TRISC4 -> -> 0 `i `b ]
+[; ;sys_int.c: 132: break;
+"132
+[e $U 6  ]
+[; ;sys_int.c: 133: case 20:
+"133
+[e :U 28 ]
+[; ;sys_int.c: 134: ANSELC5 = 0;
+"134
+[e = _ANSELC5 -> -> 0 `i `b ]
+[; ;sys_int.c: 135: TRISC5 = 0;
+"135
+[e = _TRISC5 -> -> 0 `i `b ]
+[; ;sys_int.c: 136: break;
+"136
+[e $U 6  ]
+[; ;sys_int.c: 137: case 21:
+"137
+[e :U 29 ]
+[; ;sys_int.c: 138: ANSELC6 = 0;
+"138
+[e = _ANSELC6 -> -> 0 `i `b ]
+[; ;sys_int.c: 139: TRISC6 = 0;
+"139
+[e = _TRISC6 -> -> 0 `i `b ]
+[; ;sys_int.c: 140: break;
+"140
+[e $U 6  ]
+[; ;sys_int.c: 141: case 22:
+"141
+[e :U 30 ]
+[; ;sys_int.c: 142: ANSELC7 = 0;
+"142
+[e = _ANSELC7 -> -> 0 `i `b ]
+[; ;sys_int.c: 143: TRISC7 = 0;
+"143
+[e = _TRISC7 -> -> 0 `i `b ]
+[; ;sys_int.c: 144: break;
+"144
+[e $U 6  ]
+[; ;sys_int.c: 145: case 23:
+"145
+[e :U 31 ]
+[; ;sys_int.c: 146: asm("nop");
+"146
+[; <" nop ;# ">
+[; ;sys_int.c: 147: asm("nop");
+"147
+[; <" nop ;# ">
+[; ;sys_int.c: 148: break;
+"148
+[e $U 6  ]
+[; ;sys_int.c: 149: case 24:
+"149
+[e :U 32 ]
+[; ;sys_int.c: 150: asm("nop");
+"150
+[; <" nop ;# ">
+[; ;sys_int.c: 151: asm("nop");
+"151
+[; <" nop ;# ">
+[; ;sys_int.c: 152: break;
+"152
+[e $U 6  ]
+[; ;sys_int.c: 153: default:
+"153
+[e :U 33 ]
+[; ;sys_int.c: 154: break;
+"154
+[e $U 6  ]
+"155
+}
+[; ;sys_int.c: 155: }
+[e $U 6  ]
+"51
+[e :U 7 ]
+[e [\ _Adc_Ch , $ -> -> 0 `i `uc 8
+ , $ -> -> 1 `i `uc 9
+ , $ -> -> 2 `i `uc 10
+ , $ -> -> 3 `i `uc 11
+ , $ -> -> 4 `i `uc 12
+ , $ -> -> 5 `i `uc 13
+ , $ -> -> 6 `i `uc 14
+ , $ -> -> 7 `i `uc 15
+ , $ -> -> 8 `i `uc 16
+ , $ -> -> 9 `i `uc 17
+ , $ -> -> 10 `i `uc 18
+ , $ -> -> 11 `i `uc 19
+ , $ -> -> 12 `i `uc 20
+ , $ -> -> 13 `i `uc 21
+ , $ -> -> 14 `i `uc 22
+ , $ -> -> 15 `i `uc 23
+ , $ -> -> 16 `i `uc 24
+ , $ -> -> 17 `i `uc 25
+ , $ -> -> 18 `i `uc 26
+ , $ -> -> 19 `i `uc 27
+ , $ -> -> 20 `i `uc 28
+ , $ -> -> 21 `i `uc 29
+ , $ -> -> 22 `i `uc 30
+ , $ -> -> 23 `i `uc 31
+ , $ -> -> 24 `i `uc 32
+ 33 ]
+"155
+[e :U 6 ]
+[; ;sys_int.c: 156: }
+"156
+[e :UE 5 ]
+}
+"157
+[v _Get_ADC_Int `(v ~T0 @X0 1 ef3`uc`uc`ui ]
+"158
+{
+[; ;sys_int.c: 157: void Get_ADC_Int(unsigned char Adc_Ch,unsigned char Adc_Vref,unsigned Adc_Fre)
+[; ;sys_int.c: 158: {
+[e :U _Get_ADC_Int ]
+"157
+[v _Adc_Ch `uc ~T0 @X0 1 r1 ]
+[v _Adc_Vref `uc ~T0 @X0 1 r2 ]
+[v _Adc_Fre `ui ~T0 @X0 1 r3 ]
+"158
+[f ]
+[; ;sys_int.c: 160: ADCON0 = 0x00;
+"160
+[e = _ADCON0 -> -> 0 `i `uc ]
+[; ;sys_int.c: 161: ADCON0 |= Adc_Ch << 2;
+"161
+[e =| _ADCON0 -> << -> _Adc_Ch `i -> 2 `i `uc ]
+[; ;sys_int.c: 162: Adc_Ch_Choose_Int(Adc_Ch);
+"162
+[e ( _Adc_Ch_Choose_Int (1 _Adc_Ch ]
+[; ;sys_int.c: 164: ADCON1 = 0x00;
+"164
+[e = _ADCON1 -> -> 0 `i `uc ]
+[; ;sys_int.c: 165: ADCON1 |= ((Adc_Fre << 4) | (Adc_Vref << 1));
+"165
+[e =| _ADCON1 -> | << _Adc_Fre -> 4 `i -> << -> _Adc_Vref `i -> 1 `i `ui `uc ]
+[; ;sys_int.c: 167: ADEN = 1;
+"167
+[e = _ADEN -> -> 1 `i `b ]
+[; ;sys_int.c: 169: }
+"169
+[e :UE 34 ]
+}
+"170
+[v _Get_Adc_Value `(us ~T0 @X0 1 ef ]
+"171
+{
+[; ;sys_int.c: 170: unsigned short Get_Adc_Value()
+[; ;sys_int.c: 171: {
+[e :U _Get_Adc_Value ]
+[f ]
+"172
+[v _i `uc ~T0 @X0 1 a ]
+"173
+[v _result `us ~T0 @X0 1 a ]
+[v _Data_Max `us ~T0 @X0 1 a ]
+[v _Data_Min `us ~T0 @X0 1 a ]
+[v _Data_Sum `us ~T0 @X0 1 a ]
+[; ;sys_int.c: 172: unsigned char i;
+[; ;sys_int.c: 173: unsigned short result,Data_Max,Data_Min,Data_Sum;
+[; ;sys_int.c: 175: result = 0;
+"175
+[e = _result -> -> 0 `i `us ]
+[; ;sys_int.c: 176: Data_Max = 0;
+"176
+[e = _Data_Max -> -> 0 `i `us ]
+[; ;sys_int.c: 177: Data_Min = 4096;
+"177
+[e = _Data_Min -> -> 4096 `i `us ]
+[; ;sys_int.c: 178: Data_Sum = 0;
+"178
+[e = _Data_Sum -> -> 0 `i `us ]
+[; ;sys_int.c: 180: ADON = 1;
+"180
+[e = _ADON -> -> 1 `i `b ]
+[; ;sys_int.c: 181: while(ADON);
+"181
+[e $U 36  ]
+[e :U 37 ]
+[e :U 36 ]
+[e $ _ADON 37  ]
+[e :U 38 ]
+[; ;sys_int.c: 182: asm("nop");
+"182
+[; <" nop ;# ">
+[; ;sys_int.c: 184: ADON = 1;
+"184
+[e = _ADON -> -> 1 `i `b ]
+[; ;sys_int.c: 185: while(ADON);
+"185
+[e $U 39  ]
+[e :U 40 ]
+[e :U 39 ]
+[e $ _ADON 40  ]
+[e :U 41 ]
+[; ;sys_int.c: 186: asm("nop");
+"186
+[; <" nop ;# ">
+[; ;sys_int.c: 188: for(i = 0;i <= 5;i ++)
+"188
+{
+[e = _i -> -> 0 `i `uc ]
+[e $ <= -> _i `i -> 5 `i 42  ]
+[e $U 43  ]
+"189
+[e :U 42 ]
+[; ;sys_int.c: 189: {
+{
+[; ;sys_int.c: 190: ADON = 1;
+"190
+[e = _ADON -> -> 1 `i `b ]
+[; ;sys_int.c: 191: while(ADON);
+"191
+[e $U 45  ]
+[e :U 46 ]
+[e :U 45 ]
+[e $ _ADON 46  ]
+[e :U 47 ]
+[; ;sys_int.c: 192: asm("nop");
+"192
+[; <" nop ;# ">
+[; ;sys_int.c: 193: result = ADRESH;
+"193
+[e = _result -> _ADRESH `us ]
+[; ;sys_int.c: 194: result = result << 8;
+"194
+[e = _result -> << -> _result `ui -> 8 `i `us ]
+[; ;sys_int.c: 195: result = result | ADRESL;
+"195
+[e = _result -> | -> _result `ui -> _ADRESL `ui `us ]
+[; ;sys_int.c: 196: result = result >> 4;
+"196
+[e = _result -> >> -> _result `ui -> 4 `i `us ]
+[; ;sys_int.c: 198: if(result > Data_Max)
+"198
+[e $ ! > -> _result `ui -> _Data_Max `ui 48  ]
+[; ;sys_int.c: 199: {
+"199
+{
+[; ;sys_int.c: 200: Data_Max = result;
+"200
+[e = _Data_Max _result ]
+"201
+}
+[e :U 48 ]
+[; ;sys_int.c: 201: }
+[; ;sys_int.c: 202: if(result < Data_Min)
+"202
+[e $ ! < -> _result `ui -> _Data_Min `ui 49  ]
+[; ;sys_int.c: 203: {
+"203
+{
+[; ;sys_int.c: 204: Data_Min = result;
+"204
+[e = _Data_Min _result ]
+"205
+}
+[e :U 49 ]
+[; ;sys_int.c: 205: }
+[; ;sys_int.c: 206: Data_Sum += result;
+"206
+[e =+ _Data_Sum _result ]
+[; ;sys_int.c: 207: Data_Sum = Data_Sum;
+"207
+[e = _Data_Sum _Data_Sum ]
+"208
+}
+"188
+[e ++ _i -> -> 1 `i `uc ]
+[e $ <= -> _i `i -> 5 `i 42  ]
+[e :U 43 ]
+"208
+}
+[; ;sys_int.c: 208: }
+[; ;sys_int.c: 210: return((Data_Sum - Data_Max - Data_Min) >> 2);
+"210
+[e ) -> >> - - -> _Data_Sum `ui -> _Data_Max `ui -> _Data_Min `ui -> 2 `i `us ]
+[e $UE 35  ]
+[; ;sys_int.c: 211: }
+"211
+[e :UE 35 ]
+}
+"213
+[v _Ram_Int `(v ~T0 @X0 1 ef ]
+"214
+{
+[; ;sys_int.c: 213: void Ram_Int(void)
+[; ;sys_int.c: 214: {
+[e :U _Ram_Int ]
+[f ]
+[; ;sys_int.c: 215: IRP = 0;
+"215
+[e = _IRP -> -> 0 `i `b ]
+[; ;sys_int.c: 216: FSR = 0x60;
+"216
+[e = _FSR -> -> 96 `i `uc ]
+[; ;sys_int.c: 217: do{
+"217
+[e :U 53 ]
+{
+[; ;sys_int.c: 218: INDF = 0;
+"218
+[e = _INDF -> -> 0 `i `uc ]
+[; ;sys_int.c: 219: FSR++;
+"219
+[e ++ _FSR -> -> 1 `i `uc ]
+"220
+}
+[; ;sys_int.c: 220: }while(FSR != 0x80);
+[e $ != -> _FSR `i -> 128 `i 53  ]
+[e :U 52 ]
+[; ;sys_int.c: 222: FSR = 0xD0;
+"222
+[e = _FSR -> -> 208 `i `uc ]
+[; ;sys_int.c: 223: do{
+"223
+[e :U 56 ]
+{
+[; ;sys_int.c: 224: INDF = 0;
+"224
+[e = _INDF -> -> 0 `i `uc ]
+[; ;sys_int.c: 225: FSR++;
+"225
+[e ++ _FSR -> -> 1 `i `uc ]
+"226
+}
+[; ;sys_int.c: 226: }while(FSR != 0xF0);
+[e $ != -> _FSR `i -> 240 `i 56  ]
+[e :U 55 ]
+[; ;sys_int.c: 228: IRP = 1;
+"228
+[e = _IRP -> -> 1 `i `b ]
+[; ;sys_int.c: 229: FSR = 0x10;
+"229
+[e = _FSR -> -> 16 `i `uc ]
+[; ;sys_int.c: 230: do{
+"230
+[e :U 59 ]
+{
+[; ;sys_int.c: 231: INDF = 0;
+"231
+[e = _INDF -> -> 0 `i `uc ]
+[; ;sys_int.c: 232: FSR++;
+"232
+[e ++ _FSR -> -> 1 `i `uc ]
+"233
+}
+[; ;sys_int.c: 233: }while(FSR != 0x70);
+[e $ != -> _FSR `i -> 112 `i 59  ]
+[e :U 58 ]
+[; ;sys_int.c: 235: FSR = 0x90;
+"235
+[e = _FSR -> -> 144 `i `uc ]
+[; ;sys_int.c: 236: do{
+"236
+[e :U 62 ]
+{
+[; ;sys_int.c: 237: INDF = 0;
+"237
+[e = _INDF -> -> 0 `i `uc ]
+[; ;sys_int.c: 238: FSR++;
+"238
+[e ++ _FSR -> -> 1 `i `uc ]
+"239
+}
+[; ;sys_int.c: 239: }while(FSR != 0xF0);
+[e $ != -> _FSR `i -> 240 `i 62  ]
+[e :U 61 ]
+[; ;sys_int.c: 241: IRP = 0;
+"241
+[e = _IRP -> -> 0 `i `b ]
+[; ;sys_int.c: 242: }
+"242
+[e :UE 50 ]
+}
+"244
+[v _Delay_Us `(v ~T0 @X0 1 ef1`ui ]
+"245
+{
+[; ;sys_int.c: 244: void Delay_Us(unsigned int t)
+[; ;sys_int.c: 245: {
+[e :U _Delay_Us ]
+"244
+[v _t `ui ~T0 @X0 1 r1 ]
+"245
+[f ]
+[; ;sys_int.c: 246: while(--t);
+"246
+[e $U 64  ]
+[e :U 65 ]
+[e :U 64 ]
+[e $ != =- _t -> -> 1 `i `ui -> -> 0 `i `ui 65  ]
+[e :U 66 ]
+[; ;sys_int.c: 247: }
+"247
+[e :UE 63 ]
+}
+"249
+[v _Uart_Int `(v ~T0 @X0 1 ef ]
+"250
+{
+[; ;sys_int.c: 249: void Uart_Int(void)
+[; ;sys_int.c: 250: {
+[e :U _Uart_Int ]
+[f ]
+[; ;sys_int.c: 251: ANSELC0 = 1;
+"251
+[e = _ANSELC0 -> -> 1 `i `b ]
+[; ;sys_int.c: 252: TRISC0 = 1;
+"252
+[e = _TRISC0 -> -> 1 `i `b ]
+[; ;sys_int.c: 254: UART_MAP = 0x22;
+"254
+[e = _UART_MAP -> -> 34 `i `uc ]
+[; ;sys_int.c: 256: S1CON = 0;
+"256
+[e = _S1CON -> -> 0 `i `uc ]
+[; ;sys_int.c: 258: BRTL = 0xE6;
+"258
+[e = _BRTL -> -> 230 `i `uc ]
+[; ;sys_int.c: 259: BRTH = 0xFF;
+"259
+[e = _BRTH -> -> 255 `i `uc ]
+[; ;sys_int.c: 260: S1CON2 = 0x20;
+"260
+[e = _S1CON2 -> -> 32 `i `uc ]
+[; ;sys_int.c: 262: TXIF = 0;
+"262
+[e = _TXIF -> -> 0 `i `b ]
+[; ;sys_int.c: 263: UARTEN = 1;
+"263
+[e = _UARTEN -> -> 1 `i `b ]
+[; ;sys_int.c: 264: }
+"264
+[e :UE 67 ]
+}
+"266
+[v _OP_Int `(v ~T0 @X0 1 ef ]
+"267
+{
+[; ;sys_int.c: 266: void OP_Int(void)
+[; ;sys_int.c: 267: {
+[e :U _OP_Int ]
+[f ]
+[; ;sys_int.c: 269: ANSELC6 = 0;
+"269
+[e = _ANSELC6 -> -> 0 `i `b ]
+[; ;sys_int.c: 270: TRISC6 = 0;
+"270
+[e = _TRISC6 -> -> 0 `i `b ]
+[; ;sys_int.c: 272: ANSELC4 = 0;
+"272
+[e = _ANSELC4 -> -> 0 `i `b ]
+[; ;sys_int.c: 273: TRISC4 = 0;
+"273
+[e = _TRISC4 -> -> 0 `i `b ]
+[; ;sys_int.c: 275: OPASW2 = 0;
+"275
+[e = _OPASW2 -> -> 0 `i `b ]
+[; ;sys_int.c: 276: OPASW1 = 1;
+"276
+[e = _OPASW1 -> -> 1 `i `b ]
+[; ;sys_int.c: 278: OPCMPSW = 1;
+"278
+[e = _OPCMPSW -> -> 1 `i `b ]
+[; ;sys_int.c: 279: OPOUTEN = 1;
+"279
+[e = _OPOUTEN -> -> 1 `i `b ]
+[; ;sys_int.c: 281: OPAOFM = 0;
+"281
+[e = _OPAOFM -> -> 0 `i `b ]
+[; ;sys_int.c: 282: OPARSP = 0;
+"282
+[e = _OPARSP -> -> 0 `i `b ]
+[; ;sys_int.c: 286: OPA0C |= 0x00;
+"286
+[e =| _OPA0C -> -> 0 `i `uc ]
+[; ;sys_int.c: 288: OPCMP2EN = 1;
+"288
+[e = _OPCMP2EN -> -> 1 `i `b ]
+[; ;sys_int.c: 289: }
+"289
+[e :UE 68 ]
+}
+"293
+[v _Adc_Offset1 `(v ~T0 @X0 1 ef ]
+"294
+{
+[; ;sys_int.c: 293: void Adc_Offset1(void)
+[; ;sys_int.c: 294: {
+[e :U _Adc_Offset1 ]
+[f ]
+[; ;sys_int.c: 295: ADC_TIM_FLAG = 1;
+"295
+[e = _ADC_TIM_FLAG -> 1 `i ]
+[; ;sys_int.c: 296: ADCON0 = 0x60;
+"296
+[e = _ADCON0 -> -> 96 `i `uc ]
+[; ;sys_int.c: 297: ADCON1 = 0x44;
+"297
+[e = _ADCON1 -> -> 68 `i `uc ]
+[; ;sys_int.c: 298: ADCJMD= 0x20;
+"298
+[e = _ADCJMD -> -> 32 `i `uc ]
+[; ;sys_int.c: 299: ADEN = 1;
+"299
+[e = _ADEN -> -> 1 `i `b ]
+[; ;sys_int.c: 300: Delay_Us(200);
+"300
+[e ( _Delay_Us (1 -> -> 200 `i `ui ]
+[; ;sys_int.c: 302: Gui_AdcValue = Get_Adc_Value();
+"302
+[e = _Gui_AdcValue ( _Get_Adc_Value ..  ]
+[; ;sys_int.c: 303: if(Gui_AdcValue == 0)
+"303
+[e $ ! == -> _Gui_AdcValue `ui -> -> 0 `i `ui 70  ]
+[; ;sys_int.c: 304: {
+"304
+{
+[; ;sys_int.c: 305: ADC_NEGATIVE_FLAG = 1;
+"305
+[e = _ADC_NEGATIVE_FLAG -> 1 `i ]
+"306
+}
+[; ;sys_int.c: 306: }
+[e $U 71  ]
+"307
+[e :U 70 ]
+[; ;sys_int.c: 307: else
+[; ;sys_int.c: 308: {
+"308
+{
+[; ;sys_int.c: 309: ADC_POSITIVE_FLAG = 1;
+"309
+[e = _ADC_POSITIVE_FLAG -> 1 `i ]
+"310
+}
+[e :U 71 ]
+[; ;sys_int.c: 310: }
+[; ;sys_int.c: 312: while(ADC_TIM_FLAG)
+"312
+[e $U 72  ]
+[e :U 73 ]
+[; ;sys_int.c: 313: {
+"313
+{
+[; ;sys_int.c: 314: if(ADC_NEGATIVE_FLAG == 1)
+"314
+[e $ ! == _ADC_NEGATIVE_FLAG -> 1 `i 75  ]
+[; ;sys_int.c: 315: {
+"315
+{
+[; ;sys_int.c: 316: ADCJMD = ADCJMD + 1;
+"316
+[e = _ADCJMD -> + -> _ADCJMD `i -> 1 `i `uc ]
+[; ;sys_int.c: 317: number++;
+"317
+[e ++ _number -> 1 `i ]
+[; ;sys_int.c: 318: Gui_AdcValue = Get_Adc_Value();
+"318
+[e = _Gui_AdcValue ( _Get_Adc_Value ..  ]
+[; ;sys_int.c: 319: if(Gui_AdcValue != 0)
+"319
+[e $ ! != -> _Gui_AdcValue `ui -> -> 0 `i `ui 76  ]
+[; ;sys_int.c: 320: {
+"320
+{
+[; ;sys_int.c: 321: ADCJMD = ADCJMD - 1;
+"321
+[e = _ADCJMD -> - -> _ADCJMD `i -> 1 `i `uc ]
+[; ;sys_int.c: 322: ADC_NEGATIVE_FLAG= 0;
+"322
+[e = _ADC_NEGATIVE_FLAG -> 0 `i ]
+[; ;sys_int.c: 323: ADC_TIM_FLAG = 0;
+"323
+[e = _ADC_TIM_FLAG -> 0 `i ]
+"324
+}
+[e :U 76 ]
+[; ;sys_int.c: 324: }
+[; ;sys_int.c: 325: if((ADCJMD == 0x3F)||(number == 31))
+"325
+[e $ ! || == -> _ADCJMD `i -> 63 `i == _number -> 31 `i 77  ]
+[; ;sys_int.c: 326: {
+"326
+{
+[; ;sys_int.c: 327: ADC_NEGATIVE_FLAG= 0;
+"327
+[e = _ADC_NEGATIVE_FLAG -> 0 `i ]
+[; ;sys_int.c: 328: ADC_TIM_FLAG = 0;
+"328
+[e = _ADC_TIM_FLAG -> 0 `i ]
+"329
+}
+[e :U 77 ]
+"330
+}
+[e :U 75 ]
+[; ;sys_int.c: 329: }
+[; ;sys_int.c: 330: }
+[; ;sys_int.c: 332: if(ADC_POSITIVE_FLAG == 1)
+"332
+[e $ ! == _ADC_POSITIVE_FLAG -> 1 `i 78  ]
+[; ;sys_int.c: 333: {
+"333
+{
+[; ;sys_int.c: 334: ADCJMD = ADCJMD - 1;
+"334
+[e = _ADCJMD -> - -> _ADCJMD `i -> 1 `i `uc ]
+[; ;sys_int.c: 335: number++;
+"335
+[e ++ _number -> 1 `i ]
+[; ;sys_int.c: 336: Gui_AdcValue = Get_Adc_Value();
+"336
+[e = _Gui_AdcValue ( _Get_Adc_Value ..  ]
+[; ;sys_int.c: 337: if((Gui_AdcValue == 0)||(ADCJMD == 0x00)||(number == 32))
+"337
+[e $ ! || || == -> _Gui_AdcValue `ui -> -> 0 `i `ui == -> _ADCJMD `i -> 0 `i == _number -> 32 `i 79  ]
+[; ;sys_int.c: 338: {
+"338
+{
+[; ;sys_int.c: 339: ADC_POSITIVE_FLAG = 0;
+"339
+[e = _ADC_POSITIVE_FLAG -> 0 `i ]
+[; ;sys_int.c: 340: ADC_TIM_FLAG = 0;
+"340
+[e = _ADC_TIM_FLAG -> 0 `i ]
+"341
+}
+[e :U 79 ]
+"343
+}
+[e :U 78 ]
+"344
+}
+[e :U 72 ]
+"312
+[e $ != _ADC_TIM_FLAG -> 0 `i 73  ]
+[e :U 74 ]
+[; ;sys_int.c: 341: }
+[; ;sys_int.c: 343: }
+[; ;sys_int.c: 344: }
+[; ;sys_int.c: 345: if(ADCJMD <= 58)
+"345
+[e $ ! <= -> _ADCJMD `i -> 58 `i 80  ]
+[; ;sys_int.c: 346: {
+"346
+{
+[; ;sys_int.c: 347: ADCJMD = ADCJMD + 5;
+"347
+[e = _ADCJMD -> + -> _ADCJMD `i -> 5 `i `uc ]
+"348
+}
+[; ;sys_int.c: 348: }
+[e $U 81  ]
+"349
+[e :U 80 ]
+[; ;sys_int.c: 349: else
+[; ;sys_int.c: 350: {
+"350
+{
+[; ;sys_int.c: 351: ADCJMD = 0x3F;
+"351
+[e = _ADCJMD -> -> 63 `i `uc ]
+"352
+}
+[e :U 81 ]
+[; ;sys_int.c: 352: }
+[; ;sys_int.c: 353: }
+"353
+[e :UE 69 ]
+}
+"356
+[v _Adc_Offset2 `(v ~T0 @X0 1 ef ]
+"357
+{
+[; ;sys_int.c: 356: void Adc_Offset2(void)
+[; ;sys_int.c: 357: {
+[e :U _Adc_Offset2 ]
+[f ]
+[; ;sys_int.c: 358: ADC_TIM_FLAG = 1;
+"358
+[e = _ADC_TIM_FLAG -> 1 `i ]
+[; ;sys_int.c: 359: ADCON0 = 0x00;
+"359
+[e = _ADCON0 -> -> 0 `i `uc ]
+[; ;sys_int.c: 360: ADCON1 = 0x44;
+"360
+[e = _ADCON1 -> -> 68 `i `uc ]
+[; ;sys_int.c: 361: ADCJMD= 0x20;
+"361
+[e = _ADCJMD -> -> 32 `i `uc ]
+[; ;sys_int.c: 362: ADEN = 1;
+"362
+[e = _ADEN -> -> 1 `i `b ]
+[; ;sys_int.c: 363: Delay_Us(200);
+"363
+[e ( _Delay_Us (1 -> -> 200 `i `ui ]
+[; ;sys_int.c: 365: Gui_AdcValue = Get_Adc_Value();
+"365
+[e = _Gui_AdcValue ( _Get_Adc_Value ..  ]
+[; ;sys_int.c: 366: if(Gui_AdcValue == 0)
+"366
+[e $ ! == -> _Gui_AdcValue `ui -> -> 0 `i `ui 83  ]
+[; ;sys_int.c: 367: {
+"367
+{
+[; ;sys_int.c: 368: ADC_NEGATIVE_FLAG = 1;
+"368
+[e = _ADC_NEGATIVE_FLAG -> 1 `i ]
+"369
+}
+[; ;sys_int.c: 369: }
+[e $U 84  ]
+"370
+[e :U 83 ]
+[; ;sys_int.c: 370: else
+[; ;sys_int.c: 371: {
+"371
+{
+[; ;sys_int.c: 372: ADC_POSITIVE_FLAG = 1;
+"372
+[e = _ADC_POSITIVE_FLAG -> 1 `i ]
+"373
+}
+[e :U 84 ]
+[; ;sys_int.c: 373: }
+[; ;sys_int.c: 375: while(ADC_TIM_FLAG)
+"375
+[e $U 85  ]
+[e :U 86 ]
+[; ;sys_int.c: 376: {
+"376
+{
+[; ;sys_int.c: 377: if(ADC_NEGATIVE_FLAG == 1)
+"377
+[e $ ! == _ADC_NEGATIVE_FLAG -> 1 `i 88  ]
+[; ;sys_int.c: 378: {
+"378
+{
+[; ;sys_int.c: 379: ADCJMD = ADCJMD + 1;
+"379
+[e = _ADCJMD -> + -> _ADCJMD `i -> 1 `i `uc ]
+[; ;sys_int.c: 380: number++;
+"380
+[e ++ _number -> 1 `i ]
+[; ;sys_int.c: 381: Gui_AdcValue = Get_Adc_Value();
+"381
+[e = _Gui_AdcValue ( _Get_Adc_Value ..  ]
+[; ;sys_int.c: 382: if(Gui_AdcValue != 0)
+"382
+[e $ ! != -> _Gui_AdcValue `ui -> -> 0 `i `ui 89  ]
+[; ;sys_int.c: 383: {
+"383
+{
+[; ;sys_int.c: 384: ADCJMD = ADCJMD - 1;
+"384
+[e = _ADCJMD -> - -> _ADCJMD `i -> 1 `i `uc ]
+[; ;sys_int.c: 385: ADC_NEGATIVE_FLAG = 0;
+"385
+[e = _ADC_NEGATIVE_FLAG -> 0 `i ]
+[; ;sys_int.c: 386: ADC_TIM_FLAG = 0;
+"386
+[e = _ADC_TIM_FLAG -> 0 `i ]
+"387
+}
+[e :U 89 ]
+[; ;sys_int.c: 387: }
+[; ;sys_int.c: 388: if((ADCJMD == 0x3F)||(number == 31))
+"388
+[e $ ! || == -> _ADCJMD `i -> 63 `i == _number -> 31 `i 90  ]
+[; ;sys_int.c: 389: {
+"389
+{
+[; ;sys_int.c: 390: ADC_NEGATIVE_FLAG = 0;
+"390
+[e = _ADC_NEGATIVE_FLAG -> 0 `i ]
+[; ;sys_int.c: 391: ADC_TIM_FLAG = 0;
+"391
+[e = _ADC_TIM_FLAG -> 0 `i ]
+"392
+}
+[e :U 90 ]
+"393
+}
+[e :U 88 ]
+[; ;sys_int.c: 392: }
+[; ;sys_int.c: 393: }
+[; ;sys_int.c: 395: if(ADC_POSITIVE_FLAG == 1)
+"395
+[e $ ! == _ADC_POSITIVE_FLAG -> 1 `i 91  ]
+[; ;sys_int.c: 396: {
+"396
+{
+[; ;sys_int.c: 397: ADCJMD = ADCJMD - 1;
+"397
+[e = _ADCJMD -> - -> _ADCJMD `i -> 1 `i `uc ]
+[; ;sys_int.c: 398: number++;
+"398
+[e ++ _number -> 1 `i ]
+[; ;sys_int.c: 399: Gui_AdcValue = Get_Adc_Value();
+"399
+[e = _Gui_AdcValue ( _Get_Adc_Value ..  ]
+[; ;sys_int.c: 400: if((Gui_AdcValue == 0)||(ADCJMD == 0x00)||(number == 32))
+"400
+[e $ ! || || == -> _Gui_AdcValue `ui -> -> 0 `i `ui == -> _ADCJMD `i -> 0 `i == _number -> 32 `i 92  ]
+[; ;sys_int.c: 401: {
+"401
+{
+[; ;sys_int.c: 402: ADC_POSITIVE_FLAG = 0;
+"402
+[e = _ADC_POSITIVE_FLAG -> 0 `i ]
+[; ;sys_int.c: 403: ADC_TIM_FLAG = 0;
+"403
+[e = _ADC_TIM_FLAG -> 0 `i ]
+"404
+}
+[e :U 92 ]
+"405
+}
+[e :U 91 ]
+"407
+}
+[e :U 85 ]
+"375
+[e $ != _ADC_TIM_FLAG -> 0 `i 86  ]
+[e :U 87 ]
+[; ;sys_int.c: 404: }
+[; ;sys_int.c: 405: }
+[; ;sys_int.c: 407: }
+[; ;sys_int.c: 408: }
+"408
+[e :UE 82 ]
+}

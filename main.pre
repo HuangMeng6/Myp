@@ -1,0 +1,871 @@
+
+# 1 "main.c"
+
+# 11 "E:\Program Files (x86)\HC-IDE\picc_compiler\include\HC18M584xA.h"
+volatile unsigned char INDF @ 0x000;
+volatile unsigned char PCL @ 0x002;
+volatile unsigned char STATUS @ 0x003;
+volatile unsigned char FSR @ 0x004;
+volatile unsigned char PCLATH @ 0x008;
+volatile unsigned char INTCON @ 0x009;
+volatile unsigned char TRISA @ 0x010;
+volatile unsigned char TRISB @ 0x011;
+volatile unsigned char TRISC @ 0x012;
+volatile unsigned char PORTA @ 0x013;
+volatile unsigned char PORTB @ 0x014;
+volatile unsigned char PORTC @ 0x015;
+volatile unsigned char WPUA @ 0x016;
+volatile unsigned char WPUB @ 0x017;
+volatile unsigned char WPUC @ 0x018;
+volatile unsigned char WPDA @ 0x019;
+volatile unsigned char WPDB @ 0x01A;
+volatile unsigned char WPDC @ 0x01B;
+volatile unsigned char IOCA @ 0x01C;
+volatile unsigned char IOCB @ 0x01D;
+volatile unsigned char IOCC @ 0x01E;
+volatile unsigned char ANSELA @ 0x022;
+volatile unsigned char ANSELB @ 0x023;
+volatile unsigned char ANSELC @ 0x024;
+volatile unsigned char PWM_MAP @ 0x026;
+volatile unsigned char PWM4_MAP @ 0x027;
+volatile unsigned char UART_MAP @ 0x028;
+volatile unsigned char SPI_MAP @ 0x029;
+volatile unsigned char IIC_MAP @ 0x02A;
+volatile unsigned char PIR @ 0x02B;
+volatile unsigned char PIR1 @ 0x02C;
+volatile unsigned char PIR2 @ 0x02D;
+volatile unsigned char PIR3 @ 0x02E;
+volatile unsigned char T0 @ 0x02F;
+volatile unsigned char T0CON @ 0x030;
+volatile unsigned char T1CON @ 0x031;
+volatile unsigned char T1L @ 0x032;
+volatile unsigned char T1H @ 0x033;
+volatile unsigned char PR1CON @ 0x034;
+volatile unsigned char T2CON @ 0x035;
+volatile unsigned char T2 @ 0x036;
+volatile unsigned char PR2 @ 0x037;
+volatile unsigned char OPTION @ 0x038;
+volatile unsigned char ADRESL @ 0x039;
+volatile unsigned char ADRESH @ 0x03A;
+volatile unsigned char ADCON0 @ 0x03B;
+volatile unsigned char ADCON1 @ 0x03C;
+volatile unsigned char ADCJMD @ 0x03D;
+volatile unsigned char CMP1CON0 @ 0x03E;
+volatile unsigned char CMP1CON1 @ 0x03F;
+volatile unsigned char CMP2CON0 @ 0x040;
+volatile unsigned char CMP1DBC @ 0x042;
+volatile unsigned char CMP2DBC @ 0x043;
+volatile unsigned char CMPHYC @ 0x044;
+volatile unsigned char OPA0C @ 0x045;
+volatile unsigned char OPAVOS @ 0x046;
+volatile unsigned char PWM01CON0 @ 0x047;
+volatile unsigned char PWM01CON1 @ 0x048;
+volatile unsigned char PWM01TH @ 0x049;
+volatile unsigned char PWM01TL @ 0x04A;
+volatile unsigned char PWM0DH @ 0x04B;
+volatile unsigned char PWM0DL @ 0x04C;
+volatile unsigned char PWM1DH @ 0x04D;
+volatile unsigned char PWM1DL @ 0x04E;
+volatile unsigned char LED0DATA @ 0x04F;
+volatile unsigned char PWM23CON0 @ 0x050;
+volatile unsigned char PWM23CON1 @ 0x051;
+volatile unsigned char PWM23TH @ 0x052;
+volatile unsigned char PWM23TL @ 0x053;
+volatile unsigned char PWM2DH @ 0x054;
+volatile unsigned char PWM2DL @ 0x055;
+volatile unsigned char PWM3DH @ 0x056;
+volatile unsigned char PWM3DL @ 0x057;
+volatile unsigned char LED1DATA @ 0x058;
+volatile unsigned char PWM4CON @ 0x059;
+volatile unsigned char PWM4TH @ 0x05A;
+volatile unsigned char PWM4TL @ 0x05B;
+volatile unsigned char PWM4DH @ 0x05C;
+volatile unsigned char PWM4DL @ 0x05D;
+
+
+volatile unsigned char LCDCON @ 0x090;
+volatile unsigned char SEGPAEN @ 0x091;
+volatile unsigned char SEGPBEN @ 0x092;
+volatile unsigned char SEGPCEN @ 0x093;
+volatile unsigned char COMPAEN @ 0x094;
+volatile unsigned char COMPBEN @ 0x095;
+volatile unsigned char COMPCEN @ 0x096;
+volatile unsigned char EEPERAT @ 0x097;
+volatile unsigned char EEPPROT @ 0x098;
+volatile unsigned char EEPCON @ 0x0A0;
+volatile unsigned char EEPDATH @ 0x0A1;
+volatile unsigned char EEPDATL @ 0x0A2;
+volatile unsigned char EEPAGADR @ 0x0A3;
+volatile unsigned char EEONPADR @ 0x0A4;
+volatile unsigned char S1CON @ 0x0A5;
+volatile unsigned char S1CON2 @ 0x0A6;
+volatile unsigned char SBUF @ 0x0A7;
+volatile unsigned char BRTL @ 0x0A8;
+volatile unsigned char BRTH @ 0x0A9;
+volatile unsigned char SPCTL @ 0x0AA;
+volatile unsigned char SPSTAT @ 0x0AB;
+volatile unsigned char SPDAT @ 0x0AC;
+volatile unsigned char IICCON @ 0x0AD;
+volatile unsigned char IICSTA @ 0x0AE;
+volatile unsigned char IICDAT @ 0x0AF;
+volatile unsigned char IICADR @ 0x0B0;
+volatile unsigned char DBGCR @ 0x0B1;
+volatile unsigned char RSTFR @ 0x0B2;
+volatile unsigned char PMADRL @ 0x0B4;
+volatile unsigned char PMADRH @ 0x0B5;
+volatile unsigned char PMDATL @ 0x0B6;
+volatile unsigned char PMDATH @ 0x0B7;
+volatile unsigned char PMCON @ 0x0B8;
+volatile unsigned char INTEDG @ 0x0B9;
+
+
+volatile bit C @ ((unsigned)&STATUS*8)+0;
+volatile bit DC @ ((unsigned)&STATUS*8)+1;
+volatile bit Z @ ((unsigned)&STATUS*8)+2;
+volatile bit PD @ ((unsigned)&STATUS*8)+3;
+volatile bit TO @ ((unsigned)&STATUS*8)+4;
+volatile bit RP0 @ ((unsigned)&STATUS*8)+5;
+volatile bit RP1 @ ((unsigned)&STATUS*8)+6;
+volatile bit IRP @ ((unsigned)&STATUS*8)+7;
+
+volatile bit T0IE @ ((unsigned)&INTCON*8)+0;
+volatile bit PBIE @ ((unsigned)&INTCON*8)+1;
+volatile bit INT0E @ ((unsigned)&INTCON*8)+2;
+volatile bit T0IF @ ((unsigned)&INTCON*8)+3;
+volatile bit PBIF @ ((unsigned)&INTCON*8)+4;
+volatile bit INT0F @ ((unsigned)&INTCON*8)+5;
+volatile bit GIE @ ((unsigned)&INTCON*8)+7;
+
+volatile bit TRISA0 @ ((unsigned)&TRISA*8)+0;
+volatile bit TRISA1 @ ((unsigned)&TRISA*8)+1;
+volatile bit TRISA2 @ ((unsigned)&TRISA*8)+2;
+volatile bit TRISA3 @ ((unsigned)&TRISA*8)+3;
+volatile bit TRISA4 @ ((unsigned)&TRISA*8)+4;
+volatile bit TRISA5 @ ((unsigned)&TRISA*8)+5;
+volatile bit TRISA6 @ ((unsigned)&TRISA*8)+6;
+
+volatile bit TRISB0 @ ((unsigned)&TRISB*8)+0;
+volatile bit TRISB1 @ ((unsigned)&TRISB*8)+1;
+volatile bit TRISB2 @ ((unsigned)&TRISB*8)+2;
+volatile bit TRISB3 @ ((unsigned)&TRISB*8)+3;
+volatile bit TRISB4 @ ((unsigned)&TRISB*8)+4;
+volatile bit TRISB5 @ ((unsigned)&TRISB*8)+5;
+volatile bit TRISB6 @ ((unsigned)&TRISB*8)+6;
+
+volatile bit TRISC0 @ ((unsigned)&TRISC*8)+0;
+volatile bit TRISC1 @ ((unsigned)&TRISC*8)+1;
+volatile bit TRISC2 @ ((unsigned)&TRISC*8)+2;
+volatile bit TRISC3 @ ((unsigned)&TRISC*8)+3;
+volatile bit TRISC4 @ ((unsigned)&TRISC*8)+4;
+volatile bit TRISC5 @ ((unsigned)&TRISC*8)+5;
+volatile bit TRISC6 @ ((unsigned)&TRISC*8)+6;
+volatile bit TRISC7 @ ((unsigned)&TRISC*8)+7;
+
+volatile bit PORTA0 @ ((unsigned)&PORTA*8)+0;
+volatile bit PORTA1 @ ((unsigned)&PORTA*8)+1;
+volatile bit PORTA2 @ ((unsigned)&PORTA*8)+2;
+volatile bit PORTA3 @ ((unsigned)&PORTA*8)+3;
+volatile bit PORTA4 @ ((unsigned)&PORTA*8)+4;
+volatile bit PORTA5 @ ((unsigned)&PORTA*8)+5;
+volatile bit PORTA6 @ ((unsigned)&PORTA*8)+6;
+
+volatile bit PORTB0 @ ((unsigned)&PORTB*8)+0;
+volatile bit PORTB1 @ ((unsigned)&PORTB*8)+1;
+volatile bit PORTB2 @ ((unsigned)&PORTB*8)+2;
+volatile bit PORTB3 @ ((unsigned)&PORTB*8)+3;
+volatile bit PORTB4 @ ((unsigned)&PORTB*8)+4;
+volatile bit PORTB5 @ ((unsigned)&PORTB*8)+5;
+volatile bit PORTB6 @ ((unsigned)&PORTB*8)+6;
+
+volatile bit PORTC0 @ ((unsigned)&PORTC*8)+0;
+volatile bit PORTC1 @ ((unsigned)&PORTC*8)+1;
+volatile bit PORTC2 @ ((unsigned)&PORTC*8)+2;
+volatile bit PORTC3 @ ((unsigned)&PORTC*8)+3;
+volatile bit PORTC4 @ ((unsigned)&PORTC*8)+4;
+volatile bit PORTC5 @ ((unsigned)&PORTC*8)+5;
+volatile bit PORTC6 @ ((unsigned)&PORTC*8)+6;
+volatile bit PORTC7 @ ((unsigned)&PORTC*8)+7;
+
+volatile bit WPUA0 @ ((unsigned)&WPUA*8)+0;
+volatile bit WPUA1 @ ((unsigned)&WPUA*8)+1;
+volatile bit WPUA2 @ ((unsigned)&WPUA*8)+2;
+volatile bit WPUA3 @ ((unsigned)&WPUA*8)+3;
+volatile bit WPUA4 @ ((unsigned)&WPUA*8)+4;
+volatile bit WPUA5 @ ((unsigned)&WPUA*8)+5;
+volatile bit WPUA6 @ ((unsigned)&WPUA*8)+6;
+
+volatile bit WPUB0 @ ((unsigned)&WPUB*8)+0;
+volatile bit WPUB1 @ ((unsigned)&WPUB*8)+1;
+volatile bit WPUB2 @ ((unsigned)&WPUB*8)+2;
+volatile bit WPUB3 @ ((unsigned)&WPUB*8)+3;
+volatile bit WPUB4 @ ((unsigned)&WPUB*8)+4;
+volatile bit WPUB5 @ ((unsigned)&WPUB*8)+5;
+volatile bit WPUB6 @ ((unsigned)&WPUB*8)+6;
+
+volatile bit WPUC0 @ ((unsigned)&WPUC*8)+0;
+volatile bit WPUC1 @ ((unsigned)&WPUC*8)+1;
+volatile bit WPUC2 @ ((unsigned)&WPUC*8)+2;
+volatile bit WPUC3 @ ((unsigned)&WPUC*8)+3;
+volatile bit WPUC4 @ ((unsigned)&WPUC*8)+4;
+volatile bit WPUC5 @ ((unsigned)&WPUC*8)+5;
+volatile bit WPUC6 @ ((unsigned)&WPUC*8)+6;
+volatile bit WPUC7 @ ((unsigned)&WPUC*8)+7;
+
+volatile bit WPDA0 @ ((unsigned)&WPDA*8)+0;
+volatile bit WPDA1 @ ((unsigned)&WPDA*8)+1;
+volatile bit WPDA2 @ ((unsigned)&WPDA*8)+2;
+volatile bit WPDA3 @ ((unsigned)&WPDA*8)+3;
+volatile bit WPDA4 @ ((unsigned)&WPDA*8)+4;
+volatile bit WPDA5 @ ((unsigned)&WPDA*8)+5;
+volatile bit WPDA6 @ ((unsigned)&WPDA*8)+6;
+
+volatile bit WPDB0 @ ((unsigned)&WPDB*8)+0;
+volatile bit WPDB1 @ ((unsigned)&WPDB*8)+1;
+volatile bit WPDB2 @ ((unsigned)&WPDB*8)+2;
+volatile bit WPDB3 @ ((unsigned)&WPDB*8)+3;
+volatile bit WPDB4 @ ((unsigned)&WPDB*8)+4;
+volatile bit WPDB5 @ ((unsigned)&WPDB*8)+5;
+volatile bit WPDB6 @ ((unsigned)&WPDB*8)+6;
+
+volatile bit WPDC0 @ ((unsigned)&WPDC*8)+0;
+volatile bit WPDC1 @ ((unsigned)&WPDC*8)+1;
+volatile bit WPDC2 @ ((unsigned)&WPDC*8)+2;
+volatile bit WPDC3 @ ((unsigned)&WPDC*8)+3;
+volatile bit WPDC4 @ ((unsigned)&WPDC*8)+4;
+volatile bit WPDC5 @ ((unsigned)&WPDC*8)+5;
+volatile bit WPDC6 @ ((unsigned)&WPDC*8)+6;
+volatile bit WPDC7 @ ((unsigned)&WPDC*8)+7;
+
+volatile bit IOCA0 @ ((unsigned)&IOCA*8)+0;
+volatile bit IOCA1 @ ((unsigned)&IOCA*8)+1;
+volatile bit IOCA2 @ ((unsigned)&IOCA*8)+2;
+volatile bit IOCA3 @ ((unsigned)&IOCA*8)+3;
+volatile bit IOCA4 @ ((unsigned)&IOCA*8)+4;
+volatile bit IOCA5 @ ((unsigned)&IOCA*8)+5;
+volatile bit IOCA6 @ ((unsigned)&IOCA*8)+6;
+
+volatile bit IOCB0 @ ((unsigned)&IOCB*8)+0;
+volatile bit IOCB1 @ ((unsigned)&IOCB*8)+1;
+volatile bit IOCB2 @ ((unsigned)&IOCB*8)+2;
+volatile bit IOCB3 @ ((unsigned)&IOCB*8)+3;
+volatile bit IOCB4 @ ((unsigned)&IOCB*8)+4;
+volatile bit IOCB5 @ ((unsigned)&IOCB*8)+5;
+volatile bit IOCB6 @ ((unsigned)&IOCB*8)+6;
+
+volatile bit IOCC0 @ ((unsigned)&IOCC*8)+0;
+volatile bit IOCC1 @ ((unsigned)&IOCC*8)+1;
+volatile bit IOCC2 @ ((unsigned)&IOCC*8)+2;
+volatile bit IOCC3 @ ((unsigned)&IOCC*8)+3;
+volatile bit IOCC4 @ ((unsigned)&IOCC*8)+4;
+volatile bit IOCC5 @ ((unsigned)&IOCC*8)+5;
+volatile bit IOCC6 @ ((unsigned)&IOCC*8)+6;
+volatile bit IOCC7 @ ((unsigned)&IOCC*8)+7;
+
+volatile bit ANSELA0 @ ((unsigned)&ANSELA*8)+0;
+volatile bit ANSELA1 @ ((unsigned)&ANSELA*8)+1;
+volatile bit ANSELA2 @ ((unsigned)&ANSELA*8)+2;
+volatile bit ANSELA3 @ ((unsigned)&ANSELA*8)+3;
+volatile bit ANSELA4 @ ((unsigned)&ANSELA*8)+4;
+volatile bit ANSELA5 @ ((unsigned)&ANSELA*8)+5;
+volatile bit ANSELA6 @ ((unsigned)&ANSELA*8)+6;
+
+volatile bit ANSELB0 @ ((unsigned)&ANSELB*8)+0;
+volatile bit ANSELB1 @ ((unsigned)&ANSELB*8)+1;
+volatile bit ANSELB2 @ ((unsigned)&ANSELB*8)+2;
+volatile bit ANSELB3 @ ((unsigned)&ANSELB*8)+3;
+volatile bit ANSELB4 @ ((unsigned)&ANSELB*8)+4;
+volatile bit ANSELB5 @ ((unsigned)&ANSELB*8)+5;
+volatile bit ANSELB6 @ ((unsigned)&ANSELB*8)+6;
+
+volatile bit ANSELC0 @ ((unsigned)&ANSELC*8)+0;
+volatile bit ANSELC1 @ ((unsigned)&ANSELC*8)+1;
+volatile bit ANSELC2 @ ((unsigned)&ANSELC*8)+2;
+volatile bit ANSELC3 @ ((unsigned)&ANSELC*8)+3;
+volatile bit ANSELC4 @ ((unsigned)&ANSELC*8)+4;
+volatile bit ANSELC5 @ ((unsigned)&ANSELC*8)+5;
+volatile bit ANSELC6 @ ((unsigned)&ANSELC*8)+6;
+volatile bit ANSELC7 @ ((unsigned)&ANSELC*8)+7;
+
+volatile bit PWM0_MAP0 @ ((unsigned)&PWM_MAP*8)+0;
+volatile bit PWM0_MAP1 @ ((unsigned)&PWM_MAP*8)+1;
+volatile bit PWM1_MAP0 @ ((unsigned)&PWM_MAP*8)+2;
+volatile bit PWM1_MAP1 @ ((unsigned)&PWM_MAP*8)+3;
+volatile bit PWM2_MAP0 @ ((unsigned)&PWM_MAP*8)+4;
+volatile bit PWM2_MAP1 @ ((unsigned)&PWM_MAP*8)+5;
+volatile bit PWM3_MAP0 @ ((unsigned)&PWM_MAP*8)+6;
+volatile bit PWM3_MAP1 @ ((unsigned)&PWM_MAP*8)+7;
+
+volatile bit PWM4_MAP0 @ ((unsigned)&PWM4_MAP*8)+0;
+volatile bit PWM4_MAP1 @ ((unsigned)&PWM4_MAP*8)+1;
+
+volatile bit TX_MAP0 @ ((unsigned)&UART_MAP*8)+0;
+volatile bit TX_MAP1 @ ((unsigned)&UART_MAP*8)+1;
+volatile bit RX_MAP4 @ ((unsigned)&UART_MAP*8)+4;
+volatile bit RX_MAP5 @ ((unsigned)&UART_MAP*8)+5;
+
+volatile bit MOSI_MAP0 @ ((unsigned)&SPI_MAP*8)+0;
+volatile bit MOSI_MAP1 @ ((unsigned)&SPI_MAP*8)+1;
+volatile bit MISO_MAP0 @ ((unsigned)&SPI_MAP*8)+2;
+volatile bit MISO_MAP1 @ ((unsigned)&SPI_MAP*8)+3;
+volatile bit SCK_MAP0 @ ((unsigned)&SPI_MAP*8)+4;
+volatile bit SCK_MAP1 @ ((unsigned)&SPI_MAP*8)+5;
+volatile bit SS_MAP0 @ ((unsigned)&SPI_MAP*8)+6;
+volatile bit SS_MAP1 @ ((unsigned)&SPI_MAP*8)+7;
+
+volatile bit SDA_MAP0 @ ((unsigned)&IIC_MAP*8)+0;
+volatile bit SDA_MAP1 @ ((unsigned)&IIC_MAP*8)+1;
+volatile bit SCL_MAP4 @ ((unsigned)&IIC_MAP*8)+4;
+volatile bit SCL_MAP5 @ ((unsigned)&IIC_MAP*8)+5;
+
+volatile bit PAIF @ ((unsigned)&PIR*8)+0;
+volatile bit PAIE @ ((unsigned)&PIR*8)+1;
+volatile bit ADIF @ ((unsigned)&PIR*8)+2;
+volatile bit ADIE @ ((unsigned)&PIR*8)+3;
+volatile bit INT1F @ ((unsigned)&PIR*8)+4;
+volatile bit INT1E @ ((unsigned)&PIR*8)+5;
+volatile bit T1IF @ ((unsigned)&PIR*8)+6;
+volatile bit T1IE @ ((unsigned)&PIR*8)+7;
+
+volatile bit PCIF @ ((unsigned)&PIR1*8)+0;
+volatile bit PCIE @ ((unsigned)&PIR1*8)+1;
+volatile bit PWM01IF @ ((unsigned)&PIR1*8)+2;
+volatile bit PWM01IE @ ((unsigned)&PIR1*8)+3;
+volatile bit CMP1IF @ ((unsigned)&PIR1*8)+4;
+volatile bit CMP1IE @ ((unsigned)&PIR1*8)+5;
+volatile bit CMP2IF @ ((unsigned)&PIR1*8)+6;
+volatile bit CMP2IE @ ((unsigned)&PIR1*8)+7;
+
+volatile bit PWM23IF @ ((unsigned)&PIR2*8)+0;
+volatile bit PWM23IE @ ((unsigned)&PIR2*8)+1;
+volatile bit PWM4IF @ ((unsigned)&PIR2*8)+2;
+volatile bit PWM4IE @ ((unsigned)&PIR2*8)+3;
+volatile bit TXIF @ ((unsigned)&PIR2*8)+4;
+volatile bit TXIE @ ((unsigned)&PIR2*8)+5;
+volatile bit RXIF @ ((unsigned)&PIR2*8)+6;
+volatile bit RXIE @ ((unsigned)&PIR2*8)+7;
+
+volatile bit IICIF @ ((unsigned)&PIR3*8)+0;
+volatile bit IICIE @ ((unsigned)&PIR3*8)+1;
+volatile bit T2IF @ ((unsigned)&PIR3*8)+2;
+volatile bit T2IE @ ((unsigned)&PIR3*8)+3;
+volatile bit MODF @ ((unsigned)&PIR3*8)+4;
+volatile bit SPIF @ ((unsigned)&PIR3*8)+5;
+volatile bit SPIE @ ((unsigned)&PIR3*8)+6;
+
+volatile bit T0OSCEN @ ((unsigned)&T0CON*8)+0;
+volatile bit T0SE @ ((unsigned)&T0CON*8)+1;
+volatile bit T0CS @ ((unsigned)&T0CON*8)+2;
+
+volatile bit T1ON @ ((unsigned)&T1CON*8)+0;
+volatile bit T1SYNC @ ((unsigned)&T1CON*8)+4;
+volatile bit T1OSCEN @ ((unsigned)&T1CON*8)+5;
+volatile bit T1CS0 @ ((unsigned)&T1CON*8)+6;
+volatile bit T1CS1 @ ((unsigned)&T1CON*8)+7;
+
+volatile bit T1CKPS0 @ ((unsigned)&PR1CON*8)+0;
+volatile bit T1CKPS1 @ ((unsigned)&PR1CON*8)+1;
+volatile bit T1CKPS2 @ ((unsigned)&PR1CON*8)+2;
+volatile bit T1CKPS3 @ ((unsigned)&PR1CON*8)+3;
+
+volatile bit T2ON @ ((unsigned)&T2CON*8)+0;
+volatile bit T2CKPS0 @ ((unsigned)&T2CON*8)+1;
+volatile bit T2CKPS1 @ ((unsigned)&T2CON*8)+2;
+volatile bit T2CKPS2 @ ((unsigned)&T2CON*8)+3;
+volatile bit T2CKPS3 @ ((unsigned)&T2CON*8)+4;
+volatile bit SCS @ ((unsigned)&T2CON*8)+7;
+
+volatile bit PS0 @ ((unsigned)&OPTION*8)+0;
+volatile bit PS1 @ ((unsigned)&OPTION*8)+1;
+volatile bit PS2 @ ((unsigned)&OPTION*8)+2;
+volatile bit PSA @ ((unsigned)&OPTION*8)+3;
+volatile bit VBGEN @ ((unsigned)&OPTION*8)+6;
+volatile bit WDTEN @ ((unsigned)&OPTION*8)+7;
+
+volatile bit ADEN @ ((unsigned)&ADCON0*8)+0;
+volatile bit ADON @ ((unsigned)&ADCON0*8)+1;
+volatile bit CHS0 @ ((unsigned)&ADCON0*8)+2;
+volatile bit CHS1 @ ((unsigned)&ADCON0*8)+3;
+volatile bit CHS2 @ ((unsigned)&ADCON0*8)+4;
+volatile bit CHS3 @ ((unsigned)&ADCON0*8)+5;
+volatile bit CHS4 @ ((unsigned)&ADCON0*8)+6;
+
+volatile bit VHS0 @ ((unsigned)&ADCON1*8)+1;
+volatile bit VHS1 @ ((unsigned)&ADCON1*8)+2;
+volatile bit ADCS0 @ ((unsigned)&ADCON1*8)+4;
+volatile bit ADCS1 @ ((unsigned)&ADCON1*8)+5;
+volatile bit ADCS2 @ ((unsigned)&ADCON1*8)+6;
+
+volatile bit ADJTRIM0 @ ((unsigned)&ADCJMD*8)+0;
+volatile bit ADJTRIM1 @ ((unsigned)&ADCJMD*8)+1;
+volatile bit ADJTRIM2 @ ((unsigned)&ADCJMD*8)+2;
+volatile bit ADJTRIM3 @ ((unsigned)&ADCJMD*8)+3;
+volatile bit ADJTRIM4 @ ((unsigned)&ADCJMD*8)+4;
+volatile bit ADJTRIM5 @ ((unsigned)&ADCJMD*8)+5;
+
+volatile bit CMP1OEN @ ((unsigned)&CMP1CON0*8)+0;
+volatile bit CMP1OUT @ ((unsigned)&CMP1CON0*8)+1;
+volatile bit CMP1NV @ ((unsigned)&CMP1CON0*8)+2;
+volatile bit CMP1NS0 @ ((unsigned)&CMP1CON0*8)+3;
+volatile bit CMP1NS1 @ ((unsigned)&CMP1CON0*8)+4;
+volatile bit CMP1NS2 @ ((unsigned)&CMP1CON0*8)+5;
+volatile bit CMP1PS @ ((unsigned)&CMP1CON0*8)+6;
+volatile bit CMP1EN @ ((unsigned)&CMP1CON0*8)+7;
+
+volatile bit LVDS10 @ ((unsigned)&CMP1CON1*8)+0;
+volatile bit LVDS11 @ ((unsigned)&CMP1CON1*8)+1;
+volatile bit LVDS12 @ ((unsigned)&CMP1CON1*8)+2;
+volatile bit LVDS13 @ ((unsigned)&CMP1CON1*8)+3;
+volatile bit RBIAS1_L @ ((unsigned)&CMP1CON1*8)+4;
+volatile bit RBIAS1_H @ ((unsigned)&CMP1CON1*8)+5;
+volatile bit OPAPS @ ((unsigned)&CMP1CON1*8)+6;
+volatile bit CMP1IM @ ((unsigned)&CMP1CON1*8)+7;
+
+volatile bit CMP2OEN @ ((unsigned)&CMP2CON0*8)+0;
+volatile bit CMP2OUT @ ((unsigned)&CMP2CON0*8)+1;
+volatile bit CMP2NV @ ((unsigned)&CMP2CON0*8)+2;
+volatile bit CMP2NS0 @ ((unsigned)&CMP2CON0*8)+3;
+volatile bit CMP2NS1 @ ((unsigned)&CMP2CON0*8)+4;
+volatile bit CMP2IM @ ((unsigned)&CMP2CON0*8)+6;
+volatile bit OPCMP2EN @ ((unsigned)&CMP2CON0*8)+7;
+
+volatile bit CMP1DBC0 @ ((unsigned)&CMP1DBC*8)+0;
+volatile bit CMP1DBC1 @ ((unsigned)&CMP1DBC*8)+1;
+volatile bit CMP1DBC2 @ ((unsigned)&CMP1DBC*8)+2;
+volatile bit CMP1DBC3 @ ((unsigned)&CMP1DBC*8)+3;
+volatile bit CMP1DBCEN @ ((unsigned)&CMP1DBC*8)+7;
+
+volatile bit CMP2DBC0 @ ((unsigned)&CMP2DBC*8)+0;
+volatile bit CMP2DBC1 @ ((unsigned)&CMP2DBC*8)+1;
+volatile bit CMP2DBC2 @ ((unsigned)&CMP2DBC*8)+2;
+volatile bit CMP2DBC3 @ ((unsigned)&CMP2DBC*8)+3;
+volatile bit CMP2DBCEN @ ((unsigned)&CMP2DBC*8)+7;
+
+volatile bit CMP1HYS @ ((unsigned)&CMPHYC*8)+0;
+
+volatile bit OPAG0 @ ((unsigned)&OPA0C*8)+0;
+volatile bit OPAG1 @ ((unsigned)&OPA0C*8)+1;
+volatile bit OPASW1 @ ((unsigned)&OPA0C*8)+2;
+volatile bit OPOUTEN @ ((unsigned)&OPA0C*8)+4;
+volatile bit OPCMPSW @ ((unsigned)&OPA0C*8)+5;
+volatile bit OPASW2 @ ((unsigned)&OPA0C*8)+6;
+
+volatile bit OPAOF0 @ ((unsigned)&OPAVOS*8)+0;
+volatile bit OPAOF1 @ ((unsigned)&OPAVOS*8)+1;
+volatile bit OPAOF2 @ ((unsigned)&OPAVOS*8)+2;
+volatile bit OPAOF3 @ ((unsigned)&OPAVOS*8)+3;
+volatile bit OPAOF4 @ ((unsigned)&OPAVOS*8)+4;
+volatile bit OPFMOUT @ ((unsigned)&OPAVOS*8)+5;
+volatile bit OPARSP @ ((unsigned)&OPAVOS*8)+6;
+volatile bit OPAOFM @ ((unsigned)&OPAVOS*8)+7;
+
+volatile bit PWM01EN @ ((unsigned)&PWM01CON0*8)+0;
+volatile bit PWM0OEN @ ((unsigned)&PWM01CON0*8)+1;
+volatile bit PWM1OEN @ ((unsigned)&PWM01CON0*8)+2;
+volatile bit TY01 @ ((unsigned)&PWM01CON0*8)+3;
+volatile bit CK010 @ ((unsigned)&PWM01CON0*8)+4;
+volatile bit CK011 @ ((unsigned)&PWM01CON0*8)+5;
+volatile bit CK012 @ ((unsigned)&PWM01CON0*8)+6;
+
+volatile bit LED0EN @ ((unsigned)&PWM01CON1*8)+0;
+volatile bit LED0CEN @ ((unsigned)&PWM01CON1*8)+1;
+volatile bit PWM0DIR @ ((unsigned)&PWM01CON1*8)+2;
+volatile bit PWM1DIR @ ((unsigned)&PWM01CON1*8)+3;
+
+volatile bit PWM23EN @ ((unsigned)&PWM23CON0*8)+0;
+volatile bit PWM2OEN @ ((unsigned)&PWM23CON0*8)+1;
+volatile bit PWM3OEN @ ((unsigned)&PWM23CON0*8)+2;
+volatile bit TY23 @ ((unsigned)&PWM23CON0*8)+3;
+volatile bit CK230 @ ((unsigned)&PWM23CON0*8)+4;
+volatile bit CK231 @ ((unsigned)&PWM23CON0*8)+5;
+volatile bit CK232 @ ((unsigned)&PWM23CON0*8)+6;
+
+volatile bit LED1EN @ ((unsigned)&PWM23CON1*8)+0;
+volatile bit LED1CEN @ ((unsigned)&PWM23CON1*8)+1;
+volatile bit PWM2DIR @ ((unsigned)&PWM23CON1*8)+2;
+volatile bit PWM3DIR @ ((unsigned)&PWM23CON1*8)+3;
+
+volatile bit PWM4EN @ ((unsigned)&PWM4CON*8)+0;
+volatile bit PWM4OEN @ ((unsigned)&PWM4CON*8)+1;
+volatile bit PWM4DIR @ ((unsigned)&PWM4CON*8)+2;
+volatile bit CK40 @ ((unsigned)&PWM4CON*8)+4;
+volatile bit CK41 @ ((unsigned)&PWM4CON*8)+5;
+volatile bit CK42 @ ((unsigned)&PWM4CON*8)+6;
+
+
+
+volatile bit LCDEN @ ((unsigned)&LCDCON*8)+0;
+volatile bit FRAME @ ((unsigned)&LCDCON*8)+4;
+volatile bit BIAS @ ((unsigned)&LCDCON*8)+5;
+volatile bit RLCD0 @ ((unsigned)&LCDCON*8)+6;
+volatile bit RLCD1 @ ((unsigned)&LCDCON*8)+7;
+
+volatile bit SEGPA0EN @ ((unsigned)&SEGPAEN*8)+0;
+volatile bit SEGPA1EN @ ((unsigned)&SEGPAEN*8)+1;
+volatile bit SEGPA2EN @ ((unsigned)&SEGPAEN*8)+2;
+volatile bit SEGPA3EN @ ((unsigned)&SEGPAEN*8)+3;
+volatile bit SEGPA4EN @ ((unsigned)&SEGPAEN*8)+4;
+volatile bit SEGPA5EN @ ((unsigned)&SEGPAEN*8)+5;
+volatile bit SEGPA6EN @ ((unsigned)&SEGPAEN*8)+6;
+
+volatile bit SEGPB0EN @ ((unsigned)&SEGPBEN*8)+0;
+volatile bit SEGPB1EN @ ((unsigned)&SEGPBEN*8)+1;
+volatile bit SEGPB2EN @ ((unsigned)&SEGPBEN*8)+2;
+volatile bit SEGPB3EN @ ((unsigned)&SEGPBEN*8)+3;
+volatile bit SEGPB4EN @ ((unsigned)&SEGPBEN*8)+4;
+volatile bit SEGPB5EN @ ((unsigned)&SEGPBEN*8)+5;
+volatile bit SEGPB6EN @ ((unsigned)&SEGPBEN*8)+6;
+
+volatile bit SEGPC0EN @ ((unsigned)&SEGPCEN*8)+0;
+volatile bit SEGPC1EN @ ((unsigned)&SEGPCEN*8)+1;
+volatile bit SEGPC2EN @ ((unsigned)&SEGPCEN*8)+2;
+volatile bit SEGPC3EN @ ((unsigned)&SEGPCEN*8)+3;
+volatile bit SEGPC4EN @ ((unsigned)&SEGPCEN*8)+4;
+volatile bit SEGPC5EN @ ((unsigned)&SEGPCEN*8)+5;
+volatile bit SEGPC6EN @ ((unsigned)&SEGPCEN*8)+6;
+volatile bit SEGPC7EN @ ((unsigned)&SEGPCEN*8)+7;
+
+volatile bit COMPA0EN @ ((unsigned)&COMPAEN*8)+0;
+volatile bit COMPA1EN @ ((unsigned)&COMPAEN*8)+1;
+volatile bit COMPA2EN @ ((unsigned)&COMPAEN*8)+2;
+volatile bit COMPA3EN @ ((unsigned)&COMPAEN*8)+3;
+volatile bit COMPA4EN @ ((unsigned)&COMPAEN*8)+4;
+volatile bit COMPA5EN @ ((unsigned)&COMPAEN*8)+5;
+volatile bit COMPA6EN @ ((unsigned)&COMPAEN*8)+6;
+
+volatile bit COMPB0EN @ ((unsigned)&COMPBEN*8)+0;
+volatile bit COMPB1EN @ ((unsigned)&COMPBEN*8)+1;
+volatile bit COMPB2EN @ ((unsigned)&COMPBEN*8)+2;
+volatile bit COMPB3EN @ ((unsigned)&COMPBEN*8)+3;
+volatile bit COMPB4EN @ ((unsigned)&COMPBEN*8)+4;
+volatile bit COMPB5EN @ ((unsigned)&COMPBEN*8)+5;
+volatile bit COMPB6EN @ ((unsigned)&COMPBEN*8)+6;
+
+volatile bit COMPC0EN @ ((unsigned)&COMPCEN*8)+0;
+volatile bit COMPC1EN @ ((unsigned)&COMPCEN*8)+1;
+volatile bit COMPC2EN @ ((unsigned)&COMPCEN*8)+2;
+volatile bit COMPC3EN @ ((unsigned)&COMPCEN*8)+3;
+volatile bit COMPC4EN @ ((unsigned)&COMPCEN*8)+4;
+volatile bit COMPC5EN @ ((unsigned)&COMPCEN*8)+5;
+volatile bit COMPC6EN @ ((unsigned)&COMPCEN*8)+6;
+volatile bit COMPC7EN @ ((unsigned)&COMPCEN*8)+7;
+
+volatile bit RD @ ((unsigned)&EEPCON*8)+0;
+volatile bit WR @ ((unsigned)&EEPCON*8)+1;
+
+volatile bit EEPAGADR0 @ ((unsigned)&EEPAGADR*8)+0;
+volatile bit EEPAGADR1 @ ((unsigned)&EEPAGADR*8)+1;
+volatile bit EEPAGADR2 @ ((unsigned)&EEPAGADR*8)+2;
+
+volatile bit EEONPADR0 @ ((unsigned)&EEONPADR*8)+0;
+volatile bit EEONPADR1 @ ((unsigned)&EEONPADR*8)+1;
+volatile bit EEONPADR2 @ ((unsigned)&EEONPADR*8)+2;
+
+volatile bit RB8 @ ((unsigned)&S1CON*8)+2;
+volatile bit TB8 @ ((unsigned)&S1CON*8)+3;
+volatile bit REN @ ((unsigned)&S1CON*8)+4;
+volatile bit TXCOL @ ((unsigned)&S1CON*8)+5;
+volatile bit RXROV @ ((unsigned)&S1CON*8)+6;
+volatile bit FE @ ((unsigned)&S1CON*8)+7;
+
+volatile bit SM2 @ ((unsigned)&S1CON2*8)+0;
+volatile bit SM1 @ ((unsigned)&S1CON2*8)+1;
+volatile bit UARTEN @ ((unsigned)&S1CON2*8)+2;
+volatile bit BRTR @ ((unsigned)&S1CON2*8)+5;
+
+volatile bit SPR0 @ ((unsigned)&SPCTL*8)+0;
+volatile bit SPR1 @ ((unsigned)&SPCTL*8)+1;
+volatile bit CPHA @ ((unsigned)&SPCTL*8)+2;
+volatile bit CPOL @ ((unsigned)&SPCTL*8)+3;
+volatile bit MSTR @ ((unsigned)&SPCTL*8)+4;
+volatile bit DORD @ ((unsigned)&SPCTL*8)+5;
+volatile bit SPEN @ ((unsigned)&SPCTL*8)+6;
+volatile bit SSIG @ ((unsigned)&SPCTL*8)+7;
+
+volatile bit RXOV @ ((unsigned)&SPSTAT*8)+5;
+volatile bit WCOL @ ((unsigned)&SPSTAT*8)+6;
+
+volatile bit CR0 @ ((unsigned)&IICCON*8)+0;
+volatile bit CR1 @ ((unsigned)&IICCON*8)+1;
+volatile bit AA @ ((unsigned)&IICCON*8)+2;
+volatile bit STO @ ((unsigned)&IICCON*8)+4;
+volatile bit STA @ ((unsigned)&IICCON*8)+5;
+volatile bit IICEN @ ((unsigned)&IICCON*8)+6;
+volatile bit CR2 @ ((unsigned)&IICCON*8)+7;
+
+volatile bit GC @ ((unsigned)&IICADR*8)+0;
+volatile bit IICADR1 @ ((unsigned)&IICADR*8)+1;
+volatile bit IICADR2 @ ((unsigned)&IICADR*8)+2;
+volatile bit IICADR3 @ ((unsigned)&IICADR*8)+3;
+volatile bit IICADR4 @ ((unsigned)&IICADR*8)+4;
+volatile bit IICADR5 @ ((unsigned)&IICADR*8)+5;
+volatile bit IICADR6 @ ((unsigned)&IICADR*8)+6;
+volatile bit IICADR7 @ ((unsigned)&IICADR*8)+7;
+
+volatile bit DBG0EN @ ((unsigned)&DBGCR*8)+0;
+
+volatile bit BOREN @ ((unsigned)&RSTFR*8)+0;
+volatile bit BOR @ ((unsigned)&RSTFR*8)+1;
+volatile bit POR @ ((unsigned)&RSTFR*8)+2;
+
+volatile bit RDON @ ((unsigned)&PMCON*8)+0;
+
+volatile bit INT0EDG @ ((unsigned)&INTEDG*8)+0;
+volatile bit INT1EDG @ ((unsigned)&INTEDG*8)+4;
+
+# 4 "Sys_Int.h"
+void System_Int(void);
+
+void Ram_Int(void);
+
+void Gpio_Int(void);
+
+void Adc_Ch_Choose_Int(unsigned char Adc_Ch);
+
+unsigned short Get_Adc_Value();
+
+void Get_ADC_Int(unsigned char Adc_Ch,unsigned char Adc_Vref,unsigned Adc_Fre);
+
+void Delay_Us(unsigned int t);
+
+void Uart_Int(void);
+
+void OP_Int(void);
+
+void Adc_Offset1(void);
+
+void Adc_Offset2(void);
+
+# 49 "define.h"
+typedef unsigned char u8;
+typedef unsigned short u16;
+typedef unsigned long u32;
+
+typedef signed char i8;
+typedef signed short int i16;
+typedef signed long i32;
+
+typedef union {
+u8 byte;
+struct {
+u8 bit0 : 1;
+u8 bit1 : 1;
+u8 bit2 : 1;
+u8 bit3 : 1;
+u8 bit4 : 1;
+u8 bit5 : 1;
+u8 bit6 : 1;
+u8 bit7 : 1;
+} bits;
+} bits8_t;
+
+
+bits8_t flag;
+
+# 79
+bits8_t flag_led;
+
+# 90
+int number = 0;
+int ADC_NEGATIVE_FLAG = 0;
+int ADC_POSITIVE_FLAG = 0;
+int ADC_TIM_FLAG = 0;
+volatile u16 Gui_AdcValue;
+
+
+u8 LED1_5[10];
+u8 LED6_10[10];
+u8 LED_Low;
+
+# 228
+u8 num1;
+u8 num2;
+u8 num3;
+u8 num4;
+u8 num5;
+u8 num6;
+u8 num7;
+u8 num8;
+u8 num9;
+u8 num10;
+u8 num11;
+
+
+void LED_Show(void);
+void LEDSETSWHO(void);
+void LED_Init_Show(void);
+
+# 4 "main.c"
+void Time1_Init(void)
+{
+PR1CON = 0x00;
+T1CON = 0x11;
+T1IF = 0;
+T1IE = 1;
+GIE = 1;
+}
+
+
+u16 adc_value_buf[4];
+u8 adc_ch_num;
+void adc_value_gat(void)
+{
+if (!flag.bits.bit1)
+{
+flag.bits.bit1 = 1;
+if (adc_ch_num == 0)
+{
+Get_ADC_Int(14,0,6);
+}
+else if (adc_ch_num == 1)
+{
+Get_ADC_Int(15,1,6);
+}
+else if (adc_ch_num == 2)
+{
+Get_ADC_Int(16,1,6);
+}
+else if (adc_ch_num == 3)
+{
+Get_ADC_Int(19,1,6);
+}
+else if (adc_ch_num == 4)
+{
+flag.bits.bit1 = 0;
+adc_ch_num = 0;
+}
+}
+else
+{
+flag.bits.bit1 = 0;
+adc_value_buf[adc_ch_num] = Get_Adc_Value();
+adc_ch_num++;
+if (adc_ch_num > 4)
+{
+adc_ch_num = 0;
+
+}
+}
+}
+
+
+const u16 TemValue[86] = {3112,3074,3034,2994,2953,2912,2870,2827,2784,2741,2697,2653,2608,2564,2519,2475,2430,2386, 2342,2297,2254,2210,2167,2123,2080,2038,1986,1936,1888,1841,1796,1752,1709,1667,1627,1587,1548,1510,1473,1436,1400, 1365,1330,1295,1261,1228,1195,1163,1131,1100,1069,1039,1009,980,952,924,897,871,845,821,796,773,750,728,707,687,667, 647,629,611,594,577,560,545,529,514,500,485,471,458,444,430,417,403,390,377};
+
+# 62
+u8 temp;
+void get_temp(void)
+{
+u8 i = 0;
+
+if (adc_value_buf[0] < TemValue[85])
+{
+temp = 85;
+return;
+}
+
+if (adc_value_buf[0] >= TemValue[0])
+{
+temp = 0;
+return;
+}
+
+while (adc_value_buf[0] < TemValue[i])
+{
+i++;
+
+if (i >= 85)
+{
+break;
+}
+}
+temp = i;
+}
+
+
+u8 value_cunt;
+u16 vin;
+u16 vin_buf;
+u8 timcunt;
+u8 SysCunt;
+
+
+void delay_up(void)
+{
+for (vin = 0;vin < 10000;vin++)
+for(value_cunt = 0;value_cunt < 100;value_cunt++);
+flag.bits.bit3 = 1;
+vin = 0;
+value_cunt = 0;
+num1 = 0;
+num2 = 0;
+num3 = 0;
+num4 = 0;
+num5 = 0;
+num6 = 0;
+num7 = 0;
+num8 = 0;
+num9 = 0;
+num10 = 0;
+num11 = 0;
+}
+
+void main(void)
+{
+
+System_Int();
+Time1_Init();
+TRISA5 = 1;
+LED_Init_Show();
+flag.bits.bit2 = 1;
+delay_up();
+flag_led.byte = 0;
+while(1)
+{
+if (SysCunt >= 10)
+{
+SysCunt -= 10;
+timcunt++;
+}
+if (timcunt == 10)
+{
+adc_value_gat();
+
+vin_buf = adc_value_buf[1] << 1;
+vin = vin_buf / 13;
+
+get_temp();
+
+
+num1 = adc_value_buf[2] / 1000;
+num2 = adc_value_buf[2] % 1000 / 100;
+num3 = adc_value_buf[2] % 100 / 10;
+num4 = adc_value_buf[2] % 10;
+num7 = adc_value_buf[3] / 1000;
+num8 = adc_value_buf[3] % 1000 / 100;
+num9 = adc_value_buf[3] % 100 / 10;
+num10 = adc_value_buf[3] % 10;
+}
+}
+}
+
+
+
+
+void interrupt Timer0_Isr(void)
+{
+if(T1IF)
+{
+T1IF = 0;
+T1H = (0xffff - 4246) / 0xff;
+T1L = (0xffff - 4246) % 0xff;
+LEDSETSWHO();
+if (flag.bits.bit2)
+{
+LED_Show();
+}
+else
+{
+{TRISC7 = 0;TRISC6 = 0;TRISC5 = 0;TRISC3 = 0;TRISC2 = 0;TRISB4 = 0;TRISA2 = 0;TRISA3 = 0;TRISB3 = 0;TRISB2 = 0;};
+}
+SysCunt++;
+}
+}

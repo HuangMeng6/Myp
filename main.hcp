@@ -1,0 +1,47 @@
+[HC-IDE]
+Version=3.0.11.S
+[File Count]
+Count=6
+[MCU]
+PowerSupply=2
+[Settings]
+Device=HC18M584xA
+ConfigCount=2
+ConfigBitValue0=3696
+ConfigAddress0=16384
+Output=.
+PostBuild=0
+PostBuildCommand=
+Library=
+ConfigBitValue1=15
+ConfigAddress1=16387
+init=1
+clear=1
+[Files]
+OpenFileCounts=6
+File0=main.c|3 52 447 52 333
+File1=LED.c|1 130 1564 130 705
+File2=define.h|1 0 395 0 281
+File3=include.h|1 78 473 78 359
+File4=Sys_Int.c|1 78 473 78 359
+File5=Sys_Int.h|1 26 421 26 307
+[Break]
+Count=0
+BP0=2 24 1
+[Password]
+oldPassword=0000
+newPassword=0000
+[Watch0]
+Count=0
+[Watch1]
+Count=1
+Watch0=u16_ADC_Value 0
+[Watch2]
+Count=0
+[Project Files]
+File0=define.h
+File1=include.h
+File2=LED.c
+File3=main.c
+File4=Sys_Int.c
+File5=Sys_Int.h

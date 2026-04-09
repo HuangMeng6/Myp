@@ -1,0 +1,10 @@
+main.c: 62: (1090) variable "_temp" is not used (warning)
+
+Memory Summary:
+    Program space        used   98Ah (  2442) of  1FFCh words   ( 29.8%)
+    Data space           used    55h (    85) of    F0h bytes   ( 35.4%)
+    EEPROM space         None available
+    Data stack space     used     0h (     0) of    60h bytes   (  0.0%)
+    Configuration bits   used     0h (     0) of     1h word    (  0.0%)
+    ID Location space    used     0h (     0) of     4h bytes   (  0.0%)
+
